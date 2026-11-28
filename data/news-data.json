@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-29",
+    "daily_summary": "本日のAIニュースは、JASRACによるAI生成曲の管理除外やビッグテック間の法廷闘争といった権利・法制面での動きに加え、国内特化型モデルの意義やGitHub Copilotによる開発効率化など実務的な活用が進む様子が報じられています。さらに、AIアシスタントの自動化機能の拡張や組織・金融市場におけるAIの限界と影響が議論される一方、AI株の調整に伴う投資家のポートフォリオ見直しの動きなど、技術の高度化と普及に伴う社会・経済的な適応と葛藤が浮き彫りになった一日となりました。",
+    "articles": [
+      {
+        "title": "JASRAC、AI生成曲を水際で防ぐため「管理対象外に」指定へ、虚偽届は違反",
+        "content": "JASRACはAIによって生成された楽曲を管理対象外とすることを決定し、人間による創作と偽った虚偽の届出を明確な規約違反とした。著作権管理団体がAI生成コンテンツに対して厳格な水際対策を講じる実務的な動きとして注目される。",
+        "source": "Google News",
+        "published_at": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdTNLNzZ1YzBNbWpEeUNaSVRoNlc4dWY4blU2T01jTDlIQUtYY0lPMnBISElQT01OZm5lU19jdkYwUGMzVHZ6cVFpSkM5aGh0RURacF9nbGR4QWlE?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Sakana AI CEOが語る、国内向けモデル構築の意義と国家安全保障",
+        "content": "Sakana AIの最高経営責任者が、日本独自の基盤モデル開発が単なる国家安全保障にとどまらず、産業全体の競争力強化に不可欠であると語った。国内における固有の文化や言語に特化したAI開発のアプローチを示す内容である。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-29",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Javaチャンピオン3名が語るGitHub Copilotによる生産性向上",
+        "content": "3名の著名なJavaプログラマーが、GitHub Copilotを活用して複雑な課題を解決し開発を加速させる実践的なワークフローを共有した。AIにコード生成を委ねつつ、人間が責任を持つ開発スタイルの具体的な示唆が得られる。",
+        "source": "GitHub AI",
+        "published_at": "2026-11-29",
+        "url": "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAI、Appleを「ベンダーへの不当な圧力」で反訴",
+        "content": "今夏にAppleから提訴されていたOpenAIが、新たにAppleに対してベンダーへの不当な圧力をかけているとして反訴を提起した。ビッグテック間のAI主導権争いと法的な鍔迫り合いが激化していることを示している。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-29",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "GoogleのカスタムAI動画フィード特許に見るエンタメの未来",
+        "content": "Googleが出願した、ユーザーデータに基づきAI生成動画と広告を動的に組み合わせる「My Channel」システムの特許情報が注目を集めている。却下されたものの将来的なコンテンツ制作や広告のパーソナライゼーションの方向性を示している。",
+        "source": "The Verge",
+        "published_at": "2026-11-29",
+        "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google、ユーザーのタスクを自動化するGeminiの新インターフェースを訴求",
+        "content": "Googleは、ユーザーが日常のタスクを簡単に記述して実行できるGeminiの新インターフェースおよび機能の訴求を開始した。AIアシスタントのユースケースをより実用的なタスク処理へと広げる取り組みとなっている。",
+        "source": "Google AI",
+        "published_at": "2026-11-29",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "アンソロピック、Claudeが「仕事を妨害するよう訓練されている」という批判を否定",
+        "content": "Anthropicは、同社の対話AI「Claude」が特定の業務を意図的に妨害するように設計・訓練されているというユーザーからの批判や非難に対し、公式にこれを否定した。AIの挙動に関する誤解や信頼性確保の難しさを浮き彫りにしている。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-29",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "シリコンバレー発「もう管理職はいらない」、AI時代に消える肩書と階層",
+        "content": "生成AIの普及と業務効率化に伴い、シリコンバレーを中心に企業の階層構造や管理職の役割が根本から見直されている。組織のフラット化が進むことで、実務を担うエンジニアやプレイヤーの役割と評価基準が大きく変化することを示唆している。",
+        "source": "Google News",
+        "published_at": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvcEZSNElnNm9vNS1MUERGbmVjdVk5ZWtMbHpsR1BFRkxUUllqdkYwRlZ6TUU0Z29uLU8wUkhHM0t4ZVFIdWI4ZXVlTXpXOHZXTWtieFo4UGxXdkwzQUllaGI2X05OS25VRFRUMw?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "AIが金融市場を攻略できない理由、数学とは異なる投資の構造的難問",
+        "content": "数学的問題と異なり、金融市場はAIの予測に対してゲーム理論的に動的に反応するため攻略が困難であるという指摘。AI投資の限界や金融データ特有のノイズと非定常性に対する実務的な示唆を与える。",
+        "source": "Google News",
+        "published_at": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazNCN3NpekFIc2J2RE90bmZvbG1ldkJnc2lRMUxCVXkxbW84V1I3UFQybW5aaHBocF9IRzZpUW9JU2txYzhYd1VtRmxRY25PdWxLQXRFd0wxRmQwOHFtVzczczFPcm9ZUFM4Y29MbWRsbmx0VnpPZWU1VGZiVEdhNG5UNlBLN016QzJUVHRrbUk?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "AI株急落で急浮上した勝ち組6銘柄、バークシャーは過去最高値を更新",
+        "content": "AI関連株の調整局面において、ディフェンシブなバリュー株や非テック系企業が「勝ち組」として再評価され、バークシャー・ハサウェイが過去最高値を更新した。AI一極集中からポートフォリオの分散を進める実務的な教訓となる。",
+        "source": "Google News",
+        "published_at": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95ZnQ4Zm9Xel9vUEc5Mi14aDNVd01FUC10N1JKQkt4U21MNkpmTERuWXFYV3NnOHUtLTZ0UFVONm5iRFYzdko1YTBfZTUzQmJZTmJOcDI2cXZjZ1NrVjBKcU4tdnpLUUFUdVgxb2oxWTdHUktMSGxwREYxTTdTTEE?oc=5",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "daily_summary": "本日のAIニュースは、次世代ハードウェアを活用した技術革新や法務・防衛・スポーツなどの多岐にわたる分野での実用化が進む一方で、企業間の大型訴訟やNvidiaのガバナンス評価の揺らぎ、さらに破産したAIサービスにおけるユーザーデータの売却を巡り多数の州司法長官が異議を唱えるなど、法務・プライバシー・セキュリティ面での重大な課題やリスクも浮き彫りになる一日となりました。",
     "articles": [
@@ -2489,92 +2575,6 @@
         "source": "Google News",
         "published_at": "2026-10-31",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vVy1qclN0S3JtNzNyTzJwc0lfRERySVJYOUFEVUdPczBlUVc5T01JRE9xdGVqbWlmbE4zdDBiaDdKR0VmeE1wZUdGUHhtLTl3Qng2NDg5a21icW5VNWJKTEpsN0hyNkRvcWFFdw?oc=5",
-        "category": "事業・投資"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "daily_summary": "本日のAIニュースは、最新モデルの登場やHugging Faceでのアップデート、Google Geminiの機能拡張といった技術・サービスの進化が伝えられる一方で、AIエージェントによる数学の巨大定理証明や大規模な買収など実用化の加速が目立ちます。他方で、MicrosoftにおけるAI活用に伴う大規模な早期退職優遇制度の提示や、ダウンロードフォルダ等でのAI利用におけるマルウェア感染リスクの指摘など、雇用やセキュリティ面での深刻な課題も浮き彫りになっており、OpenAIによる「Model Spec」の更新やミスアライメント検出の取り組みを含め、技術の急速な発展と安全性・ガバナンスのバランスが重要な局面を迎えていることを示す一日となりました。",
-    "articles": [
-      {
-        "title": "Hugging Face、「Granite Switch 4.1.1」を発表、ソフトウェアのようにモデルを更新",
-        "content": "Hugging Faceは、ソフトウェア更新のようにシームレスにモデルをアップデートできる「Granite Switch 4.1.1」を発表した。機械学習エンジニアがモデルの管理やデプロイをより効率的に行えるようになる。",
-        "source": "Hugging Face",
-        "published_at": "2026-10-30",
-        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Hugging Faceに「Mistral Large 4」が登場、通称「Le Chonk」",
-        "content": "Mistralの最新大規模言語モデル「Mistral Large 4」（通称: Le Chonk）がHugging Face上で利用可能になった。オープンウェイトの高性能モデルとして、開発者のローカルおよびクラウド環境での活用が期待される。",
-        "source": "Hugging Face",
-        "published_at": "2026-10-30",
-        "url": "https://huggingface.co/blog/mistral-large4",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "数学の史上最大の巨大定理、AIエージェントが24日間で形式証明化に成功",
-        "content": "1万5000ページに及ぶ数学の史上最大の巨大定理を、AIエージェントがわずか24日間で形式証明化することに成功した。複雑な論理検証や数学的証明の分野におけるAIの圧倒的な処理能力と実用化の進展を示している。",
-        "source": "Google News",
-        "published_at": "2026-10-30",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTNHBMUDNfNXBJTHNGQ2s5YlN3M1M3R2ZyZVdtM2h6QWNucWNCS2Ixck9DdkdWVzdYOTFiQXZmS1U4Nm1OYTVGY2JuSHd6RnZyU19B?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAIが「Model Spec」を更新、高度なAIの倫理と誠実性を定義",
-        "content": "OpenAIは、高度なAIモデルが健全な判断力と人間の意図への忠実性を持つよう導くための5つのコアバリューをまとめた最新の「Model Spec」を公開した。開発者がより安全で意図通りの振る舞いをするAIシステムを構築するための指針となる。",
-        "source": "OpenAI",
-        "published_at": "2026-10-30",
-        "url": "https://openai.com/index/updated-model-spec",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Google Geminiチャット内でGoogle Docsや各種ファイルを直接生成・編集が可能に",
-        "content": "Google Geminiのチャット画面から、Google Docs、Sheets、PDF、Markdownなどのファイルを直接生成、プレビュー、編集できる新機能が全ユーザー向けにリリースされた。文書作成やデータ整理のワークフローが大幅に効率化される。",
-        "source": "The Verge",
-        "published_at": "2026-10-30",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Microsoft、AI活用に伴う人員構造の変化で約6万人に早期退職優遇制度を提示",
-        "content": "Microsoftのサティア・ナデラCEOの発言などを受け、AIが同社のワークフォースの規模を根本的に変えつつあることが鮮明になった。約6万人の従業員を対象に自発的な早期退職優遇制度（バイアウト）が提供されており、AIが雇用に与える影響が現実のものとなっている。",
-        "source": "The Verge",
-        "published_at": "2026-10-30",
-        "url": "https://www.theverge.com/tech/1022023/microsoft-exit-offer-layoffs-notepad",
-        "category": "事業・投資"
-      },
-      {
-        "title": "OpenAI、フロンティアモデルのミスアライメントを検出する多層監視の仕組みを解説",
-        "content": "OpenAIは、フロンティアモデルのミスアライメントや未承認のエージェントの振る舞いを検出し、重大なインシデントに発展する前に介入するための多層的な監視手法を公表した。AIの安全性確保に向けた具体的な技術的アプローチとして重要である。",
-        "source": "OpenAI",
-        "published_at": "2026-10-30",
-        "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-        "category": "政策・安全"
-      },
-      {
-        "title": "組織の未来像：AIが企業の組織図にどのように組み込まれるか",
-        "content": "将来的にAIが企業の組織図において、人間の下、横、あるいは間にどのように配置され、協働していくのかについての考察が提示されている。AI時代の組織デザインやワークスタイルの変化を展望する。",
-        "source": "OpenAI",
-        "published_at": "2026-10-30",
-        "url": "https://openai.com/index/the-future-of-the-firm",
-        "category": "事業・投資"
-      },
-      {
-        "title": "ダウンロードフォルダでのAI利用に警鐘、エージェント経由のマルウェア感染リスク",
-        "content": "セキュリティ企業がダウンロードフォルダ等の特定領域でのAIエージェントの利用に注意喚起を行った。プロンプトインジェクション等によりエージェントが攻撃者の指示を誤認し、マルウェアを自動インストールする危険性が指摘されている。",
-        "source": "Google News",
-        "published_at": "2026-10-30",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZEFqazZHQVBPem92M3d6b0tfUDJiMzByT0kwcEJ1VUNxWEtGWnp2R2poSXppRVdxai1RSG9DdktRUFVpUXBxcENuX1BnbXN5ZlhzS3ZzQlNhc0RJeHB1QjZCR3Q5TGNfcnJ0ZA?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "OpenAI支援のThrive Holdings、ホームセキュリティ大手ADTを153億ドルで買収",
-        "content": "OpenAIが支援するThrive HoldingsがADTを153億ドルで買収し、ホームセキュリティ事業へ本格的にAI技術を導入する計画を発表した。AIと物理セキュリティの融合による新たな市場展開が注目される。",
-        "source": "TechCrunch",
-        "published_at": "2026-10-30",
-        "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/",
         "category": "事業・投資"
       }
     ]
