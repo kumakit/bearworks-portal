@@ -14,11 +14,15 @@ const label = (code: string) => {
 };
 const timeLabel = (value: unknown) => new Date(Number(value)).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false });
 const historyTimeLabel = (value: string) => new Date(value).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" });
-const historyComparisonNote = (reason: string) => reason === "PREVIOUS_ACCUMULATING"
-  ? "前の30日間の履歴を蓄積中です。"
-  : reason === "PREVIOUS_MISSING" ? "前の30日間の履歴に欠測があるため比較できません。"
-    : reason === "PREVIOUS_SAMPLED" ? "前の30日間に抽出された値があるため比較できません。"
-      : "前の30日間の履歴を確認できないため比較できません。";
+const comparisonReasons: Record<string, string> = {
+  ACCUMULATING: "比較に必要な履歴を蓄積中です。",
+  MISSING: "比較期間の履歴に欠測があります。",
+  SAMPLED: "比較期間に抽出された値があります。",
+  REQUERY_REQUIRED: "時間別履歴の最終再取得を確認できません。",
+  COLLECTION_PENDING: "直前の時間別履歴の保存を確認できません。",
+  REVISION_HOLD: "比較期間の履歴に改訂が見つかり、確認中です。",
+  IDENTITY_MISMATCH: "比較期間の集計条件を確認できません。",
+};
 const historyCurrentNote = (state: string) => state === "ACCUMULATING"
   ? "30日分の時間別履歴を蓄積中です。"
   : state === "MISSING" ? "時間別履歴に欠測があるため、履歴を使った30日表示はできません。"
@@ -112,8 +116,9 @@ export function CloudflareAccessView({ collection, nowUpper, defaultPeriod = "24
       : history.state === "INVALID" ? "時間別履歴の形式を確認できません。"
         : !freshHistory ? "時間別履歴の更新が遅れています。"
           : historyCurrentNote(freshHistory.current.state);
-  const comparison = freshHistory?.comparison;
-  const historyComparison = process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED === "true" && historyCurrent && comparison?.state === "READY" ? comparison : null;
+  const comparisonEnabled = process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED === "true";
+  const comparison = comparisonEnabled ? freshHistory?.matureComparison : undefined;
+  const historyComparison = comparison?.state === "READY" ? comparison : null;
   const series = historyCurrent ? { totalRequests: historyCurrent.totalRequests!, points: historyCurrent.points! } : seriesCheck.usable && seriesBlock.status === "OK" ? seriesBlock.data : null;
   const countries = countryCheck.usable && countryBlock.status === "OK" ? countryBlock.data : null;
   const previous = previousCheck?.usable && previousBlock?.status === "OK" ? previousBlock.data : null;
@@ -121,10 +126,13 @@ export function CloudflareAccessView({ collection, nowUpper, defaultPeriod = "24
   const selectedCountry = countries?.countries.find(item => item.code === selected);
   const periodLabel = period === "24h" ? "24時間" : period === "7d" ? "7日間" : "30日間";
   const compareText = period === "30d" ? historyComparison
-    ? `前の30日間との差 ${historyComparison.difference >= 0 ? "+" : "−"}${number(Math.abs(historyComparison.difference))} 件${historyComparison.percent === null ? "（前期間が0件のため増減率は算出できません）" : `（${historyComparison.percent >= 0 ? "+" : ""}${historyComparison.percent.toFixed(1)}%）`}。保存した1時間集計同士の比較です。`
-    : historyCurrent ? process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED === "true" && comparison?.state === "UNAVAILABLE"
-      ? historyComparisonNote(comparison.reason) : "前期間比較を準備中です。"
-      : historyDisplayEnabled ? `${historyUnavailable} 前期間比較は利用できません。` : "この期間は前期間比較に対応していません。" : previous && series
+    ? `前の30日間との差 ${historyComparison.difference >= 0 ? "+" : "−"}${number(Math.abs(historyComparison.difference))} 件${historyComparison.percent === null ? "（前期間が0件のため増減率は算出できません）" : `（${historyComparison.percent >= 0 ? "+" : ""}${historyComparison.percent.toFixed(1)}%）`}。再取得を確認した集計です。`
+    : comparison?.state === "UNAVAILABLE"
+      ? comparisonReasons[comparison.reason] ?? "比較に必要な履歴を確認できません。"
+      : comparisonEnabled && history?.value?.matureComparison && !freshHistory
+        ? "比較データの更新が遅れています。"
+        : historyCurrent ? "前期間比較を準備中です。"
+          : historyDisplayEnabled ? `${historyUnavailable} 前期間比較は利用できません。` : "この期間は前期間比較に対応していません。" : previous && series
     ? `前期間との差 ${series.totalRequests - previous.totalRequests >= 0 ? "+" : "−"}${number(Math.abs(series.totalRequests - previous.totalRequests))} 件${previous.totalRequests > 0 ? `（${series.totalRequests - previous.totalRequests >= 0 ? "+" : ""}${((series.totalRequests - previous.totalRequests) / previous.totalRequests * 100).toFixed(1)}%）` : "（前期間が0件のため増減率は算出できません）"}。${seriesBlock.precision === "estimated" ? "推計値同士の参考比較です。" : "同じ集計条件で比較しています。"}`
     : period === "24h" && !previousBlock?.attemptedAt ? "比較データを準備中です。"
       : previousCheck ? `${previousCheck.state}：${previousCheck.reason}` : "比較データを準備中です。";
@@ -135,7 +143,15 @@ export function CloudflareAccessView({ collection, nowUpper, defaultPeriod = "24
     </fieldset>
     <section className="grid gap-4 sm:grid-cols-3" aria-label="アクセスの概要">
       <div className={panel}><h2 className="text-sm font-semibold text-muted">アクセス数（{periodLabel}）</h2><p className="text-2xl font-bold mt-2">{series ? `${number(series.totalRequests)} 件` : "未確認"}</p><p className="text-xs mt-2">HTTP リクエスト数</p></div>
-      <div className={panel}><h2 className="text-sm font-semibold text-muted">{period === "30d" ? "前期間との比較" : `前の${periodLabel}との比較`}</h2><p className="text-sm font-bold mt-2">{period === "30d" ? compareText : series ? compareText : "未確認"}</p><p className="text-xs mt-2">{period === "30d" ? historyComparison ? "両期間の時間別履歴が揃った場合に表示します" : historyCurrent ? "同じ集計条件の前期間が揃うと表示します" : "履歴が揃うまでは比較できません" : "同じ条件の値が揃った場合に表示します"}</p></div>
+      <div className={panel}>
+        <h2 className="text-sm font-semibold text-muted">{period === "30d" ? "前期間との比較" : `前の${periodLabel}との比較`}</h2>
+        <p className="text-sm font-bold mt-2">{period === "30d" || series ? compareText : "未確認"}</p>
+        {period === "30d" && comparison ? <div className="text-xs mt-2">
+          <p>比較対象（JST） {historyTimeLabel(comparison.currentStart)} ～ {historyTimeLabel(comparison.referenceEnd)}</p>
+          <p>前期間（JST） {historyTimeLabel(comparison.previousStart)} ～ {historyTimeLabel(comparison.currentStart)}</p>
+          <p>推移グラフとは集計期間が異なります。</p>
+        </div> : <p className="text-xs mt-2">{period === "30d" ? "履歴が揃うまでは比較できません" : "同じ条件の値が揃った場合に表示します"}</p>}
+      </div>
       <div className={panel}><h2 className="text-sm font-semibold text-muted">集計方法（{periodLabel}）</h2><p className="text-base font-bold mt-2">{series ? historyCurrent ? "保存した時間別集計（抽出なし）" : seriesBlock.precision === "estimated" ? "サンプルから推計" : "今回の取得ではサンプリングなし" : "未確認"}</p><p className="text-xs mt-2">{period === "24h" ? `キャッシュ率：${series && "cacheRate" in series ? series.cacheRate === null || series.cacheRate === undefined ? "算出不能" : `${series.cacheRate}%` : "未確認"}` : "24時間の集計とは別の取得結果です"}</p></div>
     </section>
     <section className={panel} aria-labelledby="access-trend-title">
