@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-30",
+    "daily_summary": "本日のAIニュースは、AIコーディングツール市場における競争激化と資金調達の難航を伝える一方で、エンジニアの生産性格差の拡大やセキュリティリスクの増大、さらには欧州での技術的自立への危機感が浮き彫りになるなど、急速に進むAIの普及と実用化の裏にある課題が多角的に示されています。同時に、サムスンによる実用的な新機能のテストや土木分野での産学官連携といった具体的な活用が進む中、効率化が重視されるAI時代だからこそ、ゲーム開発や企業法務、複雑な合意形成プロセスなどにおいて「人間中心の創造性や手仕事、判断力」の価値が改めて見直される一日となりました。",
+    "articles": [
+      {
+        "title": "Lovableの競合であるインドの「Rocket」が閉鎖へ",
+        "content": "AccelやSalesforce Ventures支援のAI開発ツール「Rocket」が、予定されていた資金調達のキャンセルにより数ヶ月分の資金を残して閉鎖することが判明した。AIコーディングツール市場の競争激化と資金調達環境の厳しさを物語る事例である。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-30",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "サムスン、撮影後の写真の角度を再調整する「Recompose」をテスト中",
+        "content": "SamsungのOne UI 9.5ベータ版のコードから、撮影済みの写真の角度を変更できる「Recompose」機能が発見された。既存のMoveツールを拡張し、ユーザーが構図を後から柔軟に変更できるようにする実用的な機能改善である。",
+        "source": "The Verge",
+        "published_at": "2026-11-30",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "category": "その他"
+      },
+      {
+        "title": "エンジニアの生産性に最大50倍の格差、AI時代の働き方の変化",
+        "content": "サブスク経済の提唱者へのインタビューから、AIの活用度によってエンジニアの生産性に1年で4倍、トップ層では50倍もの格差が開いていることが指摘された。開発組織がAIツールを全社的に導入・最適化する際の重要な示唆となる。",
+        "source": "Google News",
+        "published_at": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YUG5sOHRoQTNiVXNnektrMzM3RFF0aHBJdzlveklVZG5mNmwwVkM2OFlUZTQ2ME1YZmpmY2FDaUxXUmdpcDFzQVNZckRIRGIyalNsM0JxWER0aEdtV1VfUGdfRFB6Y0t4cUJzZG9oWGtRZw?oc=5",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "国交省、土木分野での自律AI推進に向けた産学官連携組織を設置",
+        "content": "国土交通省が土木・建設分野における自律型AIの活用を加速するため、産学官による新しい連携組織を立ち上げたことが報じられた。インフラ業界における人手不足解消や施工の自動化に向けた重要な政策的動きである。",
+        "source": "Google News",
+        "published_at": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jOHl2aXVSWDJUby1aaUhGV0lWdXpJeEtFS0NyMkZJQkU1RUc2RnFNMVdVc2R6bnRrUnNLMXN3UVhKZnpGLXlEckNkWUpocmUzaDk5UzJFckg?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "ウォルター・アイザックソンが語るAI時代の好奇心と創造性",
+        "content": "歴史上の偉大なイノベーターから学ぶ、AI時代における人間の創造性と判断力の重要性についてGoogleの対談で議論された。技術進化が加速する中で、人間ならではの洞察力やアプローチがどのように価値を持つかの示唆を与えている。",
+        "source": "Google AI",
+        "published_at": "2026-11-30",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "『GTA VI』の成功が証明する効率性だけではないゲーム開発の価値",
+        "content": "Anthropicが上場を果たす一方で、人間の手で丹念に作られた超大作ゲーム『Grand Theft Auto VI』が史上最大のエンタメローンチの一つとなった。効率化や自動化が進むAI時代においても、徹底した人間中心のクリエイティブが圧倒的な価値を持つことを示している。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-30",
+        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "ゼロデイ攻撃がAI悪用により拡大する恐れ",
+        "content": "AI技術の発展に伴い、ゼロデイ脆弱性の発見や攻撃コードの生成が自動化・高度化することで、サイバー攻撃の脅威が拡大する懸念が報じられた。セキュリティ実務者にとって、AIを活用した防御力の強化が急務であることを示している。",
+        "source": "Google News",
+        "published_at": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhWXNwVW1PSmg1bUViYmdIcG1NUTYxNnVVOXd2UHpGbVFMMkVTTzZSRHhZa0NyUGFGVVhTbnMyWlN1YUk4alpYOTN4alJPLTdN?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "欧州で高まる「先端AIの属国化」への危機感と自律的技術の必要性",
+        "content": "欧州の政策関係者やメディアから、米国や中国の先端AIへの依存（属国化）を脱却し、独自の技術基盤を展開すべきという強い主張がなされた。グローバルなAI覇権争いと規制・投資動向に大きな影響を与える動きである。",
+        "source": "Google News",
+        "published_at": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlZDRIS0xjdU1XaDlPN2xaamczSW92bjU0dDZaYWh3V1RYQlZiSk5JTERsRF9PTHhmVDVmZGM4RHE0bF9BcXZNb0UxbnM5OFR3WFA0MmV6TFEyVFVRaW9uUmtR?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "リーガルテックを活用した「攻めの企業法務」の要諦",
+        "content": "学習院大学の教授による寄稿で、AIやリーガルテックを単なるコスト削減ではなく攻めの経営・法務に活用するアプローチが解説された。法務部門におけるAI導入の具体的な方向性と実務上の要諦が示されている。",
+        "source": "Google News",
+        "published_at": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aclhyQ0hNWjlvSEhPd0JzN2dNZVQ3cW51QkNEWU9DRGY5enMzc1VFQ0pGYVVZN1VqWEowZTFGTi04TktkZWFRTDN4NERPTzVhbTA1bnJR?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "米国で広がる「バックドアエコノミー」、AI時代の人間的価値の再評価",
+        "content": "AIの普及が進む米国において、自動化しきれない複雑な合意形成や例外処理など「生身の人間」に依存するプロセスに高い価値が見出される動向が報じられた。効率化の限界と、人間が担うべき役割のシフトについての洞察を提供する。",
+        "source": "Google News",
+        "published_at": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yRnM0VUE4NzdOa2JISzYyNHF4eExJelk5Q25IeFYxM1Mxb3VKVS1GdDhIY1NqVFVYVkZ5OXBweGgtakJfSVA1TmJpZUFWZTlKaFJmRTlvblU5TWFjYWZxT0M2dHRZZjN0TFBZaQ?oc=5",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "daily_summary": "本日のAIニュースは、JASRACによるAI生成曲の管理除外やビッグテック間の法廷闘争といった権利・法制面での動きに加え、国内特化型モデルの意義やGitHub Copilotによる開発効率化など実務的な活用が進む様子が報じられています。さらに、AIアシスタントの自動化機能の拡張や組織・金融市場におけるAIの限界と影響が議論される一方、AI株の調整に伴う投資家のポートフォリオ見直しの動きなど、技術の高度化と普及に伴う社会・経済的な適応と葛藤が浮き彫りになった一日となりました。",
     "articles": [
@@ -2489,92 +2575,6 @@
         "source": "TechCrunch",
         "published_at": "2026-11-01",
         "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
-        "category": "事業・投資"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-31",
-    "daily_summary": "本日のAIニュースは、宇宙空間でのエッジAI処理の実証やオープンソースモデルの展開といった技術的な進展が見られる一方で、主要AI企業によるウェブスクレイピング拒否の共通基準導入やアルファベットの株価急落など、ビジネスや著作権を巡る大きな転換点も浮き彫りになりました。",
-    "articles": [
-      {
-        "title": "GoogleのAIチップ搭載衛星が宇宙からの初応答を地球に送信",
-        "content": "GoogleのTPUを搭載した衛星が軌道上で起動し、オンボードのGemma 4モデルを用いて宇宙に関する俳句を作成し地球への送信に成功した。宇宙空間でのエッジAI処理の実証として大きな一歩となる。",
-        "source": "The Verge",
-        "published_at": "2026-10-31",
-        "url": "https://www.theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "Microsoft Research、合成データを用いたCopilot評価手法を解説",
-        "content": "Microsoft Researchは、機密情報を保護しながら複雑な企業環境でのMicrosoft Copilotの信頼性を評価するため、合成データ活用の取り組みを公開した。実データの漏洩リスクを冒さずに実用的なスケールでのテストが可能になり、企業向け導入の信頼性が高まる。",
-        "source": "Microsoft Research",
-        "published_at": "2026-10-31",
-        "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、公的科学データをAI対応させる「Project ProtoStar」発表",
-        "content": "Hugging Faceが公的資金による科学研究データをAIで容易に活用できるようにする「Project ProtoStar」を発表した。学術データのオープンアクセス化とAI研究の加速を同時に狙う。",
-        "source": "Hugging Face",
-        "published_at": "2026-10-31",
-        "url": "https://huggingface.co/blog/announcing-project-protostar",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Appleプラットフォーム向け音声・意思決定オープンモデル「AnySpeechRecognizer」「AnyDecisionModel」登場",
-        "content": "Hugging Face等より、Appleプラットフォームでの動作を想定したオープンな音声認識および意思決定モデル「AnySpeechRecognizer」「AnyDecisionModel」が発表された。デバイス上でのAI活用拡大に寄与する。",
-        "source": "Hugging Face",
-        "published_at": "2026-10-31",
-        "url": "https://huggingface.co/blog/anydecisionmodel",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "主要AI企業、ウェブスクレイピング拒否の共通新基準を導入へ",
-        "content": "OpenAI、Google、Microsoft、Anthropicなどの主要AI企業が、パブリッシャーがAI学習用スクレイピングを一括で拒否できる新しい共通標準の採用を表明した。個別の設定を不要にし、コンテンツホルダーとの権利関係を整理する業界横断の大きな一歩となる。",
-        "source": "The Verge",
-        "published_at": "2026-10-31",
-        "url": "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Google DeepMind、宇宙空間のTPUでGemma 4を稼働させ詩を生成",
-        "content": "Googleが初のデータセンター用衛星を軌道上に打ち上げ、宇宙空間のTPU上でGemma 4モデルを稼働させて詩を生成することに成功した。宇宙エッジAIの可能性を示す実験的なマイルストーンとなる。",
-        "source": "TechCrunch",
-        "published_at": "2026-10-31",
-        "url": "https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "GitHub Copilot、アプリセッションをVS Codeへ引き継ぐ機能を提供",
-        "content": "GitHub Copilotアプリでの会話やコード変更、文脈を維持したままVS Code上のエージェントセッションへ移行する手順が公開された。開発者はプラットフォーム間でシームレスに作業を継続でき、コーディングの生産性が向上する。",
-        "source": "GitHub AI",
-        "published_at": "2026-10-31",
-        "url": "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、ウェブサイト向けAI学習拒否シグナル共通化を発表",
-        "content": "OpenAIがウェブサイト運営者がAI学習の意向を複数プロバイダーへ一括で伝える共通のrobots.txtシグナルを尊重する方針を表明した。これにより、クリエイターやメディアは個別の設定の手間を省きながら、効率的にデータスクレイピングを制御できるようになる。",
-        "source": "OpenAI",
-        "published_at": "2026-10-31",
-        "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Zest、テキストで飲食店予約を行うAIコンシェルジュを発表",
-        "content": "Zestが提供する新しいAIエージェントは、グループ全員の好みを統合してレストランの候補を投票で絞り込み、テキストベースで予約まで完了させることができる。日常の幹事タスクを完全に自動化し、実用的なAIエージェントのユースケースを提示する。",
-        "source": "TechCrunch",
-        "published_at": "2026-10-31",
-        "url": "https://techcrunch.com/2026/10/30/zests-new-ai-agent-finds-restaurants-and-books-reservations-over-text/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "アルファベット株13%安、時価総額80兆円消失 AIによる検索収益圧迫への懸念",
-        "content": "アルファベットの株価が13%下落し、時価総額80兆円が消失した。AI台頭による検索事業の収益圧迫への懸念が市場で強まっていることを示している。",
-        "source": "Google News",
-        "published_at": "2026-10-31",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vVy1qclN0S3JtNzNyTzJwc0lfRERySVJYOUFEVUdPczBlUVc5T01JRE9xdGVqbWlmbE4zdDBiaDdKR0VmeE1wZUdGUHhtLTl3Qng2NDg5a21icW5VNWJKTEpsN0hyNkRvcWFFdw?oc=5",
         "category": "事業・投資"
       }
     ]

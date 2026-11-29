@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-10-31",
+    "daily_summary": "本日のAIニュースは、宇宙空間でのエッジAI処理の実証やオープンソースモデルの展開といった技術的な進展が見られる一方で、主要AI企業によるウェブスクレイピング拒否の共通基準導入やアルファベットの株価急落など、ビジネスや著作権を巡る大きな転換点も浮き彫りになりました。",
+    "articles": [
+      {
+        "title": "GoogleのAIチップ搭載衛星が宇宙からの初応答を地球に送信",
+        "content": "GoogleのTPUを搭載した衛星が軌道上で起動し、オンボードのGemma 4モデルを用いて宇宙に関する俳句を作成し地球への送信に成功した。宇宙空間でのエッジAI処理の実証として大きな一歩となる。",
+        "source": "The Verge",
+        "published_at": "2026-10-31",
+        "url": "https://www.theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Microsoft Research、合成データを用いたCopilot評価手法を解説",
+        "content": "Microsoft Researchは、機密情報を保護しながら複雑な企業環境でのMicrosoft Copilotの信頼性を評価するため、合成データ活用の取り組みを公開した。実データの漏洩リスクを冒さずに実用的なスケールでのテストが可能になり、企業向け導入の信頼性が高まる。",
+        "source": "Microsoft Research",
+        "published_at": "2026-10-31",
+        "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、公的科学データをAI対応させる「Project ProtoStar」発表",
+        "content": "Hugging Faceが公的資金による科学研究データをAIで容易に活用できるようにする「Project ProtoStar」を発表した。学術データのオープンアクセス化とAI研究の加速を同時に狙う。",
+        "source": "Hugging Face",
+        "published_at": "2026-10-31",
+        "url": "https://huggingface.co/blog/announcing-project-protostar",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Appleプラットフォーム向け音声・意思決定オープンモデル「AnySpeechRecognizer」「AnyDecisionModel」登場",
+        "content": "Hugging Face等より、Appleプラットフォームでの動作を想定したオープンな音声認識および意思決定モデル「AnySpeechRecognizer」「AnyDecisionModel」が発表された。デバイス上でのAI活用拡大に寄与する。",
+        "source": "Hugging Face",
+        "published_at": "2026-10-31",
+        "url": "https://huggingface.co/blog/anydecisionmodel",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "主要AI企業、ウェブスクレイピング拒否の共通新基準を導入へ",
+        "content": "OpenAI、Google、Microsoft、Anthropicなどの主要AI企業が、パブリッシャーがAI学習用スクレイピングを一括で拒否できる新しい共通標準の採用を表明した。個別の設定を不要にし、コンテンツホルダーとの権利関係を整理する業界横断の大きな一歩となる。",
+        "source": "The Verge",
+        "published_at": "2026-10-31",
+        "url": "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Google DeepMind、宇宙空間のTPUでGemma 4を稼働させ詩を生成",
+        "content": "Googleが初のデータセンター用衛星を軌道上に打ち上げ、宇宙空間のTPU上でGemma 4モデルを稼働させて詩を生成することに成功した。宇宙エッジAIの可能性を示す実験的なマイルストーンとなる。",
+        "source": "TechCrunch",
+        "published_at": "2026-10-31",
+        "url": "https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "GitHub Copilot、アプリセッションをVS Codeへ引き継ぐ機能を提供",
+        "content": "GitHub Copilotアプリでの会話やコード変更、文脈を維持したままVS Code上のエージェントセッションへ移行する手順が公開された。開発者はプラットフォーム間でシームレスに作業を継続でき、コーディングの生産性が向上する。",
+        "source": "GitHub AI",
+        "published_at": "2026-10-31",
+        "url": "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAI、ウェブサイト向けAI学習拒否シグナル共通化を発表",
+        "content": "OpenAIがウェブサイト運営者がAI学習の意向を複数プロバイダーへ一括で伝える共通のrobots.txtシグナルを尊重する方針を表明した。これにより、クリエイターやメディアは個別の設定の手間を省きながら、効率的にデータスクレイピングを制御できるようになる。",
+        "source": "OpenAI",
+        "published_at": "2026-10-31",
+        "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Zest、テキストで飲食店予約を行うAIコンシェルジュを発表",
+        "content": "Zestが提供する新しいAIエージェントは、グループ全員の好みを統合してレストランの候補を投票で絞り込み、テキストベースで予約まで完了させることができる。日常の幹事タスクを完全に自動化し、実用的なAIエージェントのユースケースを提示する。",
+        "source": "TechCrunch",
+        "published_at": "2026-10-31",
+        "url": "https://techcrunch.com/2026/10/30/zests-new-ai-agent-finds-restaurants-and-books-reservations-over-text/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "アルファベット株13%安、時価総額80兆円消失 AIによる検索収益圧迫への懸念",
+        "content": "アルファベットの株価が13%下落し、時価総額80兆円が消失した。AI台頭による検索事業の収益圧迫への懸念が市場で強まっていることを示している。",
+        "source": "Google News",
+        "published_at": "2026-10-31",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vVy1qclN0S3JtNzNyTzJwc0lfRERySVJYOUFEVUdPczBlUVc5T01JRE9xdGVqbWlmbE4zdDBiaDdKR0VmeE1wZUdGUHhtLTl3Qng2NDg5a21icW5VNWJKTEpsN0hyNkRvcWFFdw?oc=5",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-10-30",
     "daily_summary": "本日のAIニュースは、最新モデルの登場やHugging Faceでのアップデート、Google Geminiの機能拡張といった技術・サービスの進化が伝えられる一方で、AIエージェントによる数学の巨大定理証明や大規模な買収など実用化の加速が目立ちます。他方で、MicrosoftにおけるAI活用に伴う大規模な早期退職優遇制度の提示や、ダウンロードフォルダ等でのAI利用におけるマルウェア感染リスクの指摘など、雇用やセキュリティ面での深刻な課題も浮き彫りになっており、OpenAIによる「Model Spec」の更新やミスアライメント検出の取り組みを含め、技術の急速な発展と安全性・ガバナンスのバランスが重要な局面を迎えていることを示す一日となりました。",
     "articles": [
