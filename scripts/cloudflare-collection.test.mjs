@@ -55,6 +55,15 @@ const withHistory = () => {
     comparison: { state: "READY", difference: 0, percent: 0 } };
   return root;
 };
+const withGraphHistory = () => {
+  const root = withHistory();
+  const { previous, comparison, ...graph } = root.history30d;
+  root.history30d = {
+    ...graph, schemaVersion: 2,
+    provisionalStart: new Date(Date.parse(graph.referenceEnd) - 48 * 3600000).toISOString(),
+  };
+  return root;
+};
 const withSecurity = () => {
   const root = withPhase2Periods();
   for (const [key, hours] of [["securityTrend24h", 24], ["securityTrend7d", 168], ["securityTrend30d", 720]]) {
@@ -181,6 +190,47 @@ test("period selector renders 24h, adaptive 7d and adaptive 30d data with period
   const oneDay = accessHtml(root, "24h");
   assert.match(oneDay, /キャッシュ率：40%/);
   assert.match(oneDay, /前期間との差 \+20 件（\+25\.0%）/);
+});
+
+test("graph-only history labels provisional hours and isolates invalid or expired data", () => {
+  const oldDisplay = process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_30D_ENABLED;
+  const oldCompare = process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED;
+  try {
+    process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_30D_ENABLED = "true";
+    process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED = "true";
+    const root = withGraphHistory();
+    assert.equal(parsed(root).history30d.state, "OK");
+    const output = accessHtml(root, "30d");
+    assert.match(output, /期間末尾までの48時間は暫定値/);
+    assert.match(output, /更新時刻/);
+    assert.match(output, /前期間比較を準備中/);
+    assert.doesNotMatch(output, /前の30日間との差/);
+    assert.match(accessHtml(root, "30d", NOW + 2 * 3600000), /時間別履歴の更新が遅れています/);
+    for (const tamper of [
+      history => { history.previous = null; },
+      history => { history.comparison = null; },
+      history => { history.provisionalStart = history.referenceEnd; },
+      history => { history.current.points.pop(); },
+    ]) {
+      const invalid = structuredClone(root);
+      tamper(invalid.history30d);
+      assert.equal(parsed(invalid).history30d.state, "INVALID");
+      assert.match(accessHtml(invalid, "30d"), /従来の30日集計を表示しています/);
+    }
+    const noSeries = structuredClone(root);
+    delete noSeries.trafficSeries30d;
+    noSeries.history30d.current = {
+      ...noSeries.history30d.current, state: "MISSING", points: null, totalRequests: null,
+    };
+    assert.match(accessHtml(noSeries, "30d"), /時間別履歴に欠測.*従来の30日集計も利用できません/);
+    delete root.history30d;
+    assert.match(accessHtml(root, "30d"), /履歴の配信を待っています/);
+  } finally {
+    if (oldDisplay === undefined) delete process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_30D_ENABLED;
+    else process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_30D_ENABLED = oldDisplay;
+    if (oldCompare === undefined) delete process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED;
+    else process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED = oldCompare;
+  }
 });
 
 test("hourly history is optional and a malformed block cannot alter existing access results", () => {
@@ -614,6 +664,14 @@ test("API auth/config, successful servedAt, no-store and all explicit method rej
     const body = await (await route.GET(authenticated)).json(); assert.equal(body.responseMeta.clockMaxUncertaintySeconds, null);
   }
   for (const method of ["POST", "PUT", "PATCH", "DELETE"]) { response = await route[method](); assert.equal(response.status, 405); noStore(response); }
+  globalThis.fetch = async () => Response.json({ cloudflareCollection: withGraphHistory() });
+  response = await route.GET(authenticated);
+  assert.equal(response.status, 200);
+  noStore(response);
+  const graph = (await response.json()).cloudflareCollection.history30d;
+  assert.equal(graph.current.points.length, 720);
+  assert.equal("previous" in graph, false);
+  assert.equal("comparison" in graph, false);
   for (const upstream of [() => Response.json({}, { status: 403 }), () => Response.json(null), () => new Response("invalid JSON"), () => { throw new Error("synthetic private exception"); }]) {
     globalThis.fetch = async () => upstream(); response = await route.GET(authenticated); assert.equal(response.status, 500); noStore(response); const text = await response.text(); assert.doesNotMatch(text, /responseMeta|cloudflareCollection|private exception/);
   }

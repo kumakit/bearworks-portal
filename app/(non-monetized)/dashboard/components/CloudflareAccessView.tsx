@@ -13,6 +13,7 @@ const label = (code: string) => {
   return name && name !== code ? name : `不明な地域（${code}）`;
 };
 const timeLabel = (value: unknown) => new Date(Number(value)).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false });
+const historyTimeLabel = (value: string) => new Date(value).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" });
 const historyComparisonNote = (reason: string) => reason === "PREVIOUS_ACCUMULATING"
   ? "前の30日間の履歴を蓄積中です。"
   : reason === "PREVIOUS_MISSING" ? "前の30日間の履歴に欠測があるため比較できません。"
@@ -111,7 +112,8 @@ export function CloudflareAccessView({ collection, nowUpper, defaultPeriod = "24
       : history.state === "INVALID" ? "時間別履歴の形式を確認できません。"
         : !freshHistory ? "時間別履歴の更新が遅れています。"
           : historyCurrentNote(freshHistory.current.state);
-  const historyComparison = process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED === "true" && historyCurrent && freshHistory?.comparison.state === "READY" ? freshHistory.comparison : null;
+  const comparison = freshHistory?.comparison;
+  const historyComparison = process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED === "true" && historyCurrent && comparison?.state === "READY" ? comparison : null;
   const series = historyCurrent ? { totalRequests: historyCurrent.totalRequests!, points: historyCurrent.points! } : seriesCheck.usable && seriesBlock.status === "OK" ? seriesBlock.data : null;
   const countries = countryCheck.usable && countryBlock.status === "OK" ? countryBlock.data : null;
   const previous = previousCheck?.usable && previousBlock?.status === "OK" ? previousBlock.data : null;
@@ -120,8 +122,8 @@ export function CloudflareAccessView({ collection, nowUpper, defaultPeriod = "24
   const periodLabel = period === "24h" ? "24時間" : period === "7d" ? "7日間" : "30日間";
   const compareText = period === "30d" ? historyComparison
     ? `前の30日間との差 ${historyComparison.difference >= 0 ? "+" : "−"}${number(Math.abs(historyComparison.difference))} 件${historyComparison.percent === null ? "（前期間が0件のため増減率は算出できません）" : `（${historyComparison.percent >= 0 ? "+" : ""}${historyComparison.percent.toFixed(1)}%）`}。保存した1時間集計同士の比較です。`
-    : historyCurrent ? process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED === "true" && freshHistory?.comparison.state === "UNAVAILABLE"
-      ? historyComparisonNote(freshHistory.comparison.reason) : "前期間比較を準備中です。"
+    : historyCurrent ? process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED === "true" && comparison?.state === "UNAVAILABLE"
+      ? historyComparisonNote(comparison.reason) : "前期間比較を準備中です。"
       : historyDisplayEnabled ? `${historyUnavailable} 前期間比較は利用できません。` : "この期間は前期間比較に対応していません。" : previous && series
     ? `前期間との差 ${series.totalRequests - previous.totalRequests >= 0 ? "+" : "−"}${number(Math.abs(series.totalRequests - previous.totalRequests))} 件${previous.totalRequests > 0 ? `（${series.totalRequests - previous.totalRequests >= 0 ? "+" : ""}${((series.totalRequests - previous.totalRequests) / previous.totalRequests * 100).toFixed(1)}%）` : "（前期間が0件のため増減率は算出できません）"}。${seriesBlock.precision === "estimated" ? "推計値同士の参考比較です。" : "同じ集計条件で比較しています。"}`
     : period === "24h" && !previousBlock?.attemptedAt ? "比較データを準備中です。"
@@ -144,6 +146,7 @@ export function CloudflareAccessView({ collection, nowUpper, defaultPeriod = "24
         <p className="text-sm mt-2">この{periodLabel}には {number(series.totalRequests)} 件の HTTP リクエストがありました。{historyCurrent ? "保存した時間別集計です。今回の取得ではサンプリングされていません。" : seriesBlock.precision === "estimated" ? "サンプルからの推計値です。" : "今回の取得ではサンプリングされていません。"}</p>
         <p className="text-xs mt-1">期間：{new Date(timestamp(historyCurrent?.windowStart ?? seriesBlock.windowStart)!).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" })} ～ {new Date(timestamp(historyCurrent?.windowEnd ?? seriesBlock.windowEnd)!).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" })} JST。末尾の進行中の時間は含めません。</p>
         {historyCurrent && <p className="text-xs mt-1">この推移と国別アクセスは取得方法と時間の区切りが異なるため、合計が一致しない場合があります。</p>}
+        {historyCurrent && freshHistory?.provisionalStart && <p className="text-xs mt-1">更新時刻 {historyTimeLabel(freshHistory.generatedAt)} JST。{historyTimeLabel(freshHistory.provisionalStart)} JST から期間末尾までの48時間は暫定値で、後から更新される場合があります。</p>}
         <div className="h-64 mt-4" role="img" aria-label={`${periodLabel}の時間別リクエスト数。各時刻の値は下の表で確認できます。`}>
           <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 320, height: 256 }}>
             <AreaChart data={points} margin={{ left: 0, right: 12, top: 8, bottom: 4 }}><CartesianGrid strokeDasharray="3 3" />

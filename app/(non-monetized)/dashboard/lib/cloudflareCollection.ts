@@ -20,7 +20,15 @@ export interface CollectionBlock<T> {
   invalid: boolean;
 }
 export interface HistoryWindow30d { state: string; windowStart: string; windowEnd: string; totalRequests: number | null; points: { hour: string; requests: number }[] | null }
-export interface History30d { generatedAt: string; referenceEnd: string; current: HistoryWindow30d; previous: HistoryWindow30d; comparison: { state: "READY"; difference: number; percent: number | null } | { state: "UNAVAILABLE"; reason: string } }
+type HistoryComparison = { state: "READY"; difference: number; percent: number | null } | { state: "UNAVAILABLE"; reason: string };
+export type History30d = {
+  generatedAt: string;
+  referenceEnd: string;
+  current: HistoryWindow30d;
+} & (
+  { provisionalStart: string; comparison?: never }
+  | { provisionalStart?: never; previous: HistoryWindow30d; comparison: HistoryComparison }
+);
 export type HistoryParse = { state: "ABSENT" | "INVALID" | "OK"; value: History30d | null };
 export type Collection = { [K in BlockKey]: CollectionBlock<DataByKey[K]> } & { schemaVersion: 1 | 2 | null; history30d?: HistoryParse };
 export const BLOCK_KEYS: BlockKey[] = ["traffic24h", "summary", "topRules", "topPaths", "topASNs", "timeline", "pagesMonth"];
@@ -170,14 +178,21 @@ function historyWindow(raw: unknown, expectedEnd: number): HistoryWindow30d | nu
 /** Extra history data is optional and cannot invalidate the existing Cloudflare blocks. */
 export function parseHistory30d(raw: unknown, expectedRunId: string): HistoryParse {
   if (raw === undefined) return historyAbsent();
-  if (!record(raw) || raw.schemaVersion !== 1 || raw.runId !== expectedRunId ||
+  if (!record(raw) || (raw.schemaVersion !== 1 && raw.schemaVersion !== 2) || raw.runId !== expectedRunId ||
       raw.dataset !== "httpRequests1hGroups" || raw.aggregation !== "UTC_HOUR_SUM_REQUESTS" ||
       !record(raw.scope) || raw.scope.kind !== "ZONE" || raw.scope.label !== "設定されたCloudflareゾーン全体") return historyInvalid();
   const generated = timestamp(raw.generatedAt), end = timestamp(raw.referenceEnd);
   if (generated === null || end === null || end % 3600000 || generated - end < 3600000 || generated - end >= 7200000) return historyInvalid();
   const current = historyWindow(raw.current, end);
+  if (!current) return historyInvalid();
+  const base = { generatedAt: raw.generatedAt as string, referenceEnd: raw.referenceEnd as string, current };
+  if (raw.schemaVersion === 2) {
+    const provisionalStart = timestamp(raw.provisionalStart);
+    if (provisionalStart !== end - 48 * 3600000 || "previous" in raw || "comparison" in raw) return historyInvalid();
+    return { state: "OK", value: { ...base, provisionalStart: raw.provisionalStart as string } };
+  }
   const previous = historyWindow(raw.previous, end - 720 * 3600000);
-  if (!current || !previous || !record(raw.comparison)) return historyInvalid();
+  if (!previous || !record(raw.comparison)) return historyInvalid();
   const comparison = raw.comparison;
   if (current.state === "READY" && previous.state === "READY") {
     const difference = current.totalRequests! - previous.totalRequests!;
@@ -190,8 +205,7 @@ export function parseHistory30d(raw: unknown, expectedRunId: string): HistoryPar
     const common = current.state === previous.state && current.state !== "READY" ? current.state : null;
     if (comparison.state !== "UNAVAILABLE" || comparison.reason !== expected && comparison.reason !== common) return historyInvalid();
   }
-  return { state: "OK", value: { generatedAt: raw.generatedAt as string, referenceEnd: raw.referenceEnd as string,
-    current, previous, comparison: comparison as unknown as History30d["comparison"] } };
+  return { state: "OK", value: { ...base, previous, comparison: comparison as unknown as HistoryComparison } };
 }
 
 export function historyFresh(history: HistoryParse | undefined, nowUpper: number | null): history is HistoryParse & { value: History30d } {
