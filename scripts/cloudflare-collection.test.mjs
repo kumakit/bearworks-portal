@@ -64,6 +64,16 @@ const withGraphHistory = () => {
   };
   return root;
 };
+const withMatureComparison = () => {
+  const root = withGraphHistory();
+  const iso = offset => new Date(NOW - offset * 3600000).toISOString();
+  root.history30d.matureComparison = {
+    state: "READY", publicationBoundary: iso(0), collectionBoundary: iso(1),
+    referenceEnd: iso(48), currentStart: iso(48 + 720), previousStart: iso(48 + 1440),
+    currentTotal: 1440, previousTotal: 720, difference: 720, percent: 100,
+  };
+  return root;
+};
 const withSecurity = () => {
   const root = withPhase2Periods();
   for (const [key, hours] of [["securityTrend24h", 24], ["securityTrend7d", 168], ["securityTrend30d", 720]]) {
@@ -233,6 +243,46 @@ test("graph-only history labels provisional hours and isolates invalid or expire
   }
 });
 
+test("mature comparison requires its own flag, boundaries and fresh publication", t => {
+  const names = ["NEXT_PUBLIC_CLOUDFLARE_HISTORY_30D_ENABLED", "NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED"];
+  const saved = Object.fromEntries(names.map(name => [name, process.env[name]]));
+  t.after(() => {
+    for (const name of names) {
+      if (saved[name] === undefined) delete process.env[name];
+      else process.env[name] = saved[name];
+    }
+  });
+  const root = withMatureComparison();
+  process.env[names[0]] = "true";
+  process.env[names[1]] = "false";
+  assert.doesNotMatch(accessHtml(root, "30d"), /前の30日間との差/);
+  process.env[names[1]] = "true";
+  const ready = accessHtml(root, "30d");
+  assert.match(ready, /前の30日間との差 \+720 件（\+100\.0%）/);
+  assert.match(ready, /比較対象（JST）/);
+  assert.match(ready, /前期間（JST）/);
+  assert.match(ready, /推移グラフとは集計期間が異なります/);
+  assert.doesNotMatch(accessHtml(root, "7d"), /比較対象（JST）/);
+  assert.match(accessHtml(root, "30d", NOW + 7200000), /比較データの更新が遅れています/);
+  assert.doesNotMatch(accessHtml(root, "30d", NOW + 7200000), /前の30日間との差/);
+  const comparison = root.history30d.matureComparison;
+  Object.assign(comparison, { previousTotal: 0, difference: 1440, percent: null });
+  assert.match(accessHtml(root, "30d"), /前期間が0件のため増減率は算出できません/);
+  comparison.collectionBoundary = new Date(NOW - 7200000).toISOString();
+  assert.match(accessHtml(root, "30d"), /比較に必要な履歴を確認できません/);
+  assert.match(accessHtml(root, "30d"), /保存した時間別集計（抽出なし）/);
+  const { collectionBoundary, currentTotal, previousTotal, difference, percent, ...periods } = comparison;
+  for (const [reason, expected] of [
+    ["REQUERY_REQUIRED", /最終再取得を確認できません/],
+    ["REVISION_HOLD", /改訂が見つかり/],
+    ["COLLECTION_PENDING", /直前の時間別履歴の保存を確認できません/],
+  ]) {
+    root.history30d.matureComparison = { ...periods, state: "UNAVAILABLE", reason };
+    assert.match(accessHtml(root, "30d"), expected);
+    assert.doesNotMatch(accessHtml(root, "30d"), /前の30日間との差/);
+  }
+});
+
 test("hourly history is optional and a malformed block cannot alter existing access results", () => {
   const root = withHistory();
   assert.equal(parsed(root).history30d.state, "OK");
@@ -261,14 +311,14 @@ test("30-day hourly display and same-source comparison require separate flags an
     assert.match(displayOnly, /前期間比較を準備中/);
     assert.match(displayOnly, /合計が一致しない場合があります/);
     process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED = "true";
-    assert.match(accessHtml(root, "30d"), /前の30日間との差 \+0 件（\+0\.0%）/);
+    assert.doesNotMatch(accessHtml(root, "30d"), /前の30日間との差/);
     const incomplete = structuredClone(root);
     incomplete.history30d.previous = { ...incomplete.history30d.previous, state: "ACCUMULATING", totalRequests: null, points: null };
     incomplete.history30d.comparison = { state: "UNAVAILABLE", reason: "PREVIOUS_ACCUMULATING" };
-    assert.match(accessHtml(incomplete, "30d"), /前の30日間の履歴を蓄積中/);
+    assert.match(accessHtml(incomplete, "30d"), /前期間比較を準備中/);
     incomplete.history30d.previous.state = "MISSING";
     incomplete.history30d.comparison.reason = "PREVIOUS_MISSING";
-    assert.match(accessHtml(incomplete, "30d"), /欠測があるため比較できません/);
+    assert.doesNotMatch(accessHtml(incomplete, "30d"), /前の30日間との差/);
     const sampled = structuredClone(root);
     sampled.history30d.current = { ...sampled.history30d.current, state: "SAMPLED", totalRequests: null, points: null };
     sampled.history30d.comparison = { state: "UNAVAILABLE", reason: "CURRENT_SAMPLED" };
@@ -645,7 +695,8 @@ test("clock rejects missing config, excessive latency and contradictory resync",
 });
 
 test("API auth/config, successful servedAt, no-store and all explicit method rejections", async t => {
-  const names = ["DASHBOARD_API_TOKEN", "DASHBOARD_CLOCK_MAX_UNCERTAINTY_SECONDS", "DASHBOARD_CLOCK_RESYNC_INTERVAL_SECONDS"];
+  const names = ["DASHBOARD_API_TOKEN", "DASHBOARD_CLOCK_MAX_UNCERTAINTY_SECONDS", "DASHBOARD_CLOCK_RESYNC_INTERVAL_SECONDS",
+    "NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED"];
   const saved = Object.fromEntries(names.map(n => [n, process.env[n]])); const oldFetch = globalThis.fetch;
   t.after(() => { globalThis.fetch = oldFetch; for (const n of names) saved[n] === undefined ? delete process.env[n] : process.env[n] = saved[n]; });
   let calls = 0;
@@ -664,7 +715,8 @@ test("API auth/config, successful servedAt, no-store and all explicit method rej
     const body = await (await route.GET(authenticated)).json(); assert.equal(body.responseMeta.clockMaxUncertaintySeconds, null);
   }
   for (const method of ["POST", "PUT", "PATCH", "DELETE"]) { response = await route[method](); assert.equal(response.status, 405); noStore(response); }
-  globalThis.fetch = async () => Response.json({ cloudflareCollection: withGraphHistory() });
+  process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED = "false";
+  globalThis.fetch = async () => Response.json({ cloudflareCollection: withMatureComparison() });
   response = await route.GET(authenticated);
   assert.equal(response.status, 200);
   noStore(response);
@@ -672,6 +724,17 @@ test("API auth/config, successful servedAt, no-store and all explicit method rej
   assert.equal(graph.current.points.length, 720);
   assert.equal("previous" in graph, false);
   assert.equal("comparison" in graph, false);
+  assert.equal("matureComparison" in graph, false);
+  globalThis.fetch = async () => Response.json({ cloudflareCollection: withHistory() });
+  const legacy = (await (await route.GET(authenticated)).json()).cloudflareCollection;
+  assert.equal("previous" in legacy.history30d, false);
+  assert.equal("comparison" in legacy.history30d, false);
+  assert.equal(parsed(legacy).history30d.state, "OK");
+  process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED = "true";
+  globalThis.fetch = async () => Response.json({ cloudflareCollection: withMatureComparison() });
+  response = await route.GET(authenticated);
+  noStore(response);
+  assert.equal((await response.json()).cloudflareCollection.history30d.matureComparison.state, "READY");
   for (const upstream of [() => Response.json({}, { status: 403 }), () => Response.json(null), () => new Response("invalid JSON"), () => { throw new Error("synthetic private exception"); }]) {
     globalThis.fetch = async () => upstream(); response = await route.GET(authenticated); assert.equal(response.status, 500); noStore(response); const text = await response.text(); assert.doesNotMatch(text, /responseMeta|cloudflareCollection|private exception/);
   }

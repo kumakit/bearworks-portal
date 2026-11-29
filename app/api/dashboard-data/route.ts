@@ -66,6 +66,16 @@ export async function GET(request: NextRequest) {
     if (!data || typeof data !== "object" || Array.isArray(data)) {
       throw new Error("InvalidDashboardResponse");
     }
+    const collection = (data as { cloudflareCollection?: { history30d?: unknown } }).cloudflareCollection;
+    const history = collection?.history30d;
+    if (history && typeof history === "object" && !Array.isArray(history)) {
+      const block = history as Record<string, unknown>;
+      delete block.previous;
+      delete block.comparison;
+      if (process.env.NEXT_PUBLIC_CLOUDFLARE_HISTORY_COMPARE_ENABLED !== "true") {
+        delete block.matureComparison;
+      }
+    }
 
     // 4. 成功時もキャッシュ無効化ヘッダーを付与して返却
     return NextResponse.json({ ...data, responseMeta: {

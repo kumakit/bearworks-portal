@@ -25,9 +25,14 @@ export type History30d = {
   generatedAt: string;
   referenceEnd: string;
   current: HistoryWindow30d;
+  matureComparison?: MatureComparison;
 } & (
   { provisionalStart: string; comparison?: never }
-  | { provisionalStart?: never; previous: HistoryWindow30d; comparison: HistoryComparison }
+  | { provisionalStart?: never; previous?: HistoryWindow30d; comparison?: HistoryComparison }
+);
+type MatureComparison = { previousStart: string; currentStart: string; referenceEnd: string } & (
+  { state: "READY"; difference: number; percent: number | null }
+  | { state: "UNAVAILABLE"; reason: string }
 );
 export type HistoryParse = { state: "ABSENT" | "INVALID" | "OK"; value: History30d | null };
 export type Collection = { [K in BlockKey]: CollectionBlock<DataByKey[K]> } & { schemaVersion: 1 | 2 | null; history30d?: HistoryParse };
@@ -175,6 +180,39 @@ function historyWindow(raw: unknown, expectedEnd: number): HistoryWindow30d | nu
   return total === raw.totalRequests ? raw as unknown as HistoryWindow30d : null;
 }
 
+function matureComparison(raw: unknown, generated: number): MatureComparison | undefined {
+  if (raw === undefined) return undefined;
+  const HOUR = 3600000;
+  const boundary = Math.floor(generated / HOUR) * HOUR;
+  const end = boundary - 48 * HOUR;
+  const current = end - 720 * HOUR;
+  const periods = {
+    previousStart: new Date(current - 720 * HOUR).toISOString(),
+    currentStart: new Date(current).toISOString(),
+    referenceEnd: new Date(end).toISOString(),
+  };
+  const invalid = { ...periods, state: "UNAVAILABLE", reason: "INVALID" } as const;
+  if (!record(raw) || timestamp(raw.publicationBoundary) !== boundary ||
+      timestamp(raw.referenceEnd) !== end || timestamp(raw.currentStart) !== current ||
+      timestamp(raw.previousStart) !== current - 720 * HOUR) return invalid;
+  if (raw.state === "UNAVAILABLE") {
+    const reasons = ["ACCUMULATING", "MISSING", "SAMPLED", "REQUERY_REQUIRED", "COLLECTION_PENDING",
+      "REVISION_HOLD", "IDENTITY_MISMATCH", "INVALID", "UNAVAILABLE"];
+    if (typeof raw.reason !== "string" || !member(raw.reason, reasons) || "difference" in raw || "percent" in raw ||
+        "currentTotal" in raw || "previousTotal" in raw) return invalid;
+    return { ...periods, state: "UNAVAILABLE", reason: raw.reason };
+  }
+  const watermark = timestamp(raw.collectionBoundary);
+  if (raw.state !== "READY" || (watermark !== boundary - HOUR && watermark !== boundary) ||
+      !count(raw.currentTotal) || !count(raw.previousTotal) ||
+      raw.difference !== raw.currentTotal - raw.previousTotal) return invalid;
+  const expected = raw.previousTotal === 0 ? null : raw.difference / raw.previousTotal * 100;
+  if (expected === null ? raw.percent !== null :
+      typeof raw.percent !== "number" || !Number.isFinite(raw.percent) ||
+      Math.abs(raw.percent - expected) > 0.051) return invalid;
+  return { ...periods, state: "READY", difference: raw.difference, percent: raw.percent as number | null };
+}
+
 /** Extra history data is optional and cannot invalidate the existing Cloudflare blocks. */
 export function parseHistory30d(raw: unknown, expectedRunId: string): HistoryParse {
   if (raw === undefined) return historyAbsent();
@@ -189,8 +227,11 @@ export function parseHistory30d(raw: unknown, expectedRunId: string): HistoryPar
   if (raw.schemaVersion === 2) {
     const provisionalStart = timestamp(raw.provisionalStart);
     if (provisionalStart !== end - 48 * 3600000 || "previous" in raw || "comparison" in raw) return historyInvalid();
-    return { state: "OK", value: { ...base, provisionalStart: raw.provisionalStart as string } };
+    return { state: "OK", value: { ...base, provisionalStart: raw.provisionalStart as string,
+      matureComparison: matureComparison(raw.matureComparison, generated) } };
   }
+  // The API may omit the legacy comparison fields while keeping the graph.
+  if (!("previous" in raw) && !("comparison" in raw)) return { state: "OK", value: base };
   const previous = historyWindow(raw.previous, end - 720 * 3600000);
   if (!previous || !record(raw.comparison)) return historyInvalid();
   const comparison = raw.comparison;
