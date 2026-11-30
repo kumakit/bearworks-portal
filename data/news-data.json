@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-01",
+    "daily_summary": "本日のAIニュースは、AIのプライバシーやセキュリティにおける脆弱性・暗号解読リスクといった課題が浮き彫りになる一方で、創薬や歴史的謎の解明における驚異的なブレイクスルー、さらにHugging Faceによる新モデル公開や、Copilotを活用した企業での大規模なエージェント導入・開発効率化の事例など、技術の実用化とガバナンスの両面で重要な動きが相次ぐ一日となりました。",
+    "articles": [
+      {
+        "title": "マイクロソフト研究チーム、AIモデルの「忘れさせ機能」の限界と脆弱性を指摘",
+        "content": "AIが機密情報を忘却したとする従来のテスト結果に対し、Microsoft Researchの管理された研究によって、プロンプトの工夫や質問の変更で情報が復元可能であることが判明しました。安全なモデル構築やプライバシー保護における重大な課題を浮き彫りにしています。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-01",
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、オープンな小規模高効率ハイブリッドモデル「Olmicro」を公開",
+        "content": "Hugging Faceがオープンに構築された小型で効率的なハイブリッドモデル「Olmicro」をリリースしました。リソースが限られた環境でも高いパフォーマンスを発揮し、オープンソース開発の選択肢を広げます。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-01",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、ターゲットを絞ったAI改善手法「AutoFA」を発表",
+        "content": "Hugging Faceがモデルの性能向上を目的としたターゲット指向のAI改善手法「AutoFA」を公開しました。効率的なモデル調整と最適化に関心を持つ研究者やエンジニアにとって注目の技術情報です。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-01",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "ネットを支えるRSA暗号、AIによる解読の可能性が浮上と英科学誌指摘",
+        "content": "現代のインターネットセキュリティを支えるRSA暗号が、AI技術によって解読される可能性が英科学誌ネイチャーで指摘されました。暗号インフラの将来に大きな影響を与える可能性があり、今後の研究動向に注目が集まります。",
+        "source": "Google News",
+        "published_at": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZzBTalFuVXpQSUl3aldCak1oRDdBb2tmTVYtbk4wUlZUUXpaa1ZKR2hDZGxPQTFPQzd5alBaMEtVS3NLa3JjcWUxQWpIZmQtdUVTalVrYkJWY0hiT0NBSmhrZmU0UDhrdkE0aA?oc=5",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "グーグルとMolecule.one、AIを活用した商業的価値を持つ化学反応の発見を発表",
+        "content": "GoogleとMolecule.oneがAIを用いて商業的に有用な化学反応の発見に成功し、自動化された実験室が創薬や材料科学を根本から覆す可能性を示しました。AI科学の新たなブレイクスルーとして注目されます。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-01",
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "GitHub Copilotのコードレビュー機能、複数エージェント協調の仕組みを解説",
+        "content": "GitHub Copilotのコードレビュー機能が複数の独立したAIレビュアーを組み合わせることで、ノイズを抑えつつ多くのバグを検出する仕組みが明かされました。開発現場におけるコード品質向上のための先進的なエージェント活用手法を示しています。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-01",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "マイクロソフト、合成エンタープライズデータを用いたCopilot評価手法を解説",
+        "content": "Microsoft Researchが、機密情報を保護しつつ実組織の複雑さを捉えた合成データを用いてMicrosoft Copilotを大規模評価する手法を公開しました。エンタープライズ領域における信頼性検証のベストプラクティスを示しています。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-01",
+        "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "参天製薬がCopilot導入1年で4,000のAIエージェントを創出した現場主導の仕組み",
+        "content": "参天製薬がMicrosoft Copilotを活用し、わずか1年間で4,000件もの現場主導型AIエージェントを生み出した事例が報じられました。現場の自発的な開発と業務効率化を両立させる実践的なアプローチとして、他企業のエージェント展開に大きな示唆を与えます。",
+        "source": "Google News",
+        "published_at": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSW8xUDFLa2FIN1lxSmREdGJLcUtxMU9tUERKV3ZkcU9fb2FieGJjaVNzcmhYVUFQN2tXRDktcDBLQlNlVm55by1UZ2RRYXR2WWI3M3JXMl9WVkV3TFd1X2ZYeDNJZUoteFBZb2hZUQ?oc=5",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google、物議を醸したAI学習ポリシーを撤回",
+        "content": "消費者擁護団体からの批判や法律事務所による調査を受け、Googleが物議を醸していたAI学習ポリシーを撤回しました。AI開発におけるデータ収集ポリシーや法的リスク管理の動向を示す重要なニュースです。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-01",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "OpenAIの最新モデルが1808年の歴史的ミステリーを解明、将来への警告も",
+        "content": "OpenAIの最新モデルが、1808年の匿名スケッチブックの作者である無名のフランス人貴族を特定しました。AIの驚異的な推論能力を示す一方で、AIの高度化がもたらす影響について改めて警告を発しています。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-01",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "category": "モデル・研究"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "daily_summary": "本日のAIニュースは、AIコーディングツール市場における競争激化と資金調達の難航を伝える一方で、エンジニアの生産性格差の拡大やセキュリティリスクの増大、さらには欧州での技術的自立への危機感が浮き彫りになるなど、急速に進むAIの普及と実用化の裏にある課題が多角的に示されています。同時に、サムスンによる実用的な新機能のテストや土木分野での産学官連携といった具体的な活用が進む中、効率化が重視されるAI時代だからこそ、ゲーム開発や企業法務、複雑な合意形成プロセスなどにおいて「人間中心の創造性や手仕事、判断力」の価値が改めて見直される一日となりました。",
     "articles": [
@@ -2489,92 +2575,6 @@
         "source": "Google AI",
         "published_at": "2026-11-02",
         "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
-        "category": "事業・投資"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "daily_summary": "本日のAIニュースは、GitHubによる新たなコードレビューベンチマークの発表やCopilotの活用法解説など開発者向けツールの進化が目立つ一方、クレディセゾンによるChatGPT Enterpriseでの高いROI達成や、Apple Intelligenceの中国市場展開など、企業のビジネス活用やグローバル戦略が大きく前進しています。また、Nvidiaによるデータセンター融資の連帯保証検討やOpenAIの資金調達目標引き下げといったインフラ・投資面の動きに加え、安全性の強化やAIの存亡リスクに関する警鐘など、技術の急速な進化と普及に伴う課題と規制への対応も浮き彫りとなった一日でした。",
-    "articles": [
-      {
-        "title": "GitHub、コードレビューAI向けオープンベンチマーク「ReviewBench」を発表",
-        "content": "GitHubが、実際のPRやマルチソースの正解データを用いたコードレビューエージェント向けの新しいオープンベンチマーク「ReviewBench」を公開しました。開発現場に即したメトリクスでコードレビューAIの客観的な評価が可能になります。",
-        "source": "GitHub AI",
-        "published_at": "2026-11-01",
-        "url": "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "クレディセゾン、ChatGPT Enterpriseのパイロット導入で954%のROIを達成",
-        "content": "クレディセゾンが実施したChatGPT Enterpriseのパイロット導入において、954%という驚異的な投資利益率（ROI）を達成しました。リーダー層と従業員の協力が全社展開を成功させた要因として注目されます。",
-        "source": "OpenAI",
-        "published_at": "2026-11-01",
-        "url": "https://openai.com/index/credit-saison",
-        "category": "事業・投資"
-      },
-      {
-        "title": "初心者向けGitHub Copilot活用法：カスタム手順とエージェントの設定",
-        "content": "GitHub公式ブログにて、コードベースに対してGitHub Copilotにカスタム指示やスキル、カスタムエージェントを追加する方法が解説された。PlaywrightなどのMCPサーバー連携を通じて、開発者の作業効率を飛躍的に高める実践的な内容となっている。",
-        "source": "GitHub AI",
-        "published_at": "2026-11-01",
-        "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Nvidia、ウェストバージニア州のAIデータセンター融資で連帯保証を検討",
-        "content": "NvidiaがNscaleによるウェストバージニア州のAIデータセンター建設プロジェクトにおいて、融資の連帯保証人となることを検討していると報じられた。半導体メーカー自らがインフラ投資のファイナンシャルサポートに踏み出す異例の動きである。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-01",
-        "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "OpenAI、ChatGPTの安全性強化と暴力防止策を発表",
-        "content": "OpenAIはChatGPTにおける暴力防止の安全策を大幅に拡充し、早期介入機能や公共の安全報告への取り組みを強化すると発表した。AIの悪用リスク低減に向けたプラットフォーム側の安全基準向上を示す重要な動きである。",
-        "source": "OpenAI",
-        "published_at": "2026-11-01",
-        "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Google AI、カスタムゲーム作成・プレイ機能「Playground」を発表",
-        "content": "Google AIが、ユーザーが独自のゲームを作成してプレイできる新機能「Playground」を導入した。AIを活用したコンテンツ生成の新たなユースケースとして注目される。",
-        "source": "Google AI",
-        "published_at": "2026-11-01",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "LLMは研究アイデアの新規性を正しく審査できるか？",
-        "content": "Hugging Faceにて、大規模言語モデルが学術的な研究アイデアの新規性を客観的に評価できるかを検証するトピックが取り上げられた。査読や研究支援へのLLM応用の限界と可能性を探るアカデミックな試みである。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-01",
-        "url": "https://huggingface.co/blog/allenai/novelty-bench",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Apple Intelligence、iOS 27.3で中国市場へ進出へ",
-        "content": "Appleが「iOS 27.3」を通じて中国市場にApple Intelligenceを導入すると発表した。11月4日のベータ版配信を経て、12月に正式リリースされる予定であり、各国の規制に対応しながらAI機能をグローバル展開する戦略の重要なマイルストーンとなる。",
-        "source": "The Verge",
-        "published_at": "2026-11-01",
-        "url": "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3",
-        "category": "事業・投資"
-      },
-      {
-        "title": "「AI開発を続ければ人類は絶滅」20歳研究員の警鐘",
-        "content": "米機関に所属する20歳の日本人研究者・林央氏に対する産経ニュースのインタビュー前編が公開された。AIの急速な進化とそれに伴う存亡リスクについて独自の視座が語られている。",
-        "source": "Google News",
-        "published_at": "2026-11-01",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTVhhd0JUV3JjeEc4WmtnMVBEZ0hkSlh5NkJSOEE0a29TREJuU1QwcEFzMTlrQXhfa1F5Z3JYLVRnaVRGYlBFVVpweEhoN1RSWm1EczhiZ2JET0hoR3lFRVp0RVBiTUJwSXJlLUp5Y2dJLXhUNHc?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "OpenAI、新たな資金調達ラウンドの目標額を引き下げか",
-        "content": "OpenAIが直近の資金調達ラウンドにおいて、期待されていた目標額を引き下げたと報じられた。AI分野における巨額投資の過熱感と市場の警戒感を反映する動向として注目される。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-01",
-        "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
         "category": "事業・投資"
       }
     ]
