@@ -22,6 +22,7 @@ const rows = data.rentSeries as RentRow[];
 const areaRows = data.latestHousing.data as HousingRow[];
 const n = (v: number) => new Intl.NumberFormat("ja-JP").format(v);
 const yen = (v: number) => `${n(v)}円`;
+const tenThousandYen = (v: number) => `${(v / 10000).toFixed(1)}万円`;
 const cityNames = ["八王子市", "特別区部", "立川市", "町田市", "日野市", "府中市"];
 const years = data.comparisonYears;
 const hachioji = years.map((year) => rows.find((r) => r.region === "八王子市" && r.year === year)!);
@@ -106,10 +107,13 @@ export default function HachiojiRentPage() {
       </section>
 
       <section id="area-mix" className="space-y-5" aria-labelledby="area-mix-heading">
-        <h2 id="area-mix-heading" className="text-2xl font-bold text-slate-900 sm:text-3xl">4. 面積帯の割合が変わると、平均はどれだけ動くか</h2>
-        <p>非木造共同住宅の30～49㎡は月額{smallNonWoodRent == null ? "公表なし" : yen(smallNonWoodRent)}、50～69㎡は{largeNonWoodRent == null ? "公表なし" : yen(largeNonWoodRent)}です。各面積帯の家賃を固定したまま、2つの面積帯だけで構成されると仮定した試算では、割合の置き方によって加重平均が変わります。</p>
-        {areaMixScenarios ? <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white p-4"><table className={tableClass}><caption className="mb-3 text-left font-bold text-slate-900">非木造共同住宅の仮定構成による平均額の試算</caption><thead><tr><th className={cellClass}>30～49㎡の割合</th><th className={cellClass}>50～69㎡の割合</th><th className={cellClass}>仮の加重平均</th></tr></thead><tbody>{areaMixScenarios.map((scenario) => <tr key={`${scenario.smallShare}-${scenario.largeShare}`}><td className={cellClass}>{scenario.smallShare}％</td><td className={cellClass}>{scenario.largeShare}％</td><td className={cellClass}>{yen(scenario.averageRent)}</td></tr>)}</tbody></table><p className="mt-3 text-sm">2つの仮定で平均額に約{n(Math.round(Math.abs(areaMixScenarios[1].averageRent - areaMixScenarios[0].averageRent) / 100) * 100)}円の差が生じます。</p></div> : <p className="rounded-2xl border border-slate-200 bg-white p-4">必要な面積帯の公表値が揃わないため、構成比の試算は掲載していません。</p>}
-        <p>これは実際の八王子の面積構成比を示すものではなく、家賃の上昇要因を推定する試算でもありません。物件ごとの家賃を比べるときに面積構成をそろえると、構成比の違いによる見かけの差を切り分けやすくなります。</p>
+        <h2 id="area-mix-heading" className="text-2xl font-bold text-slate-900 sm:text-3xl">4. 八王子で部屋を探すなら、どの家賃を見ればいい？</h2>
+        <p>市平均の月額{yen(lastHachioji.nominalYen)}は、八王子と近隣地域を比べるときの入口です。希望する広さに近い家賃の目安として、2023年の非木造共同住宅の平均支払家賃を見ると、30～49㎡は{smallNonWoodRent == null ? "該当面積帯の公表値はありません" : `約${tenThousandYen(smallNonWoodRent)}`}、50～69㎡は{largeNonWoodRent == null ? "該当面積帯の公表値はありません" : `約${tenThousandYen(largeNonWoodRent)}`}でした。いずれも当時の入居者が支払っていた家賃の平均で、現在の募集家賃ではありません。</p>
+        <p>入居予算を考えるときは、同じ間取りや広さ、駅からの距離、築年数など条件の近い現在の募集物件を比べ、家賃だけでなく管理費を含む毎月の総額を確認してください。公表表には間取り別の値がないため、これらの面積帯を1Rや3LDKにそのまま対応づけることはできません。</p>
+        <h3 className="pt-3 text-xl font-bold text-slate-900">広い住戸が多いと、街の平均はどう見える？</h3>
+        <p>各面積帯の家賃が同じままでも、小さい面積帯と広い面積帯の割合が変われば、全体の平均は変わります。二つの面積帯だけで構成されると仮定して割合を入れ替えると、次のようになります。</p>
+        {areaMixScenarios ? <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white p-4"><table className="w-full border-collapse text-left text-sm"><caption className="mb-3 text-left font-bold text-slate-900">非木造共同住宅の仮定構成による平均額</caption><thead><tr><th className={cellClass}>30～49㎡の割合</th><th className={cellClass}>50～69㎡の割合</th><th className={cellClass}>仮の平均額</th></tr></thead><tbody>{areaMixScenarios.map((scenario) => <tr key={`${scenario.smallShare}-${scenario.largeShare}`}><td className={cellClass}>{scenario.smallShare}％</td><td className={cellClass}>{scenario.largeShare}％</td><td className={cellClass}>{yen(scenario.averageRent)}</td></tr>)}</tbody></table><p className="mt-3 text-sm">二つの仮定で平均額に約{n(Math.round(Math.abs(areaMixScenarios[1].averageRent - areaMixScenarios[0].averageRent) / 100) * 100)}円の差が生じます。</p></div> : <p className="rounded-2xl border border-slate-200 bg-white p-4">必要な面積帯の公表値が揃わないため、構成比の試算は掲載していません。</p>}
+        <p>この割合は説明のための仮定で、実際の八王子の面積構成比や家賃上昇の要因を推定するものではありません。地域や時点ごとの家賃を比べる際に面積構成をそろえると、構成の違いによる見かけの差を分けて考えやすくなります。</p>
       </section>
 
       <section id="limits" className="space-y-4" aria-labelledby="limits-heading">
@@ -133,7 +137,7 @@ export default function HachiojiRentPage() {
       </section>
 
       <section className="rounded-3xl bg-slate-900 p-7 text-white sm:p-9"><h2 className="text-2xl font-bold">八王子の別の顔も、公開データから</h2><p className="mt-3 text-slate-200">人口、土地価格、中心市街地、学生の分析もあわせて読めます。</p><ul className="mt-5 grid gap-3 sm:grid-cols-2">{[["hachioji-land-prices", "八王子は本当に土地が安い？"], ["hachioji-population", "八王子の人口は本当に減っている？"], ["hachioji-city-center", "八王子の中心市街地は発展しつつある？"], ["hachioji-students", "八王子はまだ学生の街？"]].map(([slug, label]) => <li key={slug}><Link href={`/labs/${slug}`} className="font-semibold text-teal-200 underline underline-offset-4">{label} →</Link></li>)}</ul><p className="mt-6"><Link href="/labs" className="font-semibold text-teal-200 underline">Labsの記事一覧 →</Link></p></section>
-      <nav aria-label="記事内リンク" className="flex flex-wrap gap-4 text-sm"><a href="#trend" className="text-teal-900 underline">推移へ</a><a href="#comparison" className="text-teal-900 underline">地域比較へ</a><a href="#types" className="text-teal-900 underline">住宅タイプ別へ</a><a href="#area-mix" className="text-teal-900 underline">面積構成の試算へ</a><a href="#sources" className="text-teal-900 underline">出典へ</a></nav>
+      <nav aria-label="記事内リンク" className="flex flex-wrap gap-4 text-sm"><a href="#trend" className="text-teal-900 underline">推移へ</a><a href="#comparison" className="text-teal-900 underline">地域比較へ</a><a href="#types" className="text-teal-900 underline">住宅タイプ別へ</a><a href="#area-mix" className="text-teal-900 underline">部屋探し・統計補足へ</a><a href="#sources" className="text-teal-900 underline">出典へ</a></nav>
     </article>
     <PublicSiteFooter />
   </main>;
