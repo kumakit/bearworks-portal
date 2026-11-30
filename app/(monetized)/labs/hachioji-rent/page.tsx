@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "@/components/InternalLink";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import PublicSiteHeader from "@/components/PublicSiteHeader";
@@ -8,9 +9,11 @@ import data from "./data/rent-data.json";
 const title = "八王子はまだ家賃の安い街なのか？";
 const description = "住宅・土地統計調査の平均支払家賃から、八王子の20年間の変化、東京23区・近隣市との比較、面積帯と建て方別の違いを読み解きます。";
 const canonical = "https://bearworks.uk/labs/hachioji-rent";
+const imagePath = "/images/hachioji-rent/hero-illustration.webp";
+const imageAlt = "丘陵を背景に低層共同住宅や一戸建てが並ぶ住宅街のイラスト";
 export const metadata: Metadata = {
   title: `${title} | 八王子を数字で読み解く | bearworks.uk`, description,
-  alternates: { canonical }, openGraph: { type: "article", url: canonical, title, description, siteName: "bearworks.uk" },
+  alternates: { canonical }, openGraph: { type: "article", url: canonical, title, description, siteName: "bearworks.uk", images: [{ url: `https://bearworks.uk${imagePath}`, width: 1536, height: 1024, alt: imageAlt }] },
 };
 
 type RentRow = (typeof data.rentSeries)[number];
@@ -38,6 +41,14 @@ const typeChart = ["30～49ｍ2", "50～69ｍ2"].map((area) => {
   const row = areaRows.find((r) => r.regionCode === "13201" && r.area === area)!;
   return { area: area.replace("ｍ2", "㎡"), detached: row.detached.averageRentYen, wood: row.jointHousing.wood.averageRentYen, nonWood: row.jointHousing.nonWood.averageRentYen };
 });
+const smallNonWoodRent = typeChart[0]?.nonWood;
+const largeNonWoodRent = typeChart[1]?.nonWood;
+const areaMixScenarios = smallNonWoodRent != null && largeNonWoodRent != null
+  ? [
+      { smallShare: 80, largeShare: 20, averageRent: Math.round(smallNonWoodRent * 0.8 + largeNonWoodRent * 0.2) },
+      { smallShare: 20, largeShare: 80, averageRent: Math.round(smallNonWoodRent * 0.2 + largeNonWoodRent * 0.8) },
+    ]
+  : null;
 const tableClass = "w-full min-w-[640px] border-collapse text-left text-sm";
 const cellClass = "border-b border-slate-200 px-3 py-3 tabular-nums";
 
@@ -46,12 +57,18 @@ export default function HachiojiRentPage() {
     <PublicSiteHeader />
     <article className="mx-auto max-w-5xl space-y-12 py-6 text-base leading-8">
       <header className="overflow-hidden rounded-[2rem] bg-slate-950 text-white">
-        <div className="px-6 py-10 sm:px-10 sm:py-14">
-          <p className="text-xs font-bold tracking-[0.15em] text-teal-200">八王子を数字で読み解く · 家賃</p>
-          <h1 className="mt-5 text-3xl font-bold leading-[1.4] sm:text-5xl">{title}</h1>
-          <p className="mt-5 text-balance text-lg font-semibold text-amber-200 sm:text-2xl">20年間の推移、特別区部・近隣市との比較、住宅タイプ別の違い</p>
-          <p className="mt-5 max-w-3xl text-slate-200">「東京都内でも、八王子は家賃が安い」のでしょうか。募集サイトの新規募集相場ではなく、総務省「住宅・土地統計調査」にある、入居者が実際に支払っている平均家賃を使って確かめます。</p>
-          <p className="mt-5 text-xs text-slate-300">長期比較：2003・2013・2018・2023年の4時点 · 建て方別：2023年</p>
+        <div className="grid items-center gap-8 px-6 py-10 sm:px-10 sm:py-14 lg:grid-cols-2">
+          <div>
+            <p className="text-xs font-bold tracking-[0.15em] text-teal-200">八王子を数字で読み解く · 家賃</p>
+            <h1 className="mt-5 text-3xl font-bold leading-[1.4] sm:text-5xl">{title}</h1>
+            <p className="mt-5 text-balance text-lg font-semibold text-amber-200 sm:text-2xl">20年間の推移、特別区部・近隣市との比較、住宅タイプ別の違い</p>
+            <p className="mt-5 max-w-3xl text-slate-200">「東京都内でも、八王子は家賃が安い」のでしょうか。募集サイトの新規募集相場ではなく、総務省「住宅・土地統計調査」にある、入居者が実際に支払っている平均家賃を使って確かめます。</p>
+            <p className="mt-5 text-xs text-slate-300">長期比較：2003・2013・2018・2023年の4時点 · 建て方別：2023年</p>
+          </div>
+          <figure className="min-w-0">
+            <Image src={imagePath} width={1536} height={1024} alt={imageAlt} unoptimized preload className="h-auto w-full rounded-2xl" />
+            <figcaption className="mt-3 text-xs leading-6 text-slate-300">AI生成イラスト。八王子の丘陵を参考にした架空の住宅街を描いています。</figcaption>
+          </figure>
         </div>
       </header>
 
@@ -88,8 +105,15 @@ export default function HachiojiRentPage() {
         <p>公的分類を広告用語に置き換えることもできません。表にマンション／アパートの区分や、1R／3LDKなど間取り別の平均家賃はなく、床面積帯を間取り・世帯構成と同一視できません。</p>
       </section>
 
+      <section id="area-mix" className="space-y-5" aria-labelledby="area-mix-heading">
+        <h2 id="area-mix-heading" className="text-2xl font-bold text-slate-900 sm:text-3xl">4. 面積帯の割合が変わると、平均はどれだけ動くか</h2>
+        <p>非木造共同住宅の30～49㎡は月額{smallNonWoodRent == null ? "公表なし" : yen(smallNonWoodRent)}、50～69㎡は{largeNonWoodRent == null ? "公表なし" : yen(largeNonWoodRent)}です。各面積帯の家賃を固定したまま、2つの面積帯だけで構成されると仮定した試算では、割合の置き方によって加重平均が変わります。</p>
+        {areaMixScenarios ? <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white p-4"><table className={tableClass}><caption className="mb-3 text-left font-bold text-slate-900">非木造共同住宅の仮定構成による平均額の試算</caption><thead><tr><th className={cellClass}>30～49㎡の割合</th><th className={cellClass}>50～69㎡の割合</th><th className={cellClass}>仮の加重平均</th></tr></thead><tbody>{areaMixScenarios.map((scenario) => <tr key={`${scenario.smallShare}-${scenario.largeShare}`}><td className={cellClass}>{scenario.smallShare}％</td><td className={cellClass}>{scenario.largeShare}％</td><td className={cellClass}>{yen(scenario.averageRent)}</td></tr>)}</tbody></table><p className="mt-3 text-sm">2つの仮定で平均額に約{n(Math.round(Math.abs(areaMixScenarios[1].averageRent - areaMixScenarios[0].averageRent) / 100) * 100)}円の差が生じます。</p></div> : <p className="rounded-2xl border border-slate-200 bg-white p-4">必要な面積帯の公表値が揃わないため、構成比の試算は掲載していません。</p>}
+        <p>これは実際の八王子の面積構成比を示すものではなく、家賃の上昇要因を推定する試算でもありません。物件ごとの家賃を比べるときに面積構成をそろえると、構成比の違いによる見かけの差を切り分けやすくなります。</p>
+      </section>
+
       <section id="limits" className="space-y-4" aria-labelledby="limits-heading">
-        <h2 id="limits-heading" className="text-2xl font-bold text-slate-900 sm:text-3xl">4. 統計を読むうえでの前提と限界</h2>
+        <h2 id="limits-heading" className="text-2xl font-bold text-slate-900 sm:text-3xl">5. 統計を読むうえでの前提と限界</h2>
         <ul className="list-disc space-y-2 pl-6"><li>長期系列は公営等を含む借家（専用住宅）、建て方別は民営借家（専用住宅）で対象が異なります。</li><li>2003年は家賃50円未満を除外、2013・2018・2023年は家賃0円を除外した平均です。</li><li>平均値であり中央値ではありません。住戸構成や面積構成を調整していないため、同一物件の値上がりや因果関係を示しません。</li><li>募集家賃ではなく、調査時点に入居者が支払っている家賃です。新規契約の相場とは異なります。</li><li>全国CPI換算は物価水準の目安で、八王子固有の生活費や家計負担ではありません。</li></ul>
       </section>
 
@@ -109,7 +133,7 @@ export default function HachiojiRentPage() {
       </section>
 
       <section className="rounded-3xl bg-slate-900 p-7 text-white sm:p-9"><h2 className="text-2xl font-bold">八王子の別の顔も、公開データから</h2><p className="mt-3 text-slate-200">人口、土地価格、中心市街地、学生の分析もあわせて読めます。</p><ul className="mt-5 grid gap-3 sm:grid-cols-2">{[["hachioji-land-prices", "八王子は本当に土地が安い？"], ["hachioji-population", "八王子の人口は本当に減っている？"], ["hachioji-city-center", "八王子の中心市街地は発展しつつある？"], ["hachioji-students", "八王子はまだ学生の街？"]].map(([slug, label]) => <li key={slug}><Link href={`/labs/${slug}`} className="font-semibold text-teal-200 underline underline-offset-4">{label} →</Link></li>)}</ul><p className="mt-6"><Link href="/labs" className="font-semibold text-teal-200 underline">Labsの記事一覧 →</Link></p></section>
-      <nav aria-label="記事内リンク" className="flex flex-wrap gap-4 text-sm"><a href="#trend" className="text-teal-900 underline">推移へ</a><a href="#comparison" className="text-teal-900 underline">地域比較へ</a><a href="#types" className="text-teal-900 underline">住宅タイプ別へ</a><a href="#sources" className="text-teal-900 underline">出典へ</a></nav>
+      <nav aria-label="記事内リンク" className="flex flex-wrap gap-4 text-sm"><a href="#trend" className="text-teal-900 underline">推移へ</a><a href="#comparison" className="text-teal-900 underline">地域比較へ</a><a href="#types" className="text-teal-900 underline">住宅タイプ別へ</a><a href="#area-mix" className="text-teal-900 underline">面積構成の試算へ</a><a href="#sources" className="text-teal-900 underline">出典へ</a></nav>
     </article>
     <PublicSiteFooter />
   </main>;
