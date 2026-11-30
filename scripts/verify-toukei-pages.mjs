@@ -70,6 +70,7 @@ const expectedStaticPaths = [
   "/labs/hachioji-city-center",
   "/labs/hachioji-students",
   "/labs/hachioji-international",
+  "/labs/hachioji-rent",
   "/labs/hachioji-rain", "/labs/hachioji-autumn",
 ];
 const expectedContentPaths = [

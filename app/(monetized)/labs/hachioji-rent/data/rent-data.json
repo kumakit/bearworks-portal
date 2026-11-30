@@ -1,0 +1,981 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T09:39:13.568Z",
+  "unit": "円／月",
+  "comparisonYears": [
+    2003,
+    2013,
+    2018,
+    2023
+  ],
+  "rentSeries": [
+    {
+      "year": 2003,
+      "yearLabel": "2003年",
+      "regionCode": "13201",
+      "region": "八王子市",
+      "nominalYen": 57980,
+      "cpi2020": 95.5,
+      "realYen2020": 60712,
+      "index2003": 100,
+      "differenceFromHachiojiYen": 0,
+      "ratioToHachiojiPercent": 100
+    },
+    {
+      "year": 2003,
+      "yearLabel": "2003年",
+      "regionCode": "13100",
+      "region": "特別区部",
+      "nominalYen": 78453,
+      "cpi2020": 95.5,
+      "realYen2020": 82150,
+      "index2003": 100,
+      "differenceFromHachiojiYen": 20473,
+      "ratioToHachiojiPercent": 135.31
+    },
+    {
+      "year": 2003,
+      "yearLabel": "2003年",
+      "regionCode": "13202",
+      "region": "立川市",
+      "nominalYen": 60743,
+      "cpi2020": 95.5,
+      "realYen2020": 63605,
+      "index2003": 100,
+      "differenceFromHachiojiYen": 2763,
+      "ratioToHachiojiPercent": 104.77
+    },
+    {
+      "year": 2003,
+      "yearLabel": "2003年",
+      "regionCode": "13209",
+      "region": "町田市",
+      "nominalYen": 58790,
+      "cpi2020": 95.5,
+      "realYen2020": 61560,
+      "index2003": 100,
+      "differenceFromHachiojiYen": 810,
+      "ratioToHachiojiPercent": 101.4
+    },
+    {
+      "year": 2003,
+      "yearLabel": "2003年",
+      "regionCode": "13212",
+      "region": "日野市",
+      "nominalYen": 55877,
+      "cpi2020": 95.5,
+      "realYen2020": 58510,
+      "index2003": 100,
+      "differenceFromHachiojiYen": -2103,
+      "ratioToHachiojiPercent": 96.37
+    },
+    {
+      "year": 2003,
+      "yearLabel": "2003年",
+      "regionCode": "13206",
+      "region": "府中市",
+      "nominalYen": 67632,
+      "cpi2020": 95.5,
+      "realYen2020": 70819,
+      "index2003": 100,
+      "differenceFromHachiojiYen": 9652,
+      "ratioToHachiojiPercent": 116.65
+    },
+    {
+      "year": 2013,
+      "yearLabel": "2013年",
+      "regionCode": "13201",
+      "region": "八王子市",
+      "nominalYen": 56685,
+      "cpi2020": 94.9,
+      "realYen2020": 59731,
+      "index2003": 97.77,
+      "differenceFromHachiojiYen": 0,
+      "ratioToHachiojiPercent": 100
+    },
+    {
+      "year": 2013,
+      "yearLabel": "2013年",
+      "regionCode": "13100",
+      "region": "特別区部",
+      "nominalYen": 84110,
+      "cpi2020": 94.9,
+      "realYen2020": 88630,
+      "index2003": 107.21,
+      "differenceFromHachiojiYen": 27425,
+      "ratioToHachiojiPercent": 148.38
+    },
+    {
+      "year": 2013,
+      "yearLabel": "2013年",
+      "regionCode": "13202",
+      "region": "立川市",
+      "nominalYen": 61042,
+      "cpi2020": 94.9,
+      "realYen2020": 64322,
+      "index2003": 100.49,
+      "differenceFromHachiojiYen": 4357,
+      "ratioToHachiojiPercent": 107.69
+    },
+    {
+      "year": 2013,
+      "yearLabel": "2013年",
+      "regionCode": "13209",
+      "region": "町田市",
+      "nominalYen": 56434,
+      "cpi2020": 94.9,
+      "realYen2020": 59467,
+      "index2003": 95.99,
+      "differenceFromHachiojiYen": -251,
+      "ratioToHachiojiPercent": 99.56
+    },
+    {
+      "year": 2013,
+      "yearLabel": "2013年",
+      "regionCode": "13212",
+      "region": "日野市",
+      "nominalYen": 61984,
+      "cpi2020": 94.9,
+      "realYen2020": 65315,
+      "index2003": 110.93,
+      "differenceFromHachiojiYen": 5299,
+      "ratioToHachiojiPercent": 109.35
+    },
+    {
+      "year": 2013,
+      "yearLabel": "2013年",
+      "regionCode": "13206",
+      "region": "府中市",
+      "nominalYen": 68542,
+      "cpi2020": 94.9,
+      "realYen2020": 72226,
+      "index2003": 101.35,
+      "differenceFromHachiojiYen": 11857,
+      "ratioToHachiojiPercent": 120.92
+    },
+    {
+      "year": 2018,
+      "yearLabel": "2018年",
+      "regionCode": "13201",
+      "region": "八王子市",
+      "nominalYen": 55546,
+      "cpi2020": 99.5,
+      "realYen2020": 55825,
+      "index2003": 95.8,
+      "differenceFromHachiojiYen": 0,
+      "ratioToHachiojiPercent": 100
+    },
+    {
+      "year": 2018,
+      "yearLabel": "2018年",
+      "regionCode": "13100",
+      "region": "特別区部",
+      "nominalYen": 88491,
+      "cpi2020": 99.5,
+      "realYen2020": 88936,
+      "index2003": 112.79,
+      "differenceFromHachiojiYen": 32945,
+      "ratioToHachiojiPercent": 159.31
+    },
+    {
+      "year": 2018,
+      "yearLabel": "2018年",
+      "regionCode": "13202",
+      "region": "立川市",
+      "nominalYen": 58469,
+      "cpi2020": 99.5,
+      "realYen2020": 58763,
+      "index2003": 96.26,
+      "differenceFromHachiojiYen": 2923,
+      "ratioToHachiojiPercent": 105.26
+    },
+    {
+      "year": 2018,
+      "yearLabel": "2018年",
+      "regionCode": "13209",
+      "region": "町田市",
+      "nominalYen": 58875,
+      "cpi2020": 99.5,
+      "realYen2020": 59171,
+      "index2003": 100.14,
+      "differenceFromHachiojiYen": 3329,
+      "ratioToHachiojiPercent": 105.99
+    },
+    {
+      "year": 2018,
+      "yearLabel": "2018年",
+      "regionCode": "13212",
+      "region": "日野市",
+      "nominalYen": 60314,
+      "cpi2020": 99.5,
+      "realYen2020": 60617,
+      "index2003": 107.94,
+      "differenceFromHachiojiYen": 4768,
+      "ratioToHachiojiPercent": 108.58
+    },
+    {
+      "year": 2018,
+      "yearLabel": "2018年",
+      "regionCode": "13206",
+      "region": "府中市",
+      "nominalYen": 68594,
+      "cpi2020": 99.5,
+      "realYen2020": 68939,
+      "index2003": 101.42,
+      "differenceFromHachiojiYen": 13048,
+      "ratioToHachiojiPercent": 123.49
+    },
+    {
+      "year": 2023,
+      "yearLabel": "2023年",
+      "regionCode": "13201",
+      "region": "八王子市",
+      "nominalYen": 59280,
+      "cpi2020": 105.6,
+      "realYen2020": 56136,
+      "index2003": 102.24,
+      "differenceFromHachiojiYen": 0,
+      "ratioToHachiojiPercent": 100
+    },
+    {
+      "year": 2023,
+      "yearLabel": "2023年",
+      "regionCode": "13100",
+      "region": "特別区部",
+      "nominalYen": 94853,
+      "cpi2020": 105.6,
+      "realYen2020": 89823,
+      "index2003": 120.9,
+      "differenceFromHachiojiYen": 35573,
+      "ratioToHachiojiPercent": 160.01
+    },
+    {
+      "year": 2023,
+      "yearLabel": "2023年",
+      "regionCode": "13202",
+      "region": "立川市",
+      "nominalYen": 67909,
+      "cpi2020": 105.6,
+      "realYen2020": 64308,
+      "index2003": 111.8,
+      "differenceFromHachiojiYen": 8629,
+      "ratioToHachiojiPercent": 114.56
+    },
+    {
+      "year": 2023,
+      "yearLabel": "2023年",
+      "regionCode": "13209",
+      "region": "町田市",
+      "nominalYen": 61154,
+      "cpi2020": 105.6,
+      "realYen2020": 57911,
+      "index2003": 104.02,
+      "differenceFromHachiojiYen": 1874,
+      "ratioToHachiojiPercent": 103.16
+    },
+    {
+      "year": 2023,
+      "yearLabel": "2023年",
+      "regionCode": "13212",
+      "region": "日野市",
+      "nominalYen": 64199,
+      "cpi2020": 105.6,
+      "realYen2020": 60795,
+      "index2003": 114.89,
+      "differenceFromHachiojiYen": 4919,
+      "ratioToHachiojiPercent": 108.3
+    },
+    {
+      "year": 2023,
+      "yearLabel": "2023年",
+      "regionCode": "13206",
+      "region": "府中市",
+      "nominalYen": 72650,
+      "cpi2020": 105.6,
+      "realYen2020": 68797,
+      "index2003": 107.42,
+      "differenceFromHachiojiYen": 13370,
+      "ratioToHachiojiPercent": 122.55
+    }
+  ],
+  "latestHousing": {
+    "year": 2023,
+    "sourceIds": {
+      "averageRent": "0004021532",
+      "dwellingCount": "0004021562"
+    },
+    "method": "民営借家（専用住宅）、家賃0円を含まない公表平均家賃。一戸建・木造共同住宅・非木造共同住宅を同じ延べ面積帯で比較。木造と非木造は公表平均を別々に掲載し、合算しない。",
+    "areaBands": [
+      "30～49ｍ2",
+      "50～69ｍ2",
+      "70～99ｍ2",
+      "100～149ｍ2"
+    ],
+    "data": [
+      {
+        "regionCode": "13201",
+        "region": "八王子市",
+        "year": 2023,
+        "area": "30～49ｍ2",
+        "detached": {
+          "averageRentYen": 60790,
+          "dwellings": 730
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 64348,
+            "dwellings": 4070
+          },
+          "nonWood": {
+            "averageRentYen": 68947,
+            "dwellings": 15560
+          }
+        }
+      },
+      {
+        "regionCode": "13201",
+        "region": "八王子市",
+        "year": 2023,
+        "area": "50～69ｍ2",
+        "detached": {
+          "averageRentYen": 81350,
+          "dwellings": 590
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 66139,
+            "dwellings": 1640
+          },
+          "nonWood": {
+            "averageRentYen": 76759,
+            "dwellings": 8770
+          }
+        }
+      },
+      {
+        "regionCode": "13201",
+        "region": "八王子市",
+        "year": 2023,
+        "area": "70～99ｍ2",
+        "detached": {
+          "averageRentYen": 103330,
+          "dwellings": 780
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 47365,
+            "dwellings": 460
+          },
+          "nonWood": {
+            "averageRentYen": 91552,
+            "dwellings": 2620
+          }
+        }
+      },
+      {
+        "regionCode": "13201",
+        "region": "八王子市",
+        "year": 2023,
+        "area": "100～149ｍ2",
+        "detached": {
+          "averageRentYen": 78859,
+          "dwellings": 590
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 59214,
+            "dwellings": 140
+          },
+          "nonWood": {
+            "averageRentYen": 75092,
+            "dwellings": 1050
+          }
+        }
+      },
+      {
+        "regionCode": "13100",
+        "region": "特別区部",
+        "year": 2023,
+        "area": "30～49ｍ2",
+        "detached": {
+          "averageRentYen": 85970,
+          "dwellings": 6700
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 81315,
+            "dwellings": 63700
+          },
+          "nonWood": {
+            "averageRentYen": 108200,
+            "dwellings": 563700
+          }
+        }
+      },
+      {
+        "regionCode": "13100",
+        "region": "特別区部",
+        "year": 2023,
+        "area": "50～69ｍ2",
+        "detached": {
+          "averageRentYen": 107816,
+          "dwellings": 9400
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 95393,
+            "dwellings": 16700
+          },
+          "nonWood": {
+            "averageRentYen": 140158,
+            "dwellings": 299000
+          }
+        }
+      },
+      {
+        "regionCode": "13100",
+        "region": "特別区部",
+        "year": 2023,
+        "area": "70～99ｍ2",
+        "detached": {
+          "averageRentYen": 164934,
+          "dwellings": 10100
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 99977,
+            "dwellings": 8300
+          },
+          "nonWood": {
+            "averageRentYen": 173373,
+            "dwellings": 110000
+          }
+        }
+      },
+      {
+        "regionCode": "13100",
+        "region": "特別区部",
+        "year": 2023,
+        "area": "100～149ｍ2",
+        "detached": {
+          "averageRentYen": 182120,
+          "dwellings": 6400
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 84875,
+            "dwellings": 5600
+          },
+          "nonWood": {
+            "averageRentYen": 247765,
+            "dwellings": 34200
+          }
+        }
+      },
+      {
+        "regionCode": "13202",
+        "region": "立川市",
+        "year": 2023,
+        "area": "30～49ｍ2",
+        "detached": {
+          "averageRentYen": 68433,
+          "dwellings": 110
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 67177,
+            "dwellings": 1280
+          },
+          "nonWood": {
+            "averageRentYen": 85067,
+            "dwellings": 7040
+          }
+        }
+      },
+      {
+        "regionCode": "13202",
+        "region": "立川市",
+        "year": 2023,
+        "area": "50～69ｍ2",
+        "detached": {
+          "averageRentYen": 77384,
+          "dwellings": 300
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 78792,
+            "dwellings": 520
+          },
+          "nonWood": {
+            "averageRentYen": 101288,
+            "dwellings": 5590
+          }
+        }
+      },
+      {
+        "regionCode": "13202",
+        "region": "立川市",
+        "year": 2023,
+        "area": "70～99ｍ2",
+        "detached": {
+          "averageRentYen": 94558,
+          "dwellings": 190
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 93622,
+            "dwellings": 140
+          },
+          "nonWood": {
+            "averageRentYen": 114062,
+            "dwellings": 1830
+          }
+        }
+      },
+      {
+        "regionCode": "13202",
+        "region": "立川市",
+        "year": 2023,
+        "area": "100～149ｍ2",
+        "detached": {
+          "averageRentYen": 132175,
+          "dwellings": 170
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 65535,
+            "dwellings": 100
+          },
+          "nonWood": {
+            "averageRentYen": 89625,
+            "dwellings": 640
+          }
+        }
+      },
+      {
+        "regionCode": "13209",
+        "region": "町田市",
+        "year": 2023,
+        "area": "30～49ｍ2",
+        "detached": {
+          "averageRentYen": 89445,
+          "dwellings": 330
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 60556,
+            "dwellings": 4090
+          },
+          "nonWood": {
+            "averageRentYen": 71624,
+            "dwellings": 7820
+          }
+        }
+      },
+      {
+        "regionCode": "13209",
+        "region": "町田市",
+        "year": 2023,
+        "area": "50～69ｍ2",
+        "detached": {
+          "averageRentYen": 79525,
+          "dwellings": 400
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 74088,
+            "dwellings": 1020
+          },
+          "nonWood": {
+            "averageRentYen": 93025,
+            "dwellings": 7500
+          }
+        }
+      },
+      {
+        "regionCode": "13209",
+        "region": "町田市",
+        "year": 2023,
+        "area": "70～99ｍ2",
+        "detached": {
+          "averageRentYen": 108821,
+          "dwellings": 960
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 65858,
+            "dwellings": 160
+          },
+          "nonWood": {
+            "averageRentYen": 101779,
+            "dwellings": 1760
+          }
+        }
+      },
+      {
+        "regionCode": "13209",
+        "region": "町田市",
+        "year": 2023,
+        "area": "100～149ｍ2",
+        "detached": {
+          "averageRentYen": 122071,
+          "dwellings": 410
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": null,
+            "dwellings": null
+          },
+          "nonWood": {
+            "averageRentYen": 116479,
+            "dwellings": 610
+          }
+        }
+      },
+      {
+        "regionCode": "13212",
+        "region": "日野市",
+        "year": 2023,
+        "area": "30～49ｍ2",
+        "detached": {
+          "averageRentYen": 66584,
+          "dwellings": 260
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 67169,
+            "dwellings": 2160
+          },
+          "nonWood": {
+            "averageRentYen": 71856,
+            "dwellings": 5760
+          }
+        }
+      },
+      {
+        "regionCode": "13212",
+        "region": "日野市",
+        "year": 2023,
+        "area": "50～69ｍ2",
+        "detached": {
+          "averageRentYen": 117500,
+          "dwellings": 40
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 82303,
+            "dwellings": 400
+          },
+          "nonWood": {
+            "averageRentYen": 93192,
+            "dwellings": 4910
+          }
+        }
+      },
+      {
+        "regionCode": "13212",
+        "region": "日野市",
+        "year": 2023,
+        "area": "70～99ｍ2",
+        "detached": {
+          "averageRentYen": 103923,
+          "dwellings": 410
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 88873,
+            "dwellings": 300
+          },
+          "nonWood": {
+            "averageRentYen": 102902,
+            "dwellings": 830
+          }
+        }
+      },
+      {
+        "regionCode": "13212",
+        "region": "日野市",
+        "year": 2023,
+        "area": "100～149ｍ2",
+        "detached": {
+          "averageRentYen": 98677,
+          "dwellings": 170
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 69477,
+            "dwellings": 130
+          },
+          "nonWood": {
+            "averageRentYen": 98992,
+            "dwellings": 270
+          }
+        }
+      },
+      {
+        "regionCode": "13206",
+        "region": "府中市",
+        "year": 2023,
+        "area": "30～49ｍ2",
+        "detached": {
+          "averageRentYen": 54735,
+          "dwellings": 110
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 70110,
+            "dwellings": 2420
+          },
+          "nonWood": {
+            "averageRentYen": 85311,
+            "dwellings": 7900
+          }
+        }
+      },
+      {
+        "regionCode": "13206",
+        "region": "府中市",
+        "year": 2023,
+        "area": "50～69ｍ2",
+        "detached": {
+          "averageRentYen": 100045,
+          "dwellings": 400
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 88060,
+            "dwellings": 910
+          },
+          "nonWood": {
+            "averageRentYen": 106214,
+            "dwellings": 5950
+          }
+        }
+      },
+      {
+        "regionCode": "13206",
+        "region": "府中市",
+        "year": 2023,
+        "area": "70～99ｍ2",
+        "detached": {
+          "averageRentYen": 125675,
+          "dwellings": 550
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 65507,
+            "dwellings": 260
+          },
+          "nonWood": {
+            "averageRentYen": 136987,
+            "dwellings": 2150
+          }
+        }
+      },
+      {
+        "regionCode": "13206",
+        "region": "府中市",
+        "year": 2023,
+        "area": "100～149ｍ2",
+        "detached": {
+          "averageRentYen": 131818,
+          "dwellings": 150
+        },
+        "jointHousing": {
+          "wood": {
+            "averageRentYen": 30000,
+            "dwellings": 110
+          },
+          "nonWood": {
+            "averageRentYen": 93350,
+            "dwellings": 290
+          }
+        }
+      }
+    ],
+    "notComparable": [
+      "マンション／アパートの区分は公表表にない。",
+      "1R／3LDKの間取り別平均は公表表にない。",
+      "住宅数は推定戸数であり標本数ではない。平均家賃と住宅数は集計母集団が異なるため加重合算を行わない。",
+      "この公開表の抽出では標準誤差を取得していない。"
+    ]
+  },
+  "cpi": {
+    "source": "総務省統計局 2020年基準消費者物価指数 全国・総合・年平均",
+    "statInfId": "000032103938",
+    "extractedOn": "2026-11-30",
+    "values": {
+      "2003": 95.5,
+      "2013": 94.9,
+      "2018": 99.5,
+      "2023": 105.6
+    },
+    "url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&query=nhayboa&stat_infid=000032103938"
+  },
+  "sources": [
+    {
+      "year": 2003,
+      "sid": "0000083808",
+      "table": "20306",
+      "rentRule": "家賃50円未満を含まない",
+      "ownership": "総数",
+      "title": "借家専用住宅の1か月当たり家賃・間代",
+      "extractionCondition": "専用住宅の借家に住む主世帯、所有関係総数、表に面積区分なし。",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0000083808",
+      "extractedOn": "2026-11-30",
+      "regionCodes": [
+        "13201",
+        "13100",
+        "13202",
+        "13209",
+        "13212",
+        "13206"
+      ]
+    },
+    {
+      "year": 2013,
+      "sid": "0003104061",
+      "table": "197-2-2",
+      "rentRule": "家賃0円を含まない",
+      "ownership": "専用住宅の所有の関係（総数）",
+      "title": "専用住宅の所有の関係別1か月当たり家賃・間代（借家）",
+      "extractionCondition": "専用住宅の借家に住む主世帯、所有関係総数、表に面積区分なし。",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0003104061",
+      "extractedOn": "2026-11-30",
+      "regionCodes": [
+        "13201",
+        "13100",
+        "13202",
+        "13209",
+        "13212",
+        "13206"
+      ]
+    },
+    {
+      "year": 2018,
+      "sid": "0003356449",
+      "table": "117-2",
+      "rentRule": "家賃0円を含まない",
+      "ownership": "借家（専用住宅）",
+      "title": "住宅の延べ面積別住宅の1か月当たり家賃",
+      "extractionCondition": "借家（専用住宅）、延べ面積総数。",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0003356449",
+      "extractedOn": "2026-11-30",
+      "regionCodes": [
+        "13201",
+        "13100",
+        "13202",
+        "13209",
+        "13212",
+        "13206"
+      ]
+    },
+    {
+      "year": 2023,
+      "sid": "0004021500",
+      "table": "116-2",
+      "rentRule": "家賃0円を含まない",
+      "ownership": "借家（専用住宅）",
+      "title": "住宅の延べ面積別住宅の1か月当たり家賃",
+      "extractionCondition": "借家（専用住宅）、延べ面積総数。",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0004021500",
+      "extractedOn": "2026-11-30",
+      "regionCodes": [
+        "13201",
+        "13100",
+        "13202",
+        "13209",
+        "13212",
+        "13206"
+      ]
+    },
+    {
+      "year": 2023,
+      "sid": "0004021532",
+      "table": "130-2",
+      "title": "民営借家（専用住宅）の建て方・延べ面積別1か月当たり家賃",
+      "rentRule": "家賃0円を含まない",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0004021532",
+      "extractedOn": "2026-11-30",
+      "regionCodes": [
+        "13201",
+        "13100",
+        "13202",
+        "13209",
+        "13212",
+        "13206"
+      ],
+      "areaFilter": [
+        "30～49ｍ2",
+        "50～69ｍ2",
+        "70～99ｍ2",
+        "100～149ｍ2"
+      ],
+      "buildingTypes": [
+        "一戸建",
+        "共同住宅(木造)",
+        "共同住宅(非木造)"
+      ]
+    },
+    {
+      "year": 2023,
+      "sid": "0004021562",
+      "table": "131-1",
+      "title": "民営借家（専用住宅）の建て方・家賃階級・延べ面積別住宅数",
+      "rentRule": "家賃階級総数",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0004021562",
+      "extractedOn": "2026-11-30",
+      "regionCodes": [
+        "13201",
+        "13100",
+        "13202",
+        "13209",
+        "13212",
+        "13206"
+      ],
+      "areaFilter": [
+        "30～49ｍ2",
+        "50～69ｍ2",
+        "70～99ｍ2",
+        "100～149ｍ2"
+      ],
+      "buildingTypes": [
+        "一戸建",
+        "共同住宅(木造)",
+        "共同住宅(非木造)"
+      ]
+    }
+  ],
+  "excludedSources": [
+    {
+      "year": 2008,
+      "sid": "0003010497",
+      "table": "154-2",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0003010497",
+      "reason": "家賃階級別の戸数表で、市区町村別の平均家賃そのものは掲載されない。区間代表値による推計はせず除外。"
+    },
+    {
+      "year": 2013,
+      "sid": "0003105143",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0003105143",
+      "reason": "民営借家のみの平均。系列で採用した借家全体（公営・UR等を含む）と所有区分が異なるため不採用。"
+    },
+    {
+      "year": 2018,
+      "sid": "0003356469",
+      "url": "https://www.e-stat.go.jp/dbview?sid=0003356469",
+      "reason": "民営借家のみの平均。2018年系列は借家全体の表を使用するため不採用。"
+    }
+  ],
+  "method": {
+    "nominal": "公表された住宅1戸あたり1か月の平均家賃。地域は八王子市・特別区部・立川市・町田市・日野市・府中市。面積は総数。",
+    "comparison": "指数=当該地域の各年名目家賃÷同地域2003年名目家賃×100。差額=比較地域の名目家賃−八王子の名目家賃。比率=比較地域の名目家賃÷八王子の名目家賃×100。",
+    "realRent": "2020年価格=名目家賃×100÷全国CPI総合年平均指数（2020年=100）。実質値は円単位に四捨五入。",
+    "limitations": [
+      "2003年は家賃50円未満除外、2013・2018・2023年は家賃0円除外で、除外閾値が完全には一致しない。",
+      "2008年は同じ定義の市区町村別平均家賃表を特定できず、家賃階級別戸数から平均を推計せず除外。",
+      "平均値は標本調査であり、住戸構成、築年数、面積構成を調整していない。中央値ではない。",
+      "募集家賃の系列ではない。"
+    ]
+  }
+}

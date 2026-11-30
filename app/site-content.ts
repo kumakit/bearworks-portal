@@ -32,6 +32,16 @@ const staticPaths: SitemapEntry[] = [
     priority: 0.85,
   },
   {
+    pathname: "/labs/hachioji-rent",
+    title: "八王子はまだ家賃の安い街なのか？",
+    summary: "支払家賃の4時点推移、特別区部・近隣市との比較、2023年の面積帯・建て方別平均を読み解きます。",
+    series: "population",
+    seriesTitle: "八王子を数字で読み解く",
+    lastModified: new Date("2026-11-30"),
+    changeFrequency: "yearly",
+    priority: 0.85,
+  },
+  {
     pathname: "/labs/hachioji-city-center",
     title: "八王子の中心市街地は発展しつつある？",
     summary: "住む人・歩く人・空き店舗の3視点から、駅周辺と通りで異なる街の変化を読みます。",
