@@ -7,7 +7,10 @@
 2026-12-01 N100再開: ZIPのhash、21ファイルのmanifest、再集計（差は改行による`analyzerSha256`だけ）、16テストPASSを確認。Cloudflareの返信はGmail未接続のため未確認。返信に応じた分岐を`implementation_plan.md`に追記した。
 
 - [x] N100でブランチ取得、移送データの復元と再集計一致を確認
-- [ ] Cloudflareの返信を本人と確認し、`implementation_plan.md`のA〜Dのどれで進めるか決める
+- [x] Cloudflareの返信を本人と確認し、進め方を決める → 返信なし。本人がWikipediaの閲覧データへの切り替えを選択（2026-12-01）
+- [x] Wikimedia APIで同じ期間の1時間値が取れることを少量で確認（ja / hi / de / ko / en / all-projects、各673点）
+- [ ] 切り替え後の計画の承認、言語版と記事の広告配置の決定
+- [ ] Wikimediaのライセンス・User-Agent規則・利用上限を公式資料で確認
 
 管理側は着手時In Progress、トークン設定待ちでPending、本人設定後の取得・分析時にIn Progressへ戻した。初回調査・制約・再開条件はコメント済み。
 
