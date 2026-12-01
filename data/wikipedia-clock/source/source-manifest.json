@@ -1,0 +1,64 @@
+{
+  "fetchedAt": "2026-12-01T22:10:46.542Z",
+  "fetchWindowUtc": {
+    "start": "2026092015",
+    "end": "2026101823"
+  },
+  "license": "CC0 1.0 (Wikimedia Analytics API access policy)",
+  "sources": [
+    {
+      "key": "ja",
+      "project": "ja.wikipedia",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/ja.wikipedia/all-access/user/hourly/2026092015/2026101823",
+      "file": "ja.wikipedia.json",
+      "bytes": 86958,
+      "sha256": "cad40453d44952b0f980b9402e61607e024d77a6f04e0c49de7ef02453867842",
+      "points": 681
+    },
+    {
+      "key": "ko",
+      "project": "ko.wikipedia",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/ko.wikipedia/all-access/user/hourly/2026092015/2026101823",
+      "file": "ko.wikipedia.json",
+      "bytes": 85837,
+      "sha256": "8802e9d3d8ff424e69a9aaffc63773730827ac8ceee3f7a38d9520a05608d8c6",
+      "points": 681
+    },
+    {
+      "key": "de",
+      "project": "de.wikipedia",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/de.wikipedia/all-access/user/hourly/2026092015/2026101823",
+      "file": "de.wikipedia.json",
+      "bytes": 86797,
+      "sha256": "802e8db42b3f978fbe06799c882775ea102196bcf73cac119b93f07209dbb8bf",
+      "points": 681
+    },
+    {
+      "key": "hi",
+      "project": "hi.wikipedia",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/hi.wikipedia/all-access/user/hourly/2026092015/2026101823",
+      "file": "hi.wikipedia.json",
+      "bytes": 85656,
+      "sha256": "a3028fb33af0afbc764c97d4947400036ed318cf032a50f5806d0a73013edc18",
+      "points": 681
+    },
+    {
+      "key": "en",
+      "project": "en.wikipedia",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/user/hourly/2026092015/2026101823",
+      "file": "en.wikipedia.json",
+      "bytes": 87259,
+      "sha256": "24e98ee08bbeaf1489dc97e656edda5f8ea654a08286aa4f0cff371452ef352b",
+      "points": 681
+    },
+    {
+      "key": "all",
+      "project": "all-projects",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/all-projects/all-access/user/hourly/2026092015/2026101823",
+      "file": "all-projects.json",
+      "bytes": 87860,
+      "sha256": "6fe196141f2d38c0727236b113323f72dbbacd9e86c19ef4e04b15745d96fec0",
+      "points": 681
+    }
+  ]
+}

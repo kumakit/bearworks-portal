@@ -90,6 +90,9 @@ jobs:
       - name: Test Hachioji population analysis
         run: npm run test:hachioji-population
 
+      - name: Test Wikipedia clock analysis
+        run: npm run test:wikipedia-clock
+
       - name: Validate publication bundles
         run: npm run validate:bundles
 
@@ -175,6 +178,7 @@ jobs:
           node scripts/verify-hachioji-aging-pages.mjs http://127.0.0.1:8788
           node scripts/verify-hachioji-population-pages.mjs http://127.0.0.1:8788
           node scripts/verify-hachioji-land-prices-pages.mjs http://127.0.0.1:8788
+          node scripts/verify-wikipedia-clock-pages.mjs http://127.0.0.1:8788
 
           assert_status() {
             expected=$1
@@ -273,6 +277,7 @@ jobs:
           assert_no_ads /dashboard
           assert_no_ads /privacy
           assert_no_ads /weather
+          assert_no_ads /labs/wikipedia-clock
           assert_status 200 /ads.txt
           grep --fixed-strings --line-regexp --quiet 'google.com, pub-9560028085973137, DIRECT, f08c47fec0942fa0' /tmp/response-body
           assert_status 200 /robots.txt

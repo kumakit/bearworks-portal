@@ -34,3 +34,7 @@ docs/task/issue-410/evidence/normalized/*.csv text eol=crlf
 /public/data/hachioji-aging/* text eol=lf
 /app/(monetized)/labs/hachioji-aging/data/*.json text eol=lf
 /scripts/hachioji-aging/* text eol=lf
+
+# Preserve Issue #457 Wikimedia source bytes and the reproducible bundle across platforms.
+/data/wikipedia-clock/** -text -diff
+/app/(non-monetized)/labs/wikipedia-clock/data/*.json text eol=lf
