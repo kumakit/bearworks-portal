@@ -4,6 +4,11 @@
 
 2026-12-01の移管追記: 最新mainから`codex/issue-408-n100-handoff`へ本件の変更だけを移した。N100再開手順とプロンプトは`n100-handoff.md`。現在のIssueはopen / Pending。最新Gmail返信の有無は今回未確認であり、N100で確認する。元のデータ・認証設定は削除せず保持し、データだけを認証情報なしの非公開移送ZIPへまとめた。
 
+2026-12-01 N100再開: ZIPのhash、21ファイルのmanifest、再集計（差は改行による`analyzerSha256`だけ）、16テストPASSを確認。Cloudflareの返信はGmail未接続のため未確認。返信に応じた分岐を`implementation_plan.md`に追記した。
+
+- [x] N100でブランチ取得、移送データの復元と再集計一致を確認
+- [ ] Cloudflareの返信を本人と確認し、`implementation_plan.md`のA〜Dのどれで進めるか決める
+
 管理側は着手時In Progress、トークン設定待ちでPending、本人設定後の取得・分析時にIn Progressへ戻した。初回調査・制約・再開条件はコメント済み。
 
 - [x] 最新の依頼とコメントを確認し、管理側をIn Progressに更新

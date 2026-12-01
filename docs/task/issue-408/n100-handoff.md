@@ -76,6 +76,20 @@ git check-ignore .local-research/radar-internet-clock/analysis.json
 
 今回の依頼は整理・push・引き継ぎ。mainへのmerge、デプロイ、Cloudflare設定変更、メール再送は行っていない。記事向け計画は最新AGENTSの個人サイト規則に従って更新し、本人が承認した範囲は実装から公開確認まで操作ごとに再承認を求めず進める。通常公開だけを理由に外部レビューを必須化しない。古い計画中の承認・手動レビュー記述より、現在のユーザー指示とAGENTSを優先する。
 
+## N100での移管検証結果（2026-12-01）
+
+実施: Claude Code（Opus 5.5）。Windows 11（NT 10.0.26300）、Node v22.17.0、Portal `C:\Users\kumat\dev\bearworks-portal`。
+
+- 開始時のGitは`main`でclean。既存ローカルブランチはなく、`origin/codex/issue-408-n100-handoff`から追跡ブランチを作成。HEAD `6fb658c`。
+- ZIP（本人の非公開ドライブからコピー）のSHA-256は上記と一致。
+- 復元前に`.local-research/`は存在せず、上書きは発生していない。展開後、`transfer-manifest.json`の21ファイルすべてでサイズとhashが一致。manifestは`.local-research/transfer-manifest-issue-408-20261201.json`として保存。`git check-ignore`で対象外を確認し、`git status`にも出ない。
+- `analysis.mjs`のGit blobは`ea990bd…`で一致。作業ツリーはCRLFで展開されるため、ファイルバイトのhashは移管前確認と同じ`838dd37…`になる。LFのblobのhashは元の`4a263b1…`と一致。
+- `analysis.json`を保持したまま`analysis.n100.json`へ再集計。全フィールドを比較し、差は`analyzerSha256`だけ（上記の改行差）。品質・入力hash・メタデータ・集計値は一致。記録は`.local-research/radar-internet-clock/n100-reproduction-20261201.json`。
+- `npm run test:radar-internet-clock`は16件PASS。
+- APIの再取得、入力の再選択、トークンの設定は行っていない。
+
+Gmail返信: このセッションにはGmail connectorが接続されておらず、**返信は未確認**。本人に返信の有無と要旨を確認してもらう必要がある。追加メールは送っていない。
+
 ## N100のCodexへ渡すプロンプト
 
 ```text
