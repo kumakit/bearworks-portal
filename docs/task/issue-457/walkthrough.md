@@ -34,9 +34,13 @@
 | ローカルサーバーで`verify-toukei-pages.mjs` | PASS（sitemap 63件、広告なしページ7件、404に広告なし） |
 | PC表示（Edge 1280px）、スマホ表示（Pixel 7エミュレーション） | 目視確認。ページ全体の横はみ出しなし。ヒートマップと表はカード内で横スクロール |
 | ブラウザのJavaScriptエラー | 未確認（コンソールを取得できる環境がなかった） |
-| Workers preview | Linux CIで確認する |
+| Linux CI（PR #56、run 46762179396） | PASS。テスト、bundle再生成（Linuxでも同じSHA-256）、build、Workers bundle、Workers previewで`verify-wikipedia-clock-pages.mjs`・`verify-toukei-pages.mjs`・広告なし確認 |
 
 Windowsでは既存の`validate:hachioji-city-center`が改行差でhash不一致になり、`npm run build`の前段が失敗する。今回の変更とは無関係で、Linux CIでは発生しない。
+
+## CIで見つかった別件
+
+最初のCIは、新しく公開された脆弱性情報3件（cross-spawn、terser、ws。いずれもビルド用の間接依存）で`npm audit`の警告ゼロ要件に失敗した。記事とは別のPR #57で`overrides`により修正版へ固定し、`npm audit`は0件、CI PASS。PR #56にはその変更をmergeして全体のCIを通した。#57がmainに入れば、#56の差分から消える。
 
 ## 残り
 
