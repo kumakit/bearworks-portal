@@ -71,6 +71,7 @@ const expectedStaticPaths = [
   "/labs/hachioji-students",
   "/labs/hachioji-international",
   "/labs/hachioji-rent",
+  "/labs/wikipedia-clock",
   "/labs/hachioji-rain", "/labs/hachioji-autumn",
 ];
 const expectedContentPaths = [
@@ -194,7 +195,7 @@ for (const guide of guides) {
   }
   console.log(`PASS ${path}: static, canonical, content, references`);
 }
-for (const path of ["/about", "/contact", "/privacy", "/weather", "/dashboard", "/ai-news"]) {
+for (const path of ["/about", "/contact", "/privacy", "/weather", "/dashboard", "/ai-news", "/labs/wikipedia-clock"]) {
   assert(!adPattern.test(await page(path)), `${path} must have no ads`);
 }
 for (const path of ["/toukei/problems/__invalid__", "/toukei/guides/__invalid__", "/route-that-does-not-exist"]) {
@@ -205,4 +206,4 @@ const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
 assert.equal(urls.length, expectedContentPaths.length);
 assert.equal(new Set(urls).size, urls.length);
 assert.deepEqual([...urls].sort(), expectedContentPaths.map(path => `https://bearworks.uk${path}`).sort());
-console.log(`PASS: sitemap ${urls.length} unique URLs; 6 non-ad pages and 3 invalid/404 routes have no ads`);
+console.log(`PASS: sitemap ${urls.length} unique URLs; 7 non-ad pages and 3 invalid/404 routes have no ads`);

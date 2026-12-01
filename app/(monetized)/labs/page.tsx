@@ -6,7 +6,7 @@ import { labArticles } from "@/app/site-content";
 
 export const metadata: Metadata = {
   title: "Labs｜公開データを読み解く | bearworks.uk",
-  description: "八王子の気候や人口など、公開データを使った分析記事の一覧です。",
+  description: "八王子の気候や人口、世界のWikipediaの閲覧数など、公開データを使った分析記事の一覧です。",
   alternates: { canonical: "https://bearworks.uk/labs" },
 };
 

@@ -1,0 +1,26 @@
+{
+  "fetchedAt": "2026-12-01T22:15:29.070Z",
+  "license": "CC0 1.0",
+  "files": [
+    {
+      "key": "hi-top-2026-10-02",
+      "project": "hi.wikipedia",
+      "date": "2026/10/02",
+      "reason": "Spike on 2026-10-02 (Gandhi Jayanti) morning in hi.wikipedia",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/hi.wikipedia/all-access/2026/10/02",
+      "file": "hi-top-2026-10-02.json",
+      "bytes": 77433,
+      "sha256": "7df631ac06f0e89411f44390465b450bbeb9c61b189d60e75cb7f62eabdbe6c6"
+    },
+    {
+      "key": "en-top-2026-10-03",
+      "project": "en.wikipedia",
+      "date": "2026/10/03",
+      "reason": "Rise on 2026-10-03 11:00–13:59 UTC in en.wikipedia",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/10/03",
+      "file": "en-top-2026-10-03.json",
+      "bytes": 56418,
+      "sha256": "6e6ace7936028f4a418dd4fc9f4bafa1ce4838ebeb0283463cd5148e9bb0b2df"
+    }
+  ]
+}

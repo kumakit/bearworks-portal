@@ -423,6 +423,45 @@ export const takaoWeatherShiftProvenance: ContentProvenance = {
   ],
 };
 
+export const wikipediaClockProvenance: ContentProvenance = {
+  writtenBy: "kuma / bearworks.uk（企画・データ源と分析条件の決定）",
+  checkedBy: "Claude Code（取得・集計・検算・実装）。記事の主張は固定データと照合する検証コードで、平日・土日を一日ずつ確認",
+  finalReviewedBy: "kuma / bearworks.uk",
+  aiUsage:
+    "データ取得・集計スクリプト、図表、本文の下書き、検証コードの作成にAI（Claude Code）を使用しました。数値と文章は同じ固定データから生成・照合しています。AIの出力を検証なしで公開していません。",
+  humanReview:
+    "運営者がデータ源をWikimediaの閲覧数（CC0）に決め、期間・言語版・広告なしでの公開を指定し、公開を判断しました。専門家による第三者査読ではありません。",
+  evidenceLinks: [
+    {
+      title: "固定した公開データ（wikipedia-clock）",
+      url: "https://github.com/kumakit/bearworks-portal/blob/main/app/%28non-monetized%29/labs/wikipedia-clock/data/wikipedia-clock-2026-12-02.r1.json",
+      description: "4言語版の現地時刻の曲線、28日×24時間の指数、英語版・全体合計、外れ値候補、上位記事の根拠をまとめた集計です。",
+    },
+    {
+      title: "取得したAPI応答とhash",
+      url: "https://github.com/kumakit/bearworks-portal/tree/main/data/wikipedia-clock",
+      description: "6系列の1時間別閲覧数と、根拠に使った上位記事の応答を、取得したバイト列のまま保存しています。",
+    },
+    {
+      title: "集計・検証コード",
+      url: "https://github.com/kumakit/bearworks-portal/tree/main/scripts/wikipedia-clock",
+      description: "UTC→現地時刻の割り当て、指数、外れ値候補、テスト、固定データの再生成手順です。",
+    },
+    {
+      title: "Wikimedia Analytics API",
+      url: "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/",
+      description: "本記事のデータ出典です。データはCC0 1.0で提供されています。",
+    },
+  ],
+  revisions: [
+    {
+      date: "2026-12-02",
+      kind: "初版",
+      summary: "日本語・韓国語・ドイツ語・ヒンディー語版の24時間の閲覧数を、2026年9月21日〜10月18日の28日間で比較した記事を作成しました。",
+    },
+  ],
+};
+
 export const hachiojiChillProvenance: ContentProvenance = {
   writtenBy: "kuma / bearworks.uk",
   checkedBy: "Antigravity（気象庁アメダス八王子・東京観測所の12シーズン時間値・36年分冬季日較差の抽出、固定bundle作成、独立バリデーション）。2026-10-03にCodexが移転日の説明と有効ペア数を再点検",

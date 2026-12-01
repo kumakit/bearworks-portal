@@ -14,6 +14,16 @@ type LabArticle = SitemapEntry & { title: string; summary: string; series: strin
 
 const staticPaths: SitemapEntry[] = [
   {
+    pathname: "/labs/wikipedia-clock",
+    title: "Wikipediaは何時に眠るのか？",
+    summary: "日本語・韓国語・ドイツ語・ヒンディー語版の1時間ごとの閲覧数を、現地時刻で28日分比べます。",
+    series: "world",
+    seriesTitle: "世界のデータを読み解く",
+    lastModified: new Date("2026-12-02"),
+    changeFrequency: "yearly",
+    priority: 0.85,
+  },
+  {
     pathname: "/labs/hachioji-international",
     title: "八王子は国際的になってきている？",
     summary: "外国人住民数と総人口比の推移、国籍・地域の構成、近隣6市との違いを読み解きます。",
@@ -143,7 +153,7 @@ const staticPaths: SitemapEntry[] = [
   },
   {
     pathname: "/labs",
-    lastModified: new Date("2026-10-24"),
+    lastModified: new Date("2026-12-02"),
     changeFrequency: "weekly",
     priority: 0.8,
   },
