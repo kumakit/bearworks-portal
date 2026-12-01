@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-02",
+    "daily_summary": "本日のAIニュースは、法律業務や開発現場（GitHub Copilot、シークレット保護、求められるスキル）における実用的なAIツールの導入や効率化の動きが目立ちました。また、OpenAIによるフェアユースの法的擁護やローマ法王によるAIの軍事利用禁止の訴えといった倫理・法制面での議論に加え、Appleの慎重な実用路線やAWS Trainium対応、東南アジアのデジタル経済急拡大など、技術の社会実装とガバナンスが多方面で模索されている一日でした。",
+    "articles": [
+      {
+        "title": "大手法律事務所Ropes & Gray、OpenAIと協働でデューデリジェンス向けAIを開発",
+        "content": "法律事務所Ropes & GrayがOpenAIの技術を活用し、M&Aなどのトランザクション業務におけるデューデリジェンス用AIツールを開発している。弁護士が文書の要約やグループ化を効率的に行い、顧客へのアドバイスを支援する。",
+        "source": "OpenAI",
+        "published_at": "2026-11-02",
+        "url": "https://openai.com/index/ropes-gray-ai-diligence",
+        "category": "事業・投資"
+      },
+      {
+        "title": "GitHub Copilotの新機能：キャンバスを活用したカスタムワークフロー構築",
+        "content": "自然言語で必要なインターフェースを記述することで、エージェントがライブサーフェスを構築・更新する初心者向けGitHub Copilotアプリが解説された。開発者がツールへの適応に費やす時間を減らし、実装に集中できる環境を提供する。",
+        "source": "GitHub AI",
+        "published_at": "2026-11-02",
+        "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-build-custom-workflows-with-canvases/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging Face、AWS Trainium対応モデルを簡単に確認できるツールを提供",
+        "content": "Hugging Face上で、特定のモデルがAWSのカスタムチップ「Trainium」で動作するかどうかを検索・確認できる機能が提供開始された。ハードウェア適合性の確認が容易になる。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-02",
+        "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "OpenAIが「フェアユース」擁護の法的意見書を公開、AI学習の正当性を主張",
+        "content": "OpenAIはクリエイターや法学者によるフェアユースに関する裁判所提出文書の抜粋を公開した。AIの学習とイノベーションを法的に支える正当性を多角的な視点からアピールしている。",
+        "source": "OpenAI",
+        "published_at": "2026-11-02",
+        "url": "https://openai.com/index/fair-use-benefits-everyone",
+        "category": "政策・安全"
+      },
+      {
+        "title": "GitHub、AI時代の開発者に求められる「3つのスキル」を提唱",
+        "content": "GitHubは、AIエージェントのディレクション、出力の批判的検証、技術的判断力の維持が、AI時代のエンジニアのキャリアにおいて極めて重要になると指摘した。開発スタイルの変化に対する指針を示している。",
+        "source": "GitHub AI",
+        "published_at": "2026-11-02",
+        "url": "https://github.blog/ai-and-ml/ai-is-rewriting-the-developer-career-ladder-heres-how-to-stand-out/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "ローマ法王、AIの軍事利用禁止と「兵器の武装解除」を訴え",
+        "content": "ローマ法王レオ14世が国連加盟国に対し、致命的な自律型兵器の禁止に向けた具体的措置とAIシステムの「武装解除」を求める演説を行った。技術は道具であり人間が管理する責任があると言及している。",
+        "source": "The Verge",
+        "published_at": "2026-11-02",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1023188/pope-leo-disarm-ai",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Microsoft Research、コードエージェントの課題や天気予測の新研究を紹介",
+        "content": "Microsoft Researchが最新のポッドキャストおよび特集記事を公開した。コーディングエージェントの課題解決や、業務におけるAIの利用実態、拡張予報の改善について解説している。",
+        "source": "Microsoft Research",
+        "published_at": "2026-11-02",
+        "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "GitHub、ソフトウェア開発のスケールに合わせたシークレット保護の重要性を訴求",
+        "content": "GitHubは開発スピードの加速に伴い、開発者個人の負担を軽減するための自動シークレット保護機能の重要性を解説した。ツール側でセキュリティ担保の負荷を引き受ける方針を示している。",
+        "source": "GitHub AI",
+        "published_at": "2026-11-02",
+        "url": "https://github.blog/ai-and-ml/github-copilot/secret-protection-must-scale-with-software/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "アップルCEO、目的のないAI機能の投入はしない方針を表明",
+        "content": "Appleの新しいCEOがインタビューで同社のAI戦略について言及し、「AIのためのAI」を出荷する意図はないと現在のスタンスを擁護した。ユーザーにとって実用的な価値を最優先する姿勢を示している。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-02",
+        "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "グーグルなど、東南アジアのデジタル経済が3,680億ドル規模に達するとの予測を発表",
+        "content": "Google、Temasek、Bain & Companyが共同で「e-Conomy SEA 2026」レポートを発表した。東南アジアのデジタル経済は急拡大を続け、データセンター等のインフラ投資が加速している。",
+        "source": "Google AI",
+        "published_at": "2026-11-02",
+        "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-11-01",
     "daily_summary": "本日のAIニュースは、GitHubによる新たなコードレビューベンチマークの発表やCopilotの活用法解説など開発者向けツールの進化が目立つ一方、クレディセゾンによるChatGPT Enterpriseでの高いROI達成や、Apple Intelligenceの中国市場展開など、企業のビジネス活用やグローバル戦略が大きく前進しています。また、Nvidiaによるデータセンター融資の連帯保証検討やOpenAIの資金調達目標引き下げといったインフラ・投資面の動きに加え、安全性の強化やAIの存亡リスクに関する警鐘など、技術の急速な進化と普及に伴う課題と規制への対応も浮き彫りとなった一日でした。",
     "articles": [
