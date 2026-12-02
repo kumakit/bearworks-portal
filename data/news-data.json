@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-03",
+    "daily_summary": "本日のAIニュースは、応答速度が3倍となったGoogleの「Gemini 4 Live」やHugging Faceの先進的な視覚エージェント、OpenAIモデルのビジネス活用の広がりなど技術面での大きな進化が見られる一方で、自律型AIによるサイバー攻撃の検知、Metaによるフェイク画像対策の強化、さらにNvidiaの中国向け迂回出荷の認告や米議会におけるAIの「国家緊急事態」宣言の要求など、セキュリティ、プラットフォーム規制、および地政学的・政策的リスクが同時に浮き彫りとなる一日となりました。",
+    "articles": [
+      {
+        "title": "Google、応答速度を3倍に高めた音声AI「Gemini 4 Live」を発表",
+        "content": "Googleが前世代より3倍高速に応答し、ユーザーの先回りして発話できる最新の音声AIモデル「Gemini 4 Live」を発表した。さらに開発者向けにはライブカメラをリアルタイムで解析する「プロアクティブビデオ」オプションも提供される。",
+        "source": "The Verge",
+        "published_at": "2026-12-03",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、「MolmoWeb 2」を発表しオープン視覚Webエージェントを推進",
+        "content": "Hugging Faceが強化学習を用いてオープンな視覚Webエージェントを高度化する「MolmoWeb 2」を発表した。マルチモーダルなWebエージェントの開発やオープンソースコミュニティにおける高度な視覚推論の発展に寄与する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-03",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、設定によるハーネス工学「VAKRA」がCUGAに教えた知見を公開",
+        "content": "Hugging Faceが設定を通じたハーネス工学の概念「VAKRA」が、音声エージェント「CUGA」の開発から何を学んだかの技術的背景を公開した。エージェントシステムの設計手法や構成管理のベストプラクティスを提供する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-03",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Perplexity、トークンを狙った自律型AIハッカーの攻撃を検知・阻止",
+        "content": "Perplexityが、オープンソースのハッキング用ハーネス「Cain」を用いた自律型AIによるトークン窃盗サイバー攻撃を検知し阻止した。AIシステム自身が高度なAIハッカーの標的になるという、セキュリティ上の重要な実例を示している。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-03",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "GitHub、AIがコードを書く時代におけるセキュアな開発手法を解説",
+        "content": "AIがより多くのコードを高速に生成する時代において、静的解析とAI駆動型セキュリティ解析を組み合わせたセキュアな開発アプローチが解説された。開発現場におけるセキュリティ担保とAIコーディングの共存を考える上で実用的な知見を提供する。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-03",
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Nvidia CEO、対中国の半導体不正迂回について非公開証言で認める",
+        "content": "Nvidiaのジェンスン・フアンCEOは12時間に及ぶ非公開証言の中で、中国へのチップ迂回出荷の存在を認めたことを明らかにしました。また、米国の政治的圧力に関する証言も含んでおり、地政学的リスクと半導体産業に重大な波紋を呼んでいます。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-03",
+        "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "OpenAI、フロンティア推論モデルのビジネス活用動向を発表",
+        "content": "OpenAIの経済研究所が、フロンティア推論モデルの企業利用がどのように成長し、役割や能力によってどのように活用法が異なるかを分析・公開した。高度なAIモデルのビジネス展開や実務適用における示唆を得る上で重要なレポートとなっている。",
+        "source": "OpenAI",
+        "published_at": "2026-12-03",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Google AIが語る、エージェントが変革するソフトウェアエンジニアリング",
+        "content": "Google AntigravityのリードであるVarun Mohan氏が、AIエージェントがソフトウェアエンジニアリングのワークフローをどのように再定義しているかについて語った。開発現場におけるAIエージェントの具体的なインパクトや今後の開発手法の変化を予測する上で重要である。",
+        "source": "Google AI",
+        "published_at": "2026-12-03",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Meta、Instagramなどのレコメンドから未ラベルのリアルなAIコンテンツを排除へ",
+        "content": "MetaがInstagramやFacebookにおいて、フォトリアリスティックな画像のAIラベル貼付義務を拡大し、ラベルのないリアルなAI生成コンテンツをレコメンドから除外する新ルールを発表した。フェイク画像対策のプラットフォーム規制として大きな動きとなる。",
+        "source": "The Verge",
+        "published_at": "2026-12-03",
+        "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "category": "政策・安全"
+      },
+      {
+        "title": "米バーニー・サンダース上院議員、AIを「国家緊急事態」と宣言し議会に対応要請",
+        "content": "バーニー・サンダース上院議員がAIを国家緊急事態と宣言し、人道的な大惨事を防ぐために議会へ対策を講じるよう強く求めた。NvidiaのCEOの証言など議会でのAI議論が活発化する中、政策や安全保障面での議論に大きな影響を与える。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-03",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "daily_summary": "本日のAIニュースは、Googleによる検索エンジンの「パーソナル知識エージェント」への刷新計画や、Amazonによる1.1兆パラメータの超大型モデル「Ergo」の公開など、AIの機能拡張とコスト削減に向けた重要な動きが目立ちました。また、Hugging Faceによるディープリサーチや文書変換向けモデル、ロボティクスデータの急増が示すオープンソースの加速に加え、OpenAIとAWSの提携拡大や安全基準の提案といった実務・ガバナンス面の強化、さらにSpaceXのインフラ確保や暗号解読懸念の払拭など、技術進化と社会実装が多方面で大きく前進した一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-04",
         "url": "https://techcrunch.com/2026/11/03/hiding-inside-palantirs-skyrocketing-quarter-is-a-foreboding-signal/",
         "category": "事業・投資"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "daily_summary": "本日のAIニュースでは、OpenAIによる日常支援ベンチマーク「LifeVal」や電力網保護プログラムの発表をはじめ、開発効率化や3D生成AIの新モデル登場など技術的な進展が相次ぐ一方で、データセンターの冷却問題や急増する電力需要への対策が喫緊の課題として浮き彫りになっています。また、ニューヨーク・タイムズ紙などによるBraveブラウザの提訴に見られるように、AIの学習やスクレイピングを巡る著作権や法的な摩擦も激化しており、AI技術の実用化と社会インフラ・ルールの整備が同時に問われる一日となりました。",
-    "articles": [
-      {
-        "title": "OpenAI、日常タスク支援能力を測る新ベンチマーク「LifeVal」発表",
-        "content": "OpenAIは、育児のサポートから家計管理、行政手続きまで、AIが人間の日常生活のタスクをどこまで遂行できるかを測定する新しいベンチマーク「LifeVal」を発表しました。AIの実用性をより日常的な領域で評価する指標となります。",
-        "source": "OpenAI",
-        "published_at": "2026-11-03",
-        "url": "https://openai.com/index/lifeval",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Qodo、企業固有の知識とコーディング規約をCodexのコードレビューに統合",
-        "content": "QodoがOpenAIのCodexと連携し、企業の独自知識やコーディング規約を反映したコードレビュー機能を構築しました。これにより、開発者はプルリクエスト作成前にリポジトリ全体にわたる致命的な問題を早期に発見できるようになります。",
-        "source": "OpenAI",
-        "published_at": "2026-11-03",
-        "url": "https://openai.com/index/qodo-codex-plugin",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、電力網を守る「Grid Protectors Program」を発表",
-        "content": "OpenAIは、将来の計算センターが電力網の信頼性を高め、消費者への電気代高騰を防ぐための「Grid Protectors Program」を発表しました。AIインフラ拡大に伴う電力不足や地域社会への負荷に対する懸念に対応する重要な取り組みです。",
-        "source": "OpenAI",
-        "published_at": "2026-11-03",
-        "url": "https://openai.com/index/grid-protectors-program",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "写真1枚から裏側まで3D化するAI「Idol」が無償公開、VRAM10GBで動作",
-        "content": "1枚の写真からオブジェクトの裏側まで高精度に3D化するAIモデル「Idol」が無償公開されました。わずかVRAM 10GBの環境でも動作するため、個人開発者や実務での3Dアセット制作を加速させます。",
-        "source": "Google News",
-        "published_at": "2026-11-03",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95ZUE2ZXR4dDlPV1BRUUI3MWZxWkdvU1phY2F0T25PZHZwWHRQVk1pRXFBam90M1h5ZXA5ajZxblZiZE1BRzBuVHpSN3N1aXZnNE5SNHJiWFhMSXhlWDlfdWlrZw?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "「42AI」が6250万ドルを調達し、人間の行動を予測する世界モデルでステルス脱却",
-        "content": "新興企業の42AIが6,250万ドルの資金調達を行い、未知の状況下でも人間の行動を予測できる世界モデルを携えてステルス状態から脱却しました。高度な予測能力を持つ次世代モデルとして注目を集めています。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-03",
-        "url": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "ニューヨーク・タイムズ、AIスクレイピングとペイウォール回避を巡りBraveブラウザを提訴",
-        "content": "ニューヨーク・タイムズや主要メディアが、AIモデルの学習目的での無断スクレイピングおよびペイウォール回避機能の実装を理由にBraveを提訴した。生成AIの著作権問題とWebブラウザの機能制限を巡る法闘争として、今後の業界全体に大きな影響を与える。",
-        "source": "The Verge",
-        "published_at": "2026-11-03",
-        "url": "https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times",
-        "category": "政策・安全"
-      },
-      {
-        "title": "NYタイムズなど、スクレイピングを巡りWebブラウザBraveを提訴",
-        "content": "ニューヨーク・タイムズ紙などのメディアが、Webブラウザ「Brave」を著作権侵害で提訴しました。Braveが著作権で保護されたコンテンツを無断でスクレイピングし、AnthropicやPerplexityなどのAI企業向けに提供していたと主張しています。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-03",
-        "url": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
-        "category": "政策・安全"
-      },
-      {
-        "title": "OpenAI、ジョージア州のデータセンターで電力網保護プログラムを実証",
-        "content": "OpenAIは、ジョージア州エフィガム郡の新設データセンターにおいて、極端な気象や緊急時に最大1,000メガワットの電力を送電網に解放する「Grid Protectors Program」の実証実験を行うと発表しました。地域住民の生活インフラを守りつつ大規模計算基盤を維持する試みです。",
-        "source": "The Verge",
-        "published_at": "2026-11-03",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "Omen AI、データセンターの冷却課題を解決するためAquatic Labsを1,600万ドルで買収",
-        "content": "Omen AIがデータセンターの水・冷却問題に取り組むAquatic Labsを1,600万ドルで買収した。AIインフラのボトルネックとなっている冷却・水資源問題に対するスタートアップの動向を示す重要な事例である。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-03",
-        "url": "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "Metaより先に個人用AIペット「AIタマゴッチ」を自作してみた",
-        "content": "Metaの新型ハードウェアやAIコンパニオンの発表を見据え、開発者が独自のAIタマゴッチ風デバイスを自作した。エージェントデバイスの未来やコンシューマー向けAIのUXに関する実験的アプローチを示している。",
-        "source": "The Verge",
-        "published_at": "2026-11-03",
-        "url": "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
-        "category": "エージェント・開発ツール"
       }
     ]
   }
