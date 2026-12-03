@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-04",
+    "daily_summary": "本日のAIニュースは、Gemini APIの動的制御やHugging Faceによる超軽量・3D空間理解対応VLM、GoogleのAIゲーム制作ツールなど技術革新が相次ぐ一方で、Nvidia CEOの証言やOpenAIの国連提訴に見られるような、サプライチェーンのガバナンスや環境負荷といった深刻な法的・倫理的課題が浮き彫りになる展開となりました。また、日本政府が建設分野へのAI活用を義務化するなど、産業への実用化と社会的な規制・責任追及の両面でAIの存在感が一段と増している一日でした。",
+    "articles": [
+      {
+        "title": "Gemini API、会話途中の指示変更とツール切り替えに対応",
+        "content": "Google AIは、Gemini APIにおいて会話の途中でプロンプトの指示やツールを動的に変更できる機能のプレビュー版を発表した。対話型エージェントの柔軟性とリアルタイムな制御性が大幅に向上し、より高度な開発が可能になる。",
+        "source": "Google AI",
+        "published_at": "2026-12-04",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging Face、1B未満のエッジVLMを開拓する「VisionPsy2」公開",
+        "content": "Hugging Faceは、10億パラメータ未満の超軽量サイズでありながら高い視覚と言語の性能を発揮する「VisionPsy2」を発表した。エッジデバイス上でのオンデバイスVLM開発のフロンティアを大きく前進させる。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-04",
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、3D空間理解を備えたオープンVLM「Molmo 3」公開",
+        "content": "Hugging Faceは、3Dの空間理解とグラウンディング機能をオープンな視覚言語モデル（VLM）に統合した「Molmo 3」を発表した。オープンソースのマルチモーダルAIにおける空間認識能力を一段と引き上げる成果となる。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-04",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、多言語ベンチマーク「EVA-Bench」を公開",
+        "content": "Hugging Faceが公開したEVA-Benchは、英語のテストスコアだけでは見えないモデルの多言語性能の課題を明らかにする。実務における多言語展開やモデル選定において、より正確な評価基準を提供する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-04",
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google、Gemini 4基盤の実験的ゲーム制作ツール「Pillowfort」発表",
+        "content": "GoogleはGemini 4モデルファミリーを搭載した、AIとの協創による2D・3Dゲーム制作実験ツール「Pillowfort」を発表した。プロトタイピングからパブリッシュまでを対話的に行う新たなゲーム開発体験を提供する。",
+        "source": "The Verge",
+        "published_at": "2026-12-04",
+        "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Nvidia CEO、上院公聴会でチップ密輸の背景にあるサプライチェーンの「漏洩」を認める",
+        "content": "Nvidiaのジェンスン・フアンCEOは上院公聴会で、顧客による転売を完全に追跡することは困難であると証言し、サプライチェーン上の抜け穴を認めた。輸出規制の実効性と半導体流通のガバナンスにおける深刻な課題を浮き彫りにしている。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-04",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Nvidiaのジェンスン・フアンCEOが辞任の経緯を証言",
+        "content": "Nvidiaのジェンスン・フアンCEOが社内規定違反により辞任したと証言したとされる。AI業界の最大手企業のガバナンスに関する極めて大きなニュースである。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-04",
+        "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "OpenAIが明かす、AIのアライメントを測定・検証する3つの手法",
+        "content": "OpenAIは、静的評価、訓練・デプロイ時のモニタリング、および敵対的監査を通じてアライメントを測定する手法を公開した。各手法の有効性と限界を明確にすることで、今後の安全性検証の標準化に向けた重要な指針を提供する。",
+        "source": "OpenAI",
+        "published_at": "2026-12-04",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "category": "政策・安全"
+      },
+      {
+        "title": "日本政府、成長戦略で政府投資案件の建設分野に「AI活用」を義務化",
+        "content": "日本政府は成長戦略計画において、政府投資案件の建設工事にAI活用の要件を導入し、約4.8万人分の省力化を目指す方針を固めた。公共事業におけるAI導入が法制・制度面から急速に加速する契機となる。",
+        "source": "Google News",
+        "published_at": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zb3JIRXNxUGpEaUFPck5Fdkd5d2poNjdJdGRNWFhfT19hdFAyWE1IVVlJdTBHbHJWRmk0VnQyMG5pdUpUZnlLMFZyTFVieHpCQnU3QUxxY2pYUGw1ZDI2ZmduV3hSby1nMnJBeQ?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "OpenAI、データセンターの気候変動負荷を巡り国連人権理事会に提訴される",
+        "content": "AIデータセンターの膨大な電力消費がもたらす気候変動と人権侵害を防げていないとして、OpenAIに対する苦情が国連人権理事会に申し立てられた。AI企業の環境責任とインフラ拡張に対する法的・倫理的圧力が一段と強まっている。",
+        "source": "The Verge",
+        "published_at": "2026-12-04",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "daily_summary": "本日のAIニュースは、応答速度が3倍となったGoogleの「Gemini 4 Live」やHugging Faceの先進的な視覚エージェント、OpenAIモデルのビジネス活用の広がりなど技術面での大きな進化が見られる一方で、自律型AIによるサイバー攻撃の検知、Metaによるフェイク画像対策の強化、さらにNvidiaの中国向け迂回出荷の認告や米議会におけるAIの「国家緊急事態」宣言の要求など、セキュリティ、プラットフォーム規制、および地政学的・政策的リスクが同時に浮き彫りとなる一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-05",
         "url": "https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/",
         "category": "モデル・研究"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-04",
-    "daily_summary": "本日のAIニュースでは、Hugging FaceやOpenAIによる新たな評価ベンチマークやツール、機能統合の発表が相次ぎ、AIの実用性と応用範囲がさらに拡大していることが示されました。特に、ChatGPTの検索利用量がGoogleの20%に到達したことや、推論スタートアップFalへの巨額の資金調達に見られるように、生成AIの市場浸透とインフラ需要の加熱が加速しています。また、サイバーセキュリティ、ハードウェア設計、医療分野での具体的な活用事例や、Appleによるウェアラブル端末へのオーディオインテリジェンス実装など、産業界全体でAIの実装と検証が着実に進展している一日となりました。",
-    "articles": [
-      {
-        "title": "Hugging Face、「StateBench」で長期文書の状勢追跡能力をテスト",
-        "content": "Hugging Faceが長文ドキュメントにおける言語モデルの状態変化の追跡能力を評価するためのベンチマーク「StateBench」を公開した。LLMのコンテキスト理解や推論能力を測定する新たな評価指標として実務者や研究者に有用である。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-04",
-        "url": "https://huggingface.co/blog/allenai/statebench",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、「Palette」公開：デザイン言語に合わせたUI生成手法",
-        "content": "Hugging Faceは、小規模モデルに対して独自のデザイン言語でUIデッキを構築する手法を教えるツール「Palette」を公開した。開発者が特定スタイルのUI自動生成を効率化するための実用的なアプローチを提供する。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-04",
-        "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、ChatGPTの検索利用量がGoogleの20%に到達と発表",
-        "content": "OpenAIのプロダクトリードが、「Ask Chat」による検索クエリのボリュームがGoogleの検索量の20%に達したことを発表した。生成AIが従来の検索エンジン市場において強力な代替手段として急成長していることを示している。",
-        "source": "The Verge",
-        "published_at": "2026-11-04",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search",
-        "category": "事業・投資"
-      },
-      {
-        "title": "OpenAI、ChatGPTとCodexを活用した物理世界のエンジニアリング加速を発表",
-        "content": "OpenAIは、ChatGPTとCodexがCADやPCB設計、シミュレーションなどの物理世界におけるエンジニアリングワークフローをどのように加速させているかを発表した。製造業やハードウェア開発におけるAI活用の実践的なアプローチを示す事例として実務者に重要である。",
-        "source": "OpenAI",
-        "published_at": "2026-11-04",
-        "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Cisco、OpenAIモデルを統合して機械速度のサイバー防御を実現",
-        "content": "CiscoはネットワークインテリジェンスとOpenAIモデルを組み合わせることで、企業向けセキュリティの自動化と適応型防御を強化している。エンタープライズ領域におけるAIを活用したサイバーセキュリティの実装事例として重要である。",
-        "source": "OpenAI",
-        "published_at": "2026-11-04",
-        "url": "https://openai.com/index/cisco-cyber",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Hugging Face、「CWE-bench v2」でセキュリティ評価の網羅性と品質を向上",
-        "content": "Hugging Faceは、脆弱性検出能力を評価するためのベンチマーク「CWE-bench v2」をリリースした。カバレッジと透明性が強化されており、AIモデルのセキュリティ性能をより正確に測定できるようになる。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-04",
-        "url": "https://huggingface.co/blog/cwe-bench",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Apple、watchOS 27.3ベータで常時稼働のオーディオインテリジェンス機能を導入",
-        "content": "AppleはwatchOS 27.3のデベロッパー向けベータ版において、Siriを活用した「Siri Recap」などのオーディオインテリジェンス機能を実装した。ウェアラブルデバイスにおける常時音声認識と要約機能の進化を示している。",
-        "source": "The Verge",
-        "published_at": "2026-11-04",
-        "url": "https://www.theverge.com/tech/1025002/apple-watch-audio-intelligence-watchos-beta",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "AI推論スタートアップのFal、需要急増により評価額が160億ドルに倍増",
-        "content": "設立5年のAI推論スタートアップであるFalが、Bessemer主導で13億ドルの資金調達を実施し評価額を160億ドルへと倍増させた。推論インフラ分野における莫大な需要と投資熱の加熱を示している。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-04",
-        "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "読売新聞：健診結果から5〜15年後の生活習慣病リスクをAIで予測",
-        "content": "健診結果のデータを用いて、5年から15年後の生活習慣病の発症リスクを高精度に予測するAIシステムが導入されている。医療分野における実用的な予測モデルの活用事例として注目される。",
-        "source": "Google News",
-        "published_at": "2026-11-04",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jSXJCTUtxWjZSejZORFM1ZkNYVnk4MzVfS0xhUjBaTkxlQ0s2UlJzaTBkRGtWLXJMalFYRE9Sa19VUjlaa3RrRjB2QWc0QzJVSVhpTzBhODgtX3BvcEQtQzJfWEM?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Palantirの好決算の裏に潜むリスク、株価への影響を読み解く",
-        "content": "Palantirが市場予想を上回る第3四半期決算を発表したものの、個人投資家の反応は冷ややかであった。AIブームを牽引する同社の財務状況と市場の期待値のギャップについて分析している。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-04",
-        "url": "https://techcrunch.com/2026/11/03/hiding-inside-palantirs-skyrocketing-quarter-is-a-foreboding-signal/",
-        "category": "事業・投資"
       }
     ]
   }
