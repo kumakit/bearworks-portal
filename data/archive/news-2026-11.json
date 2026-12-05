@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-06",
+    "daily_summary": "本日のAIニュースでは、OpenAIによるLinuxカーネルの脆弱性自動修復や新サイバーセキュリティモデルの発表をはじめ、AIの安全性と実用性を高める技術革新が際立ちました。また、Googleの軽量・高速な動画対応モデルやHugging Faceのオンデバイス音声モデル、Anthropicの銀行口座連携など、マルチモーダル化や実生活への統合が加速しています。さらに、NVIDIAの世界シミュレーションモデルの公開や、OpenAIの2027年IPO視野の報道など、技術の進化と商業化の両面で業界が大きく動く一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAI、Linuxカーネルの脆弱性948件を自律的に発見・修正するパイプラインを構築",
+        "content": "OpenAIは、Linuxカーネル内のローカル特権昇格脆弱性948件の発見、検証、パッチ生成を自動で行う自律型パイプラインを構築した。「A thousand fewer paths to root」と題し、AIによる大規模コード監査の実用性と脅威への対処能力を実証した。",
+        "source": "OpenAI",
+        "published_at": "2026-11-06",
+        "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAIがサイバーセキュリティ特化モデル「GPT-6 Cyber」を発表",
+        "content": "OpenAIは脆弱性の発見と修正プログラムの自動生成を安全な範囲内で行うサイバーセキュリティ特化型モデル「GPT-6 Cyber」を発表した。高度な攻撃・防御シミュレーションを通じて、インフラやコードのセキュリティ自動化と脆弱性対策のフロンティアを大きく前進させる。",
+        "source": "OpenAI",
+        "published_at": "2026-11-06",
+        "url": "https://openai.com/index/introducing-gpt-6-cyber",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAI「Images 2.6」登場：高速画像生成とGIF作成に対応",
+        "content": "OpenAIは画像生成モデル「Images 2.6」を発表し、生成速度の向上、GIF作成機能、より精密な編集機能、新しいAPIコントロールを実装した。ChatGPTやCodex、API経由で利用可能になり、クリエイティブおよび開発の実務効率が大幅に向上する。",
+        "source": "OpenAI",
+        "published_at": "2026-11-06",
+        "url": "https://openai.com/index/introducing-images-2-6",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Microsoft Research、PDD KitでAI生成コードの形式検証手法を公開",
+        "content": "Microsoft Researchは、AIエージェントが生成したフルスタックWebアプリのコードを開発者の意図通り検証する「PDD Kit」を発表した。Verus仕様への変換によりコードの正確性を数学的に証明し、人間による行ごとのレビュー負担を軽減する。",
+        "source": "Microsoft Research",
+        "published_at": "2026-11-06",
+        "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Googleが「Gemini Omni 1.2 Flash」を発表、高速かつ長尺動画に対応",
+        "content": "Googleは、処理速度とコスト効率を最適化しつつ長尺の動画クリップに対応した「Gemini Omni 1.2 Flash」を発表した。マルチモーダルなやり取りがさらに高速かつ経済的になり、実用的な動画・音声連携アプリケーションの開発を加速する。",
+        "source": "Google AI",
+        "published_at": "2026-11-06",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、「Phonon TTS」を発表しオンデバイス音声でベンチマーク首位を獲得",
+        "content": "Hugging Faceは、ベンチマークで最高性能を記録した高品質なオンデバイス音声モデル「Phonon TTS」を発表した。軽量でありながら自然な音声をローカル環境で生成でき、エッジAIの音声インタフェース開発を強力に後押しする。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-06",
+        "url": "https://huggingface.co/blog/phonon-tts",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "AnthropicのClaude、Plaid連携で銀行口座に直接接続して家計管理が可能に",
+        "content": "AnthropicはPlaidプラットフォームを介してClaudeを銀行やカード口座に直接接続し、個人資産の管理を行う新機能を導入した。チャットを通じて収支の分析や資金の動きを自然言語で尋ねることができる。",
+        "source": "The Verge",
+        "published_at": "2026-11-06",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging FaceにNVIDIAのインタラクティブ世界シミュレーション「Cosmos 3」が登場",
+        "content": "Hugging FaceでNVIDIAの新しいオープンモデル「Cosmos 3」が利用可能になり、インタラクティブな世界シミュレーションの構築が容易になった。物理法則を考慮した高度なシミュレーション環境をオープンに活用でき、ロボティクス等の研究開発を促進する。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-06",
+        "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAI、2027年のIPO視野に事業加速へ",
+        "content": "OpenAIのグレッグ・ブロックマン社長言によれば、同社は急拡大するエンタープライズ収益と事業基盤の立て直しを背景に、2027年にも株式公開（IPO）の準備が整う可能性があるという。AI業界全体の商業化モデルや投資環境に甚大なインパクトを与える。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-06",
+        "url": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "OpenAI、責任あるAIインフラ構築に向けた国家コミュニティ協定を発表",
+        "content": "OpenAIは地域資源の保護や雇用の創出、責任あるインフラ開発をガイドする「National Community Compact」およびポリシーブループリントを発表した。巨大AIインフラの拡大に伴う地域社会との協調モデルを提示している。",
+        "source": "OpenAI",
+        "published_at": "2026-11-06",
+        "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-11-05",
     "daily_summary": "本日のAIニュースは、OpenAIやMetaによる開発・コーディング支援関連企業の相次ぐ買収や新モデルの発表をはじめ、Hugging Faceの高度な文書抽出ツールや標準化の動きなど、実用的な技術革新が際立つ一日となりました。さらに、ChatGPTによるアニメーションGIF生成やNothingの新型スクリーンフリーAIデバイスといったコンシュー向けの新展開に加え、AWS GovCloudでの政府向け高度モデルの提供や欧州企業での導入事例など、エンタープライズ・公共分野での活用も着実に進んでいます。一方で、米国の政治動向に起因するAI規制強化の懸念が日本市場へ波及するなど、技術の急拡大と並行してガバナンスや市場への影響にも注目が集まる内容となっています。",
     "articles": [

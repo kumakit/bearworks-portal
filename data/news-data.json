@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-06",
+    "daily_summary": "本日のAIニュースは、OpenAIとAnthropicによる暗号脆弱性の共同発表やセキュリティ強化、GitHub等における開発・バグ修正の生産性爆発、そして行政機関への導入拡大や巨額の売上予測といったビジネス・社会実装の加速が際立つ一方、YouTubeのAI生成楽曲の収益化除外やNvidiaを巡る規制当局との緊張など、安全保障、著作権、ガバナンスにおける新たな課題と規制の動きも浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAIとAnthropicがインターネット暗号の脆弱性を共同で発表",
+        "content": "OpenAIとAnthropicがネット暗号の数学的脆弱性を共同で発見し、NISTの耐量子標準への移行加速を支持する声明を公表しました。インフラセキュリティやAIモデル自体の安全性維持において極めて重要な示唆を含んでいます。",
+        "source": "OpenAI",
+        "published_at": "2026-12-06",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Sierra、Codexを活用して3ヶ月分の業務を2日間で完了",
+        "content": "Sierra社がCodexを活用し、社内の質問対応、会議準備、コード出荷を支援する内部AIプラットフォームの構築・拡張を驚異的なスピードで実現しました。AIエージェントによる開発生産性の劇的な向上を示す実例です。",
+        "source": "OpenAI",
+        "published_at": "2026-12-06",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "GitHub、AIバグ報告を修正パッチ付きレポートへ変換するパイロット成果を発表",
+        "content": "GitHubとMicrosoftがOSSプロジェクト向けに、膨大な生のAIバグ報告を修正案付きのレポートに変換する実証実験を実施し、半数以上がすでに修正された。メンテナーの負担を軽減する実践的な開発支援アプローチとして注目される。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-06",
+        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Odyssey CEOが語るロボット制御のためのワールドモデル",
+        "content": "OdysseyのCEOオリバー・キャメロン氏がAWS re:Inventのライブ配信で、実世界のロボットを制御するワールドモデルの開発について語りました。物理世界とAIを統合する次世代ロボティクスの方向性を示しています。",
+        "source": "The Verge",
+        "published_at": "2026-12-06",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "GitHubにおけるプライベート脆弱性報告の動向とセキュリティ改善",
+        "content": "GitHub上でプライベートな脆弱性報告チャネルの導入が進み、オープンソースのセキュリティが再構築されています。リポジトリの対応データやレスポンスタイムの傾向から、今後のOSSセキュリティ管理の指針が得られます。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-06",
+        "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAIの年換算売上高が約500億ドルに達する見込み",
+        "content": "四半期の売上高は停滞したものの、新フロンティアモデルの請求問題や広告収入の改善により、OpenAIの年換算売上高は約500億ドル規模で推移していると報じられた。AI企業のビジネス規模と成長トレンドを示す重要なデータである。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-06",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "OpenAI、カリフォルニア州の公務員向けにChatGPT Enterpriseを優遇提供",
+        "content": "OpenAIがカリフォルニア州の適格な政府機関に対し、月額プラットフォーム料無料で利用料金を50%オフでChatGPT Enterpriseを提供すると発表しました。行政機関における生成AIの導入と効率化を強力に後押しします。",
+        "source": "OpenAI",
+        "published_at": "2026-12-06",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "category": "事業・投資"
+      },
+      {
+        "title": "OpenAIとAnthropic：発見された暗号脆弱性は「即座の脅威ではない」",
+        "content": "OpenAIとAnthropicが共同発表した暗号の脆弱性について、連邦セキュリティ機関に波紋を広げたものの直ちに悪用される脅威ではないとの見解を示しました。実務上のパニックを防ぎつつ、長期的対策の必要性を裏付けています。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-06",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "YouTube、AI生成楽曲を収益対象外へ変更",
+        "content": "YouTubeが無断での歌声利用や模倣を防ぐため、AI生成された楽曲を収益化の対象外とする方針を発表しました。クリエイター経済やAI音楽生成のビジネスモデルに直接的な影響を与えます。",
+        "source": "Google News",
+        "published_at": "2026-12-06",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80bzliSkF1OXVJXy1nbVpTbV9QZ2E0WjBhWTlNRFdwbzFGZGRsZzA2NmcteDlKX1U4Rmlha0pzQy1hQWY0cGx1X3VKaUNQRDV2WDV3YlNkTkVsYkx5YURKa0JBTnA?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Nvidia CEOジェンスン・フアン氏の非公開議会証言での応答",
+        "content": "Nvidiaのジェンスン・フアン氏が非公開の議会証言において「思い出せない」「わからない」と多数回回答したことが報じられています。規制当局と半導体トップ企業の緊張関係を示すトピックです。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-06",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "daily_summary": "本日のAIニュースは、Hugging Faceによる「Ash」や「Qwen 4」などのエッジ・オンデバイス向けモデルや音声評価ベンチマークの相次ぐ発表、さらに高速かつ低価格な画像生成AI「FLUX 3.1 Image」の登場など、AI技術の実用化とオープンソースエコシステムの急速な進展が目立ちました。一方で、自動化されたAIツールを用いたDoorDashのデータ侵害や高度化するAI動画の真贋判定の難しさが示すように、セキュリティやメディア信頼性に関する脅威も深刻化しています。さらに、IntuitとOpenAIによるサイバーセキュリティ向け共同開発「NightFalcon」や、米上院でNvidiaのジェンスン・フアン氏が追及を受けた地政学的・ガバナンス上のリスクなど、AIを取り巻く規制や安全保障の課題も浮き彫りとなった一日でした。",
     "articles": [
@@ -2489,92 +2575,6 @@
         "source": "Google News",
         "published_at": "2026-11-07",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xZURVY0NoSjRCTEdXZ18wcmpjQjlwWG8yajU4VldXTXVPaEFXX1pscEE1b3lYbFhmM01DcVVDRkhBQ2V2czBpLXRwcnhzSzgtQzVwdnpKOVJLTi1fc0wxV2RGcEMxcnZr?oc=5",
-        "category": "政策・安全"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "daily_summary": "本日のAIニュースでは、OpenAIによるLinuxカーネルの脆弱性自動修復や新サイバーセキュリティモデルの発表をはじめ、AIの安全性と実用性を高める技術革新が際立ちました。また、Googleの軽量・高速な動画対応モデルやHugging Faceのオンデバイス音声モデル、Anthropicの銀行口座連携など、マルチモーダル化や実生活への統合が加速しています。さらに、NVIDIAの世界シミュレーションモデルの公開や、OpenAIの2027年IPO視野の報道など、技術の進化と商業化の両面で業界が大きく動く一日となりました。",
-    "articles": [
-      {
-        "title": "OpenAI、Linuxカーネルの脆弱性948件を自律的に発見・修正するパイプラインを構築",
-        "content": "OpenAIは、Linuxカーネル内のローカル特権昇格脆弱性948件の発見、検証、パッチ生成を自動で行う自律型パイプラインを構築した。「A thousand fewer paths to root」と題し、AIによる大規模コード監査の実用性と脅威への対処能力を実証した。",
-        "source": "OpenAI",
-        "published_at": "2026-11-06",
-        "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAIがサイバーセキュリティ特化モデル「GPT-6 Cyber」を発表",
-        "content": "OpenAIは脆弱性の発見と修正プログラムの自動生成を安全な範囲内で行うサイバーセキュリティ特化型モデル「GPT-6 Cyber」を発表した。高度な攻撃・防御シミュレーションを通じて、インフラやコードのセキュリティ自動化と脆弱性対策のフロンティアを大きく前進させる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-06",
-        "url": "https://openai.com/index/introducing-gpt-6-cyber",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAI「Images 2.6」登場：高速画像生成とGIF作成に対応",
-        "content": "OpenAIは画像生成モデル「Images 2.6」を発表し、生成速度の向上、GIF作成機能、より精密な編集機能、新しいAPIコントロールを実装した。ChatGPTやCodex、API経由で利用可能になり、クリエイティブおよび開発の実務効率が大幅に向上する。",
-        "source": "OpenAI",
-        "published_at": "2026-11-06",
-        "url": "https://openai.com/index/introducing-images-2-6",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Microsoft Research、PDD KitでAI生成コードの形式検証手法を公開",
-        "content": "Microsoft Researchは、AIエージェントが生成したフルスタックWebアプリのコードを開発者の意図通り検証する「PDD Kit」を発表した。Verus仕様への変換によりコードの正確性を数学的に証明し、人間による行ごとのレビュー負担を軽減する。",
-        "source": "Microsoft Research",
-        "published_at": "2026-11-06",
-        "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Googleが「Gemini Omni 1.2 Flash」を発表、高速かつ長尺動画に対応",
-        "content": "Googleは、処理速度とコスト効率を最適化しつつ長尺の動画クリップに対応した「Gemini Omni 1.2 Flash」を発表した。マルチモーダルなやり取りがさらに高速かつ経済的になり、実用的な動画・音声連携アプリケーションの開発を加速する。",
-        "source": "Google AI",
-        "published_at": "2026-11-06",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、「Phonon TTS」を発表しオンデバイス音声でベンチマーク首位を獲得",
-        "content": "Hugging Faceは、ベンチマークで最高性能を記録した高品質なオンデバイス音声モデル「Phonon TTS」を発表した。軽量でありながら自然な音声をローカル環境で生成でき、エッジAIの音声インタフェース開発を強力に後押しする。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-06",
-        "url": "https://huggingface.co/blog/phonon-tts",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "AnthropicのClaude、Plaid連携で銀行口座に直接接続して家計管理が可能に",
-        "content": "AnthropicはPlaidプラットフォームを介してClaudeを銀行やカード口座に直接接続し、個人資産の管理を行う新機能を導入した。チャットを通じて収支の分析や資金の動きを自然言語で尋ねることができる。",
-        "source": "The Verge",
-        "published_at": "2026-11-06",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Hugging FaceにNVIDIAのインタラクティブ世界シミュレーション「Cosmos 3」が登場",
-        "content": "Hugging FaceでNVIDIAの新しいオープンモデル「Cosmos 3」が利用可能になり、インタラクティブな世界シミュレーションの構築が容易になった。物理法則を考慮した高度なシミュレーション環境をオープンに活用でき、ロボティクス等の研究開発を促進する。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-06",
-        "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAI、2027年のIPO視野に事業加速へ",
-        "content": "OpenAIのグレッグ・ブロックマン社長言によれば、同社は急拡大するエンタープライズ収益と事業基盤の立て直しを背景に、2027年にも株式公開（IPO）の準備が整う可能性があるという。AI業界全体の商業化モデルや投資環境に甚大なインパクトを与える。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-06",
-        "url": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "OpenAI、責任あるAIインフラ構築に向けた国家コミュニティ協定を発表",
-        "content": "OpenAIは地域資源の保護や雇用の創出、責任あるインフラ開発をガイドする「National Community Compact」およびポリシーブループリントを発表した。巨大AIインフラの拡大に伴う地域社会との協調モデルを提示している。",
-        "source": "OpenAI",
-        "published_at": "2026-11-06",
-        "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
         "category": "政策・安全"
       }
     ]
