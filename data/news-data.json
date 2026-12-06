@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-07",
+    "daily_summary": "本日のAIニュースは、OpenAIやAnthropicによる暗号技術の脆弱性指摘や研究アクセス制限といったセキュリティ・安全保障に関する重大な発表をはじめ、AIエージェントの検証手法や商業施設での遠隔監視による業務効率化といった実用的な導入事例が目立ちました。また、YouTubeによるAI生成音楽の収益化停止やAppleの専用App Store構想など、プラットフォーム側によるエコノミーのルール作りや規制の動きが進む一方、NVIDIAのガバナンス課題や巨額行政システムへのAI活用を通じた開発コストへの問題提起など、AI技術の急速な発展が経済、社会、法制度のあり方に多大な影響を与えていることを示す一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAIとAnthropicが共同発表、インターネット暗号の脆弱性を指摘",
+        "content": "OpenAIとAnthropicが共同で声明を発表し、現代のインターネットセキュリティを支える暗号技術に固有の脆弱性を個別に発見したと明らかにした。数学的な基盤に潜むこの欠陥は即座に開示されており、今後のセキュリティ対策や暗号実装に重大な再考を促す。",
+        "source": "The Verge",
+        "published_at": "2026-12-07",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "category": "政策・安全"
+      },
+      {
+        "title": "マイクロソフト研究チーム、PDD KitによるAIエージェント生成コードの形式検証手法を発表",
+        "content": "AIエージェントが大量生成するコードの開発者の意図通りの動作を保証するため、PDD Kitを用いて形式仕様へ変換し検証する手法が公開されました。自動生成コードの信頼性を高める実用的なアプローチとして開発者に大きな価値を提供します。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-07",
+        "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "5.4億円の行政相談システムがAI活用で1時間で作成可能に？開発手法への問題提起",
+        "content": "巨額の予算が投じられる行政システムの開発において、生成AIを活用すれば短時間で同等のシステムが構築可能であるという事例が取り上げられ、開発コストのあり方に一石を投じた。ソフトウェア開発の生産性爆発と従来の予算配分の妥当性について強い示唆を与える。",
+        "source": "Google News",
+        "published_at": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZdjkwWFZCNWRNVEVrc0g1ai14OFNrTEFJbFJSYklnQXdUVjVVT2hBU2I4S2V1UTVNOGtVSkVWWlBXZS11aHhEbms5TmRQNkxLQWYwcVRzLXhkcnF3ck5pT1JZRmtUNklvWVpKSFhyQThtOE0?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "YouTube、AI生成音楽の収益化を停止し模倣検出ツールを導入へ",
+        "content": "YouTubeがプラットフォーム上の完全なAI生成音楽の収益化を停止し、他の音楽配信サービスに追随する動きを見せました。同時に、AIによる模倣を防ぐための新しい検出ツールも発表され、著作権保護とクリエイター保護を強化します。",
+        "source": "The Verge",
+        "published_at": "2026-12-07",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "category": "政策・安全"
+      },
+      {
+        "title": "YouTube、完全にAI生成された楽曲をサブスク収益分配の対象外へ",
+        "content": "YouTubeは完全にAIによって生成された楽曲を通常のサブスクリプション収益分配の対象から除外する方針を明らかにした。クリエイターエコノミーと著作権保護のバランスを取るための重要な政策であり、AI生成コンテンツのマネタイズに大きな影響を与える。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-07",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Apple、AIエージェント向けApp Storeを独自に展開する可能性",
+        "content": "AppleがSiriの完全なエージェント化を進める中、サードパーティ製AIエージェント拡張機能向けに専用のApp Storeセクションを設立する可能性が報じられました。エージェントエコシステムのプラットフォーム戦略に大きな影響を与えます。",
+        "source": "The Verge",
+        "published_at": "2026-12-07",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "category": "事業・投資"
+      },
+      {
+        "title": "NVIDIA、遅れる四半期報告を巡りSEC提出書類で経営陣のガバナンス課題に言及",
+        "content": "Nvidiaは四半期報告書の提出遅延に関するSECへの説明文書の中で、経営陣トップのガバナンスや姿勢に起因する問題があったと言及した。最高経営責任者への調査が継続する中、同社の内部統制と経営体制に対する市場の注目が高まっている。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-07",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "主要AI企業、暗号技術への脅威に対応して研究アクセスを制限",
+        "content": "AnthropicやOpenAIなどの主要AI企業が、暗号技術に対する潜在的脅威を懸念して先端研究へのアクセス制限や対策強化に乗り出しました。AIの能力向上とセキュリティリスクのトレードオフを示す重要な動向です。",
+        "source": "Google News",
+        "published_at": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEJ4X1VCaTJ2NHVRRWRET0VJV2g0cVhpTHBuSUMxaklZdEJrZVZCNjJOR3pqek5pUXNoSEJWdzRkaFd2RVozc1piMncxU1lEeUI5b0FwYkJ1RURMQjRGbHRpVVhveExKTUF0ckdvMERraGFkZ2RRR25fbFg2eGpITU5qMzRZOGJkSWZuUVhlT0RSaXQwT2RNOXc0WVFqNVZjVC0wVkozdjBUZGVj?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "イオンの商業施設、AI×IoTを活用した遠隔監視で管理業務を5割削減",
+        "content": "イオンは商業施設の管理業務においてAIとIoTを組み合わせた遠隔監視システムを導入し、業務量を5割削減することに成功した。リテール分野における実用的な自動化・効率化の成功事例として、実務者や施設管理業界に大きな示唆を与える。",
+        "source": "Google News",
+        "published_at": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSlMtQVkyNC1ZRWFORllWSnRzMTZvZDc0OFZGNUxYb0xlOVFtemV1WHBzT09HRXI5S1NFVVZWdjFhOWtUNHpTVWs2c1hnWW1OTWl5OEdFX3VTVXNyN1lmNmp3Y0Eyd3V5aVkycA?oc=5",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "暗号資産はAIに飲み込まれるのか？WSJが読み解く技術と経済の未来",
+        "content": "WSJのピックアップ記事において、暗号資産市場とAI技術の融合および競合関係についての議論が取り上げられた。AIの急速な発展がブロックチェーンや暗号資産エコシステムに与える影響を多角的に分析しており、今後のFinTech分野のトレンドを把握する上で示唆に富む。",
+        "source": "Google News",
+        "published_at": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWOWdZTXBlTDRUcWNmX1k5eE52dWNiY09RclBVZnZNQkpLeERERDRtbnJjOFdvWDBBWkZLSTdPVHpDQVFpdUVjNDVkXzE?oc=5",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "daily_summary": "本日のAIニュースは、OpenAIとAnthropicによる暗号脆弱性の共同発表やセキュリティ強化、GitHub等における開発・バグ修正の生産性爆発、そして行政機関への導入拡大や巨額の売上予測といったビジネス・社会実装の加速が際立つ一方、YouTubeのAI生成楽曲の収益化除外やNvidiaを巡る規制当局との緊張など、安全保障、著作権、ガバナンスにおける新たな課題と規制の動きも浮き彫りになる一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-08",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwclhxU0hjTF9vdUV6cmYtTTV5NTMzN1VrYVV4QjBrUzY0Zmc1aEp5X2hHenA4X1kzSjFjQVNPOE13aVpWUXRDYUZ1RjlXMFJYaDhBRmt5MnUtbjZjUFlz?oc=5",
         "category": "モデル・研究"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-07",
-    "daily_summary": "本日のAIニュースは、ロボット学習や科学作業の自動化、音声認識の多様性対応といった技術的進化が見られる一方で、GoogleやOpenAIによる高度なセキュリティ対策やAppleの端末内処理によるプライバシー保護など、実用化に向けた安全性の強化が目立ちます。さらに、Metaの新機能発表やAI企業のコスト課題、データセンター規制といったインフラ・ビジネス面の波紋に加え、「AI故人」をめぐる倫理的課題など、技術の急速な普及に伴う多角的な問題提起が浮き彫りとなった一日となりました。",
-    "articles": [
-      {
-        "title": "Hugging Face、ロボット学習と評価のための制御環境「ToyBlocks」公開",
-        "content": "Hugging Faceがロボット学習およびその性能評価を安全かつ制御された環境で行うための新プロジェクト「ToyBlocks」を発表した。ロボット工学分野におけるモデルの評価効率向上に寄与する。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-07",
-        "url": "https://huggingface.co/blog/allenai/toyblocks",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAI、実験室の科学作業を評価する新ベンチマーク「BioBasicsBench」発表",
-        "content": "OpenAIが、AIエージェントが生の実験データを解釈し、日常的なウェットラボ（実験室）の科学作業をどれだけ正確に処理できるかを測る100タスクのベンチマーク「BioBasicsBench」を公開した。科学分野へのAIエージェント応用を加速する重要な評価指標となる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-07",
-        "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "AnthropicのIPO間近で浮き彫りになる、AI利用増と支出頭打ちの矛盾",
-        "content": "AIの利用量は増加し続けているものの、企業のAI関連支出は頭打ち傾向にあり、コスト削減や価格競争が進んでいます。この動向は、AI企業のハイパーグロースを前提とした投資家の期待に大きな再考を迫る可能性があります。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-07",
-        "url": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Meta、Museエージェント向けの新コラボレーション機能「Spaces」を発表",
-        "content": "MetaがMuse AIエージェントの新機能として、ユーザーが独自のカスタム空間を作成・共有できる「Spaces」を発表した。AIとのインタラクションの幅を広げ、タスク特化型のアプリ体験を提供する。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-07",
-        "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "グーグル、「マシンスピード」で脆弱性を修正する「CodeMender」などAI防御策を発表",
-        "content": "Googleがマシンスピードでソフトウェアの脆弱性を自律的に修正する新システム「CodeMender」などのAI防御策を発表した。サイバーセキュリティの自動化と迅速な対応において重要なマイルストーンとなる。",
-        "source": "Google News",
-        "published_at": "2026-11-07",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tWm9QTml3RDhDdEFFa015TkdsRnRfQkJHRnFKUVJaZTItSU5PY1VpWG8zMGZBNHdhQzRNTmJaUUNCeVVpX2FxOVFPZ1BsRG05c29CcTBQY0ZHRmgxc291aUZuazI?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "米中間選挙の民主党勝利とデータセンター規制の波紋",
-        "content": "米中間選挙におけるデータセンター関連の住民投票で多くの制限案が可決され、AIインフラ開発に逆風が吹いています。急増する電力需要と地域住民の反発により、今後のインフラ投資計画の見直しが迫られる可能性があります。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-07",
-        "url": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
-        "category": "政策・安全"
-      },
-      {
-        "title": "OpenAI、ハッカソン企業Hacktronと提携しシステム脆弱性対策を強化",
-        "content": "OpenAIがHacktron社と提携し、最先端AIを活用してシステム全体の脆弱性検出やサードパーティ製サービスとの接続テストを強化すると発表した。これにより、生成AIを活用した堅牢なセキュリティ防御システムの構築が期待される。",
-        "source": "OpenAI",
-        "published_at": "2026-11-07",
-        "url": "https://openai.com/index/partnering-with-hacktron",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Hugging Face、Open ASRリーダーボードにエジプト・ナイジェリア英語を追加",
-        "content": "Hugging Faceのオープン音声認識（ASR）リーダーボードに、新たにエジプト英語とナイジェリア英語の方言・地域変種が追加された。多様なアクセントに対する音声モデルの評価と性能向上が期待される。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-07",
-        "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "クラウド非依存型Siri AI、端末内処理で情報漏洩リスクを低減",
-        "content": "Appleの音声アシスタントSiriがクラウドに頼らず端末内で高度なAI処理を実行し、情報漏洩リスクの大幅な低減を実現しています。プライバシー重視のオンデバイスAI実用化における重要なマイルストーンとなります。",
-        "source": "Google News",
-        "published_at": "2026-11-07",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mSTJYcVhEeTNXdS10ajFoUjlMeEgzQ1dwNVdObl9ERVhjS1M2VXk3cGtYM1kxTFFMNWZxeTJjY3R4OExHXzFURTNrUGhmSmFzMTdlR05xdWtYeEo1REtKT2lBallJS2MyNzctbg?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "AI新世紀における「AI故人」と死者の尊厳をめぐる倫理的問い",
-        "content": "故人のデジタルツインやAI人格の再現技術が普及する中、死者の尊厳や遺族の倫理的ケアをめぐる根深い課題が浮き彫りになっています。技術の急速な進化に対し、法整備や社会的合意の形成が急務となっています。",
-        "source": "Google News",
-        "published_at": "2026-11-07",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xZURVY0NoSjRCTEdXZ18wcmpjQjlwWG8yajU4VldXTXVPaEFXX1pscEE1b3lYbFhmM01DcVVDRkhBQ2V2czBpLXRwcnhzSzgtQzVwdnpKOVJLTi1fc0wxV2RGcEMxcnZr?oc=5",
-        "category": "政策・安全"
       }
     ]
   }
