@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-08",
+    "daily_summary": "本日のAIニュースは、GitHubの高度なコーディングエージェント「Copilot Fusion」の発表やAI企業間による「Interoperable Context」標準への合意など、技術の高度化とエコシステムの連携が加速する一方、Anythingのサービス終了に見られるアプリ市場の淘汰や芸術コミュニティとの摩擦といった課題も浮き彫りになりました。さらに、Cohereの軽量音声モデル投入や日本政府による建設・医療分野への重点導入方針など、産業や社会インフラへの実用化と効率化に向けた動きも着実に進展しています。",
+    "articles": [
+      {
+        "title": "GitHub、コーディングエージェント首位の「Copilot Fusion」を発表",
+        "content": "GitHubがタスクに応じてモデルやワークフローを自動選択するコーディングエージェント「Copilot Fusion」を発表した。Artificial AnalysisのCoding Agent Indexで1位を獲得し、コストを1/3に抑えつつ高精度な開発を支援する。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-08",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Nvidia・Microsoft・OpenAIらがAIエージェントの相互接続へ新イニシアチブ",
+        "content": "主要AI企業がクロスプラットフォームでのAIエージェント連携を目指す「Interoperable Context」標準の採用に合意した。異なるプラットフォーム間でスキルや文脈を共有可能にし、エージェントエコシステムの分断を防ぐ。",
+        "source": "The Verge",
+        "published_at": "2026-12-08",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging Face、「Harness Adapters for All, Now!」を公開",
+        "content": "Hugging Faceがアダプター技術の活用を促進する取り組みを発表した。多様なモデルへの柔軟な適応を容易にし、開発者の効率向上に貢献する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-08",
+        "url": "https://huggingface.co/blog/harness-adapters-for-all",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Cohere、音声文字起こしオープンソースモデルを更新し「ナノ版」を投入",
+        "content": "Cohereが音声のノイズ除去やディクテーションに特化した文字起こしオープンソースモデルをアップデートし、新たに「ナノ版」をリリースした。軽量かつ高精度な音声処理モデルの選択肢が広がり、エッジデバイスや実務での音声AI統合が容易になる。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-08",
+        "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "テスラとスペースX、企業価値評価を巡る意見対立により合併交渉を中止",
+        "content": "テスラとスペースXが企業価値の評価に関する意見の不一致から合併計画および特別委員会を解散したと報じられた。EVと宇宙・AIインフラ領域の巨大再編の動きが一時中断されたことで、両社の今後のガバナンスと戦略に影響を与える可能性がある。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-08",
+        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "バイブコーディングのAnything、評価額1億ドル到達から1年でAIアプリビルダーを終了",
+        "content": "AIアプリ開発を手がけるAnythingがサービスを終了し、ユーザーに対し競合のReplitへの移行を推奨していることが判明した。急速に拡大したAIアプリケーション構築市場における淘汰と、持続可能性の課題を浮き彫りにしている。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-08",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "コード生成の高速化が生む開発の「遊び」と新たな学び",
+        "content": "AIによってコードの記述スピードが向上したことで、開発者がより創造的で純粋に楽しいプロジェクトに時間を割けるようになった。開発プロセスの変化がもたらすエンジニアへの示唆を論じる。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-08",
+        "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "米大手法律事務所Pillsbury、法務知識のAI活用と弁護士の判断力維持の両立へ",
+        "content": "Pillsbury事務所が過去の法務業務データへのアクセス改善にAIを活用する方針を明らかにした。弁護士自身の法務判断を保持しつつ、過去の成果物を効率的に引き出す実務的アプローチを示す。",
+        "source": "OpenAI",
+        "published_at": "2026-12-08",
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "category": "事業・投資"
+      },
+      {
+        "title": "日本政府、建設や医療分野へのAI重点導入方針案をまとめる",
+        "content": "日本政府が労働力不足の解消に向けて、建設および医療現場へのAI技術の重点的な導入を進める方針案を固めた。国家戦略としてのAI実用化推進を加速させる。",
+        "source": "Google News",
+        "published_at": "2026-12-08",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Q01IbGdyS3l6MTFtSW10YXliX0s3amxhblFDY3R0akpoQnJlaXdGT3VlblFqV0Q2TTdQOVQ3UTY3ZGFlSmJYa0NiXzcyRWpQ?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "ブルックリンの芸術スペース、Palantirのホリデーパーティー開催で猛烈な反発に直面",
+        "content": "米ブルックリンの非営利芸術施設Pioneer WorksがPalantirのホリデーパーティーを開催したことでアーティストや住民からの強い反発を受け、イベントのキャンセルと謝罪に追い込まれた。AI企業と芸術・社会コミュニティとの間の緊張関係を示す象徴的な出来事である。",
+        "source": "The Verge",
+        "published_at": "2026-12-08",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "daily_summary": "本日のAIニュースは、OpenAIやAnthropicによる暗号技術の脆弱性指摘や研究アクセス制限といったセキュリティ・安全保障に関する重大な発表をはじめ、AIエージェントの検証手法や商業施設での遠隔監視による業務効率化といった実用的な導入事例が目立ちました。また、YouTubeによるAI生成音楽の収益化停止やAppleの専用App Store構想など、プラットフォーム側によるエコノミーのルール作りや規制の動きが進む一方、NVIDIAのガバナンス課題や巨額行政システムへのAI活用を通じた開発コストへの問題提起など、AI技術の急速な発展が経済、社会、法制度のあり方に多大な影響を与えていることを示す一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-09",
         "url": "https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers/",
         "category": "事業・投資"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "daily_summary": "本日のAIニュースは、AIの自己改善の加速やGitHub Copilotによる開発の高度化といった技術的進化を示す一方で、OpenAIの巨額資金調達や急拡大するデータセンターを巡るインフラ・規制の課題が浮き彫りとなりました。また、攻撃用AIツールの管理画面露出や輸出審査のずさんさといったセキュリティ上の重大なリスクも報告されており、AI開発の高速化と莫大な資本投下が続く一方で、ガバナンスや安全性の確保が喫緊の課題であることが示されています。",
-    "articles": [
-      {
-        "title": "AnthropicのAI自動開発レポートに研究者が警鐘",
-        "content": "AnthropicがAIを用いてより強力なAIを開発するプロセスを加速させており、モデルの性能向上のスピードが昨年の約2倍に達していることが安全保障レポートで判明した。AIの自己改善の加速がもたらす開発現場への影響とリスクを示唆している。",
-        "source": "The Verge",
-        "published_at": "2026-11-08",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "GitHub Copilotが導くコード生成の先：エージェント駆動型エンジニアリングの実践",
-        "content": "GitHub Copilotを活用して計画策定からコード記述、レビュー、本番環境の課題調査までを網羅するエージェント型エンジニアリングのガイドが公開された。開発の高速化に伴い、エンジニアの判断力がより重要になることを示している。",
-        "source": "GitHub AI",
-        "published_at": "2026-11-08",
-        "url": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、評価額1.25兆ドルに到達し新たな資金調達を実施",
-        "content": "Bloombergの報道によると、OpenAIが新たに110億ドルを調達し、企業価値が1.25兆ドルに達した。競合するAnthropicのIPO観測と並び、AI業界における巨大資本の動きと市場評価の高騰を象徴するニュースである。",
-        "source": "The Verge",
-        "published_at": "2026-11-08",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-        "category": "事業・投資"
-      },
-      {
-        "title": "米商務省とNvidia、中国向けH200チップ輸出審査のずさんさが浮き彫りに",
-        "content": "NvidiaのH200 AIチップの輸出を承認された中国企業「New Matrix」の実態が、事務所が無人であったことが発覚し問題視されている。商務省やNvidiaの審査におけるデューデリジェンスの欠如が指摘されている。",
-        "source": "The Verge",
-        "published_at": "2026-11-08",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Artex AIハッキングツール数百台がインターネット上に無防備に露出",
-        "content": "セキュリティ研究者が、ペネトレーションテストツール「Artex」をホストする数百台のサーバーがインターネット上に公開状態になっていることを発見した。誰でもアクセス可能な状態で放置されており、悪用リスクが懸念されている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-08",
-        "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-        "category": "政策・安全"
-      },
-      {
-        "title": "攻撃用AI「ARTEX」の管理画面がインターネット上に露出",
-        "content": "攻撃用AIツール「ARTEX」の管理画面が国内外で多数インターネット上に露出し、日本国内でも複数確認されたとビジネス+ITが報じている。サイバーセキュリティの脆弱性と悪意あるAIツールの管理リスクについて警鐘を鳴らすインシデントである。",
-        "source": "Google News",
-        "published_at": "2026-11-08",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ENmtNV21sUW1KMFVlOEUwOS1RY0dXUlNBOFRrZjR2N01ad3hCSFAzNEs2c19FZS1QVW00UndoSkdvXzdaVUN5dXdtSzUwNjRaZDRB?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "OpenAI、企業評価額1.25兆ドルでさらに110億ドルの資金調達を計画か",
-        "content": "OpenAIが未完了ながら新たな資金調達ラウンドで追加の110億ドルを調達中で、企業評価額は1.25兆ドルに達する見込みであると報じられた。AI業界における巨額投資の継続を示す動きとして注目される。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-08",
-        "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "米国中間選挙とデータセンター規制の波紋",
-        "content": "米国の中間選挙において、データセンター開発に対する制限を求める住民投票が多数可決され、AI産業のインフラ展開に影響を及ぼし始めている。電力消費やインフラ拡大を巡る政治的・社会的な逆風を示す重要な動きである。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-08",
-        "url": "https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Crusoe、難航していたワイオミング州のAIデータセンター計画をGoogleに売却",
-        "content": "Crusoeが開発に苦戦していたワイオミング州の巨大AIデータセンタープロジェクトをGoogleに売却した。この取引は、大規模AIデータセンター建設におけるインフラ開発の困難さを浮き彫りにしている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-08",
-        "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "オープンAIの数学論文700本が科学界に投げかけた衝撃",
-        "content": "OpenAIの技術が科学・数学分野の研究活動にどのような変革をもたらすかについて東洋経済が報じている。AIが研究を奪うのか加速させるのかという議論は、今後の研究開発のあり方を考える上で極めて示唆に富む。",
-        "source": "Google News",
-        "published_at": "2026-11-08",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwclhxU0hjTF9vdUV6cmYtTTV5NTMzN1VrYVV4QjBrUzY0Zmc1aEp5X2hHenA4X1kzSjFjQVNPOE13aVpWUXRDYUZ1RjlXMFJYaDhBRmt5MnUtbjZjUFlz?oc=5",
-        "category": "モデル・研究"
       }
     ]
   }
