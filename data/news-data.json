@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-09",
+    "daily_summary": "本日のAIニュースは、OpenAIやAnthropicによるセキュリティと自動化のバランスを重視した取り組みや、GitHub・Hugging Faceによる開発・研究支援ツールの拡充が目立ちました。また、GoogleやPerplexityによる検索・データ分析機能の高度化に加え、Canvaの「Cora」やConceptの同僚型AIエージェントなど、ビジネスからクリエイティブ分野までAIの実用性とワークフローの自動化を加速させる実用的なアップデートが多方面で発表された一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAIがCodexを活用した脆弱性対応の自動化手法を公開",
+        "content": "OpenAIは、コード生成AI「Codex」を用いて脆弱性対応の調整、リスク評価、パッチ適用前の防御テストを自動化する取り組みを公開した。AIを活用したセキュアな開発プロセスの実践知見として、セキュリティエンジニアにとって有用な示唆を提供する。",
+        "source": "OpenAI",
+        "published_at": "2026-12-09",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "GitHub、パブリックリポジトリのセキュリティ設定を即座に行う「gh secure」発表",
+        "content": "GitHubは、パブリックリポジトリの主要なセキュリティ設定を一括で有効化できる無料のコマンドライン拡張機能「gh secure」を発表した。開発初期段階からのセキュアなリポジトリ運用をワンストップで支援する。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-09",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google検索に新画像生成モデル「Nano Banana 3」が統合",
+        "content": "Googleは検索機能内で直接画像の作成・編集が行える最新画像モデル「Nano Banana 3」を発表した。段階的な詳細編集や透過背景の対応など、ユーザー体験を大きく向上させる実用的なアップデートとなっている。",
+        "source": "Google AI",
+        "published_at": "2026-12-09",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Perplexity、GPT-6 Astra/SolとCodexを活用したAI検索基盤を構築",
+        "content": "Perplexityは、最新の「GPT-6 Astra」および「GPT-6 Sol」を検索基盤に統合し、エンジニアはCodexやDaybreakを用いて開発を加速させている。最先端の大規模言語モデルを活用した次世代検索サービスの進化を示している。",
+        "source": "OpenAI",
+        "published_at": "2026-12-09",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Hugging Face Hubに量子耐性を持つPost-quantum SSHが登場",
+        "content": "Hugging Face Hub上で量子コンピュータの脅威に対応する「Post-quantum SSH」が利用可能になった。将来的なセキュリティリスクを見据えた暗号技術の実装として注目される。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-09",
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Hugging Face、科学検索・特許抽出向け埋め込みモデル「SPECTER3」公開",
+        "content": "Hugging Faceは、学術的な検索および特許情報の抽出に特化した新しい埋め込みモデル「SPECTER3」をリリースした。学術文献の解析精度向上やリサーチ業務の効率化に貢献する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-09",
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Googleアナリティクスに会話型Geminiを活用した「Ask Advisor」が追加",
+        "content": "Googleは、Googleアナリティクス内で過去の成果を対話型Geminiで診断できる新機能「Ask Advisor」を発表した。2026年の実績振り返りと2027年の計画策定に向けた高度なデータ分析を容易にする。",
+        "source": "Google AI",
+        "published_at": "2026-12-09",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "AIエージェントに「企業の同僚」としての振る舞いを教えるConceptが1,800万ドルを調達",
+        "content": "企業のミッションや役割を理解して同僚のように振る舞うAIエージェントを開発するConceptが、1,800万ドルの資金調達を実施した。企業の組織文脈に適応したエージェントの構築により、ビジネス現場での実用性が加速する。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-09",
+        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Canva、全プラットフォーム対応の新AIエージェント「Cora」を発表",
+        "content": "Canvaは、プレゼンやSNS投稿など多様なフォーマットを横断して効率的にデザインを生成する新AIエージェント「Cora」を発表した。クリエイティブツールにおける実用的なワークフローの自動化を加速させる。",
+        "source": "The Verge",
+        "published_at": "2026-12-09",
+        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Anthropic、暗号脆弱性研究へのClaude利用を禁止へ",
+        "content": "Anthropicは、Claudeを用いて広く使われている暗号アルゴリズムの脆弱性研究を行うことを防ぐガードレールを導入した。セキュリティと悪用防止のバランスを取る重要な安全対策となる。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-09",
+        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "daily_summary": "本日のAIニュースは、GitHubの高度なコーディングエージェント「Copilot Fusion」の発表やAI企業間による「Interoperable Context」標準への合意など、技術の高度化とエコシステムの連携が加速する一方、Anythingのサービス終了に見られるアプリ市場の淘汰や芸術コミュニティとの摩擦といった課題も浮き彫りになりました。さらに、Cohereの軽量音声モデル投入や日本政府による建設・医療分野への重点導入方針など、産業や社会インフラへの実用化と効率化に向けた動きも着実に進展しています。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-10",
         "url": "https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters",
         "category": "エージェント・開発ツール"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-09",
-    "daily_summary": "本日のAIニュースは、コード生成の普及や企業の内製化による実用化の加速が伝えられる一方で、サイバー攻撃へのモデル悪用や著作権訴訟、地政学的リスクによる買収頓挫など、セキュリティや法制・政治面での深刻な課題が浮き彫りになりました。さらに、NVIDIAのCEOを巡る調査やハイテク株急落に伴う投資継続性の懸念など、AI技術の急拡大がガバナンスやマクロ経済にも大きな波紋を広げている状況を示しています。",
-    "articles": [
-      {
-        "title": "AIコード生成の普及と原因分析AI「Traversal」の急成長",
-        "content": "AIによるコード生成の増加に伴いシステム障害のリスクも高まる中、原因分析に特化したAIを提供するTraversalが評価額10億ドルに到達しました。開発現場の自動化が進むにつれ、トラブルシューティングや監視ツールの重要性が増していることを示しています。",
-        "source": "Google News",
-        "published_at": "2026-11-09",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TQmFkcXVYQ3drN28yV3lLY1dFUUJSb0EtNm5LNTNYMmtWSl9tVWlRTTZQSDh4WDNNaUU1c0Mtc284MVptcm9wN28zSFloQWpQYldTc0RhUHgzUTdkZVotTE9rZzlVeTlUbWVnNV85X0d0OWl2UndiZnY3X0pkUTA?oc=5",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Merge、OpenAI技術を活用してプロダクト・ビジネスツールを内製化",
-        "content": "Merge社が「GPT-6 Astra」やChatGPT、Codexを導入し、コードレビューやマーケティング支援、経営陣のディナー企画に至るまで幅広い業務の自動化と効率化を実現している。最先端のAIモデルを活用した実務プロセスの全面的な刷新事例として注目される。",
-        "source": "OpenAI",
-        "published_at": "2026-11-09",
-        "url": "https://openai.com/index/merge-builds-with-openai",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "中国発オープンAIモデルのハッカー悪用リスクが浮上",
-        "content": "中国発のオープンソース型AIモデルの安全装置がハッカーによって解除され、サイバー攻撃の低コスト化に悪用されていることが報じられました。オープンモデルの安全性確保とガバナンスにおける深刻な課題を示しています。",
-        "source": "Google News",
-        "published_at": "2026-11-09",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BNjMwdGpPcm9SRFR3QV9nQmZSN1pXUHJWRWU1WDNkb3BNZF81bEtlT0pUcDRzS2tieXdGN3ZTSnJBSXpieHNURWFsQXpvbTNYUEVuUWx6b2VDcnRfTmlxNHJObw?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "NVIDIA、ジェンスン・フアンCEOを巡る中国スパイ疑惑の調査を開始",
-        "content": "NVIDIAが社内向けメモにおいて、ジェンスン・フアンCEOと中国スパイ疑惑が持たれる人物との関係について調査を行っていることを明らかにした。経営トップに関する重大なガバナンス上の懸念として注目を集めている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-09",
-        "url": "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Apple、Siriのエージェント機能強化を急ピッチで推進",
-        "content": "Appleのジョン・テルヌスCEOが、AI責任者のクレイグ・フェデリギ氏に対しSiriのロードマップを加速させるよう圧力をかけていると報じられた。OpenAIやMetaに対抗するため、自社製AIエージェントの早期投入を目指している。",
-        "source": "The Verge",
-        "published_at": "2026-11-09",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
-        "category": "事業・投資"
-      },
-      {
-        "title": "エルヴィスやエミネムの権利者、音楽生成AIのSunoを新たに提訴",
-        "content": "音楽生成AIを手がけるSunoに対し、エルヴィス・プレスリーの音楽著作権者やエミネムの楽曲出版社らが新たに著作権侵害の訴訟を提起した。アーティストの歌声や歌詞を無断で模倣・生成しているとして、AI音楽企業への法的な圧力がさらに強まっている。",
-        "source": "The Verge",
-        "published_at": "2026-11-09",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit",
-        "category": "政策・安全"
-      },
-      {
-        "title": "ソフトバンクのフィジカルAI戦略に中国が買収不許可でブレーキ",
-        "content": "ソフトバンクグループが進めるフィジカルAI関連の巨額買収計画に対し、中国当局が不許可を出したことが報じられました。地政学的なリスクがAI・ロボティクス投資やサプライチェーンに与える影響の大きさを浮き彫りにしています。",
-        "source": "Google News",
-        "published_at": "2026-11-09",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LZmN3SmpvWkJVVmpNTE1xXzBFV2FkOU5Yd0pVdFgxcUZfNjEzcVI5N2Z2MzAzS0lfcUNDLU1Za1pvbHZsNEFlQkRsQ1A5UWpRQ083MUE5Q0puUQ?oc=5",
-        "category": "事業・投資"
-      },
-      {
-        "title": "サイバーセキュリティの現状とAIの影響",
-        "content": "セキュリティ専門家のAlex Stamos氏が、AIの普及によってサイバーセキュリティの世界がどのように変貌したかについて解説しています。攻撃と防御の両面でAIがもたらす構造変化を理解する上で重要な示唆を与えます。",
-        "source": "The Verge",
-        "published_at": "2026-11-09",
-        "url": "https://www.theverge.com/podcast/1029038/ai-cybersecurity-hackers-data-breach-dark-age-alex-stamos",
-        "category": "政策・安全"
-      },
-      {
-        "title": "ハイテク株急落とAI投資拡大への懸念が為替に影響",
-        "content": "ハイテク株の急落に伴い、これまでの巨額なAI投資の継続性に対する懸念が市場で意識されています。AIインフラ向け資本支出の動向が、マクロ経済や為替市場にも波及するリスクを示唆しています。",
-        "source": "Google News",
-        "published_at": "2026-11-09",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fOEFQWWphTF9FeVlJamVkdzFFNUl5cjdVbzdfNFBFck5zc2JFQ3BaWDFDcEVVMmR4bzBhMHF4cGxnbVBDREVfWmtteUVZYkZPS01xSEFvWmhxcWZPOXcwQlAxcw?oc=5",
-        "category": "事業・投資"
-      },
-      {
-        "title": "中間選挙後の米政治情勢、イーロン・マスクとデータセンター計画に逆風か",
-        "content": "米中間選挙の結果がテクノロジー業界、特にイーロン・マスクのデータセンター開発計画にどのような影響を与えるかをポッドキャスト番組で解説している。政治的なパワーバランスの変化がAIインフラ投資に波紋を呼んでいる。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-09",
-        "url": "https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers/",
-        "category": "事業・投資"
       }
     ]
   }
