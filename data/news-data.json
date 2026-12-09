@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-10",
+    "daily_summary": "本日のAIニュースは、GoogleやAnthropicによる業務向けエージェントの拡充やコラボレーション機能の強化といったビジネス活用の加速が伝えられる一方で、Anthropicによるサイバーセキュリティ上の安全制限や、米議員によるデータセンター規制法案の提出など、リスク管理やインフラに対する規制の動きも顕著になりました。また、Hugging Faceによるエージェント評価・解説ツールの公開や、マツダの自動車設計へのOpenAI活用、ニューヨーク州の行政改革など、産業界や公共分野の深部へのAI浸透が進む一方で、巨額なAIインフラ投資の経済合理性に対する見直し機運も示されるなど、技術の進化とガバナンス・実用性のバランスが問われる一日となりました。",
+    "articles": [
+      {
+        "title": "Google、WorkspaceやSlack連携に対応する業務向けAIエージェント「Gemini agent」を全世界で展開",
+        "content": "GoogleはGoogle WorkspaceやSlackなどのサービス上でタスクを自律実行する仕事向け「Gemini agent」のグローバル展開を開始し、個人やチーム向けのカスタムAIエージェント「Minis」の作成機能も発表しました。業務プロセスの自動化とカスタマイズ性が大幅に拡張され、ビジネスの現場でのAI活用がさらに加速します。",
+        "source": "The Verge",
+        "published_at": "2026-12-10",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Anthropic、暗号解読につながるサイバーセキュリティ研究へのClaudeの利用を制限へ",
+        "content": "Anthropicは、AIモデルが暗号の弱点を発見する先進的な能力を示したことを受け、インターネットのセキュリティ基盤である暗号技術を解読する研究への利用を禁止するポリシーの更新を発表しました。フロンティアモデルの安全性確保とデュアルユースリスクへの厳格な対応を示しています。",
+        "source": "The Verge",
+        "published_at": "2026-12-10",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Hugging Face、エージェントの記憶力を評価する「recall-eval」を公開",
+        "content": "Hugging Faceは、AIエージェントの長期記憶や情報検索能力を正確に評価するための新しいベンチマーク「recall-eval」を公開した。エージェント開発において課題となる「記憶の精度」を定量化し、モデルの性能向上を加速するツールとして有用である。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-10",
+        "url": "https://huggingface.co/blog/recall-eval",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Fig創業者が「Vibe Coding」を企業向けに展開するHerculesを立ち上げ、4,100万ドルを調達",
+        "content": "FigをAmazonに売却した創業者らがGeneral Catalystやa16zの支援を受け、企業の既存ソフトウェアをAI生成のカスタムアプリに置き換える「Hercules」を立ち上げ、4,100万ドルを資金調達しました。ノーコード・ローコードの枠を超えた次世代のAI駆動型開発手法（Vibe Coding）のビジネス実装を加速させます。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-10",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Hugging Face、自律エージェントの動向を解説する「CUGA」の仕組みを公開",
+        "content": "Hugging Faceは、自律エージェントがどのように情報を感知し、行動し、報告を行うかを解説する「Agents That Wake Up: How CUGA Listens, Acts and Reports Back」を公開した。自律型エージェントのアーキテクチャ設計における実践的な知見を提供する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-10",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "シタデル証券らの調査、AIインフラ投資を正当化するジェボンズのパラドックスに陰り",
+        "content": "シタデル証券やRampの新しい調査によると、これまで巨額のAIインフラ投資を正当化してきた「AIのジェボンズのパラドックス」が揺らぎ始めていることが示唆された。AI投資の経済的合理性と需要予測を見直す上で、市場に大きなインパクトを与える報告である。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-10",
+        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Anthropic、同僚が作成したArtifactsを共有・探索できる「Explore」ページを公開",
+        "content": "Anthropicは、同僚が作成したパブリックなArtifactsを簡単に発見・共有できる新しい「Explore」ページをリリースしました。組織内でのプロンプトやUI成果物の再利用性が高まり、チームのコラボレーションと開発効率が向上します。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-10",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "マツダとOpenAI、Astraを用いた自動車設計の刷新とシミュレーション活用を発表",
+        "content": "マツダとOpenAIはAIエージェント「Astra」を活用し、衝突部品のテストや空力性能の改善など自動車設計を刷新する取り組みを発表した。大規模言語モデルやシミュレーション技術が製造業のコアな R&D に深く浸透し始めていることを示す事例である。",
+        "source": "OpenAI",
+        "published_at": "2026-12-10",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "category": "事業・投資"
+      },
+      {
+        "title": "ニューヨーク州知事、AIを活用して500件以上の行政・規制改革を断行",
+        "content": "ニューヨーク州知事Kathy Hochulのオフィスは、人工知能を活用して官僚的な手続きや規制を削減する大規模な取り組みにより、500件以上の行政改革を行ったと発表しました。行政運営の効率化や公共分野における生成AI活用の先進的な実例を示しています。",
+        "source": "The Verge",
+        "published_at": "2026-12-10",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+        "category": "政策・安全"
+      },
+      {
+        "title": "米ホーリー上院議員、共和党初となるデータセンター規制法案を提出",
+        "content": "米国の共和党ホーリー上院議員がデータセンターに関するモラトリアム法案を提出したことが明らかになった。有権者の支持を背景にしたインフラ規制の動きは、今後のAIデータセンターの建設・投資計画に大きな影響を与える。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-10",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "daily_summary": "本日のAIニュースは、OpenAIやAnthropicによるセキュリティと自動化のバランスを重視した取り組みや、GitHub・Hugging Faceによる開発・研究支援ツールの拡充が目立ちました。また、GoogleやPerplexityによる検索・データ分析機能の高度化に加え、Canvaの「Cora」やConceptの同僚型AIエージェントなど、ビジネスからクリエイティブ分野までAIの実用性とワークフローの自動化を加速させる実用的なアップデートが多方面で発表された一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-11",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41c2RWWVJNOG1zQVVXVkpuYlE5ZVh0elNGeDFPamlvVVZMSkgwVk5vaG9FdjJVeXlJTnZqRkdEeHg4dzF4T0NxTWZvMVJ5OHBIMGxhLVZ2R0o4d1hiQmZpNzNlclJ0RGdralE?oc=5",
         "category": "モデル・研究"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "daily_summary": "本日のAIニュースは、Anthropicによる新モデル「Mythos」「Fable」の発表や膨大な電力確保に向けた巨額投資、Metaの超安価なエージェント用軽量モデル「Muse Ember」の公開など、技術革新とインフラ拡大の動きが際立ちました。また、ChatGPT EnterpriseのAWS提供開始やKuken Industriesによる業務効率化といった企業導入・活用が進む一方、AppleのAI機能の追加課金モデル導入やトランプ氏によるAI規制への言及、Hugging Faceでの日本市場向け合成データ公開やマルチモデル協調手法「HOPE」の登場など、マネタイズ、政策、そして開発エコシステムの両面で多様な展開が見られた一日となりました。",
-    "articles": [
-      {
-        "title": "Anthropic、RSIの懸念の中で新モデル「Mythos」および「Fable」をリリース",
-        "content": "Anthropicは、コーディング、推論、視覚能力を大幅に改善した新モデル「Mythos」および「Fable」を発表した。ユーザーとのコミュニケーション精度も向上しているが、RSI（反復性労姿障害など）の懸念に関する議論も生じている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-10",
-        "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Meta、エージェント実行向け軽量モデル「Muse Ember」を発表",
-        "content": "Metaがエージェント実行に特化した軽量モデル「Muse Ember」を公開し、入力トークン100万あたり10セントという低価格を実現しました。競合のHaiku等と比較しても非常に安価であり、開発コスト削減に直結します。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-10",
-        "url": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "ChatGPT Enterprise、AWS Marketplaceで提供開始",
-        "content": "OpenAIは「ChatGPT Enterprise」がAWS Marketplaceで購入可能になったと発表した。既存のAWSの調達および課金関係を通じて、企業における導入手続きを簡素化できる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-10",
-        "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Hugging Face、日本の人口動態と金融コンテキストを捉えた合成データセット公開",
-        "content": "Hugging Faceで日本の人口動態や金融文脈を反映した合成データセット「Nemotron-Personas-Finance-Japan」が公開された。日本市場特化型のAIモデル開発やファインチューニングの精度向上が期待される。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-10",
-        "url": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face：「HOPE」による専門家モデルの協調維持手法",
-        "content": "Hugging Faceで複数の専門家AIモデルを効果的に連携させ、一貫性を保ちながら運用するための新しい手法「HOPE」が公開された。複雑なタスクにおけるマルチモデルの協調性が向上する。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-10",
-        "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Kuken Industries、OpenAI APIを活用して70年分の図面検索を数分に短縮",
-        "content": "Kuken IndustriesはOpenAI APIを導入し、70年分の冷却塔の図面検索を数分で完了させるシステムを構築した。エンジニアの検索時間が約1時間から4.5分へと大幅に短縮され、業務効率が劇的に向上した。",
-        "source": "OpenAI",
-        "published_at": "2026-11-10",
-        "url": "https://openai.com/index/kuken",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Anthropic、天然ガス・タービンに34億ドルを投資しデータセンター電力確保へ",
-        "content": "Anthropicが総額34億ドル相当の天然ガス・タービンを購入し、AIインフラの電力確保競争に本格参入しました。膨大な電力を消費するフロンティアAIのスケール拡大において、エネルギー調達が深刻なボトルネックになっている実態を示しています。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-10",
-        "url": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "Apple、Logic Pro向けに49.99ドルの「AI使用量追加パック」を提供開始",
-        "content": "AppleはLogic Proにおいて、内蔵AIアシスタントの利用制限を超えた際に追加アクセスを購入できる49.99ドルのオプションを導入した。AI機能のマネタイズにおける新たな価格モデルとして注目される。",
-        "source": "The Verge",
-        "published_at": "2026-11-10",
-        "url": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro",
-        "category": "事業・投資"
-      },
-      {
-        "title": "トランプ氏、60ミニッツのインタビューでAI安全性や規制について言及",
-        "content": "トランプ氏がメディアのインタビューでAI企業の安全性警告に対する見解を示し、過剰なリスクよりも司法省による管理が可能であるとの立場を示しました。今後の政権下におけるAI規制の方向性を占う発言として注目されます。",
-        "source": "The Verge",
-        "published_at": "2026-11-10",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1029802/trump-60-minutes-ai",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Instagram、AIプロンプトでカスタムフィルターを生成する「Effect Builder」を公開",
-        "content": "Instagramが、チャットのプロンプトでStories向けのカスタムフィルターを生成できる「Effect Builder」を米国でリリースしました。SNSプラットフォームにおけるクリエイター向けAI機能の拡張を示す事例となります。",
-        "source": "The Verge",
-        "published_at": "2026-11-10",
-        "url": "https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters",
-        "category": "エージェント・開発ツール"
       }
     ]
   }

@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-10",
+    "daily_summary": "本日のAIニュースは、Anthropicによる新モデル「Mythos」「Fable」の発表や膨大な電力確保に向けた巨額投資、Metaの超安価なエージェント用軽量モデル「Muse Ember」の公開など、技術革新とインフラ拡大の動きが際立ちました。また、ChatGPT EnterpriseのAWS提供開始やKuken Industriesによる業務効率化といった企業導入・活用が進む一方、AppleのAI機能の追加課金モデル導入やトランプ氏によるAI規制への言及、Hugging Faceでの日本市場向け合成データ公開やマルチモデル協調手法「HOPE」の登場など、マネタイズ、政策、そして開発エコシステムの両面で多様な展開が見られた一日となりました。",
+    "articles": [
+      {
+        "title": "Anthropic、RSIの懸念の中で新モデル「Mythos」および「Fable」をリリース",
+        "content": "Anthropicは、コーディング、推論、視覚能力を大幅に改善した新モデル「Mythos」および「Fable」を発表した。ユーザーとのコミュニケーション精度も向上しているが、RSI（反復性労姿障害など）の懸念に関する議論も生じている。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-10",
+        "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Meta、エージェント実行向け軽量モデル「Muse Ember」を発表",
+        "content": "Metaがエージェント実行に特化した軽量モデル「Muse Ember」を公開し、入力トークン100万あたり10セントという低価格を実現しました。競合のHaiku等と比較しても非常に安価であり、開発コスト削減に直結します。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-10",
+        "url": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "ChatGPT Enterprise、AWS Marketplaceで提供開始",
+        "content": "OpenAIは「ChatGPT Enterprise」がAWS Marketplaceで購入可能になったと発表した。既存のAWSの調達および課金関係を通じて、企業における導入手続きを簡素化できる。",
+        "source": "OpenAI",
+        "published_at": "2026-11-10",
+        "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Hugging Face、日本の人口動態と金融コンテキストを捉えた合成データセット公開",
+        "content": "Hugging Faceで日本の人口動態や金融文脈を反映した合成データセット「Nemotron-Personas-Finance-Japan」が公開された。日本市場特化型のAIモデル開発やファインチューニングの精度向上が期待される。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-10",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face：「HOPE」による専門家モデルの協調維持手法",
+        "content": "Hugging Faceで複数の専門家AIモデルを効果的に連携させ、一貫性を保ちながら運用するための新しい手法「HOPE」が公開された。複雑なタスクにおけるマルチモデルの協調性が向上する。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-10",
+        "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Kuken Industries、OpenAI APIを活用して70年分の図面検索を数分に短縮",
+        "content": "Kuken IndustriesはOpenAI APIを導入し、70年分の冷却塔の図面検索を数分で完了させるシステムを構築した。エンジニアの検索時間が約1時間から4.5分へと大幅に短縮され、業務効率が劇的に向上した。",
+        "source": "OpenAI",
+        "published_at": "2026-11-10",
+        "url": "https://openai.com/index/kuken",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Anthropic、天然ガス・タービンに34億ドルを投資しデータセンター電力確保へ",
+        "content": "Anthropicが総額34億ドル相当の天然ガス・タービンを購入し、AIインフラの電力確保競争に本格参入しました。膨大な電力を消費するフロンティアAIのスケール拡大において、エネルギー調達が深刻なボトルネックになっている実態を示しています。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-10",
+        "url": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Apple、Logic Pro向けに49.99ドルの「AI使用量追加パック」を提供開始",
+        "content": "AppleはLogic Proにおいて、内蔵AIアシスタントの利用制限を超えた際に追加アクセスを購入できる49.99ドルのオプションを導入した。AI機能のマネタイズにおける新たな価格モデルとして注目される。",
+        "source": "The Verge",
+        "published_at": "2026-11-10",
+        "url": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro",
+        "category": "事業・投資"
+      },
+      {
+        "title": "トランプ氏、60ミニッツのインタビューでAI安全性や規制について言及",
+        "content": "トランプ氏がメディアのインタビューでAI企業の安全性警告に対する見解を示し、過剰なリスクよりも司法省による管理が可能であるとの立場を示しました。今後の政権下におけるAI規制の方向性を占う発言として注目されます。",
+        "source": "The Verge",
+        "published_at": "2026-11-10",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1029802/trump-60-minutes-ai",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Instagram、AIプロンプトでカスタムフィルターを生成する「Effect Builder」を公開",
+        "content": "Instagramが、チャットのプロンプトでStories向けのカスタムフィルターを生成できる「Effect Builder」を米国でリリースしました。SNSプラットフォームにおけるクリエイター向けAI機能の拡張を示す事例となります。",
+        "source": "The Verge",
+        "published_at": "2026-11-10",
+        "url": "https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters",
+        "category": "エージェント・開発ツール"
+      }
+    ]
+  },
+  {
     "date": "2026-11-09",
     "daily_summary": "本日のAIニュースは、コード生成の普及や企業の内製化による実用化の加速が伝えられる一方で、サイバー攻撃へのモデル悪用や著作権訴訟、地政学的リスクによる買収頓挫など、セキュリティや法制・政治面での深刻な課題が浮き彫りになりました。さらに、NVIDIAのCEOを巡る調査やハイテク株急落に伴う投資継続性の懸念など、AI技術の急拡大がガバナンスやマクロ経済にも大きな波紋を広げている状況を示しています。",
     "articles": [
