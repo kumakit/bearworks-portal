@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-11",
+    "daily_summary": "本日のAIニュースでは、OpenAIやGoogleによる最先端モデルやベンチマークの発表、Hugging Faceの音声技術の拡充といった技術的進展が相次ぐ一方で、GoogleにおけるAI開発の倫理を巡るエンジニアの辞任事例など、急速な進化に伴う課題やガバナンスの重要性が改めて浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAI、Ligo Biosciencesと共同でクライオ電顕タスク用ベンチマーク「CryoAnalysisBench」を公開",
+        "content": "OpenAIとLigo Biosciencesが協力し、100種類のクライオ電子顕微鏡解析タスクを通じてAIをテストする「CryoAnalysisBench」を構築しました。最新の「GPT-6.2 Astra」が一部の比較的単純な分子構造で専門家に匹敵する成果を示しています。",
+        "source": "OpenAI",
+        "published_at": "2026-12-11",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "AI企業の研究者らが数学の難問「ABC予想」の証明を主張",
+        "content": "AI企業の研究者チームが、AIを活用して数学の難問である「ABC予想」を証明したと発表しました。AIによる科学的・数学的ブレイクスルーの可能性を示す重要な動向として議論を呼んでいます。",
+        "source": "Google News",
+        "published_at": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01R0VqWnkxT3hGMnotQkxMNXA4RDNIcmVVMkdqV3UyekIzTXQ0NzROVXZuc2M5bEpzU2NOQUtaNXJXX2lzQnRtd0RMY19rQTVBakx2cjMtUVVXeF9tYklR?oc=5",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、多言語音声認識モデル「QVAC TranscribePsy2」を公開",
+        "content": "Hugging Faceが電話からGPUまで幅広い環境に対応する高精度な多言語音声認識モデル「QVAC TranscribePsy2」を公開しました。多様なデバイスでの音声処理と高い認識精度を両立させ、音声認識の実装範囲を広げます。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-11",
+        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google、SynthID Detectorのアップデートと「Verify AI API」を発表",
+        "content": "Googleが「SynthID Detector」をアップデートし、C2PAコンテンツクレデンシャルの検証機能を追加しました。同時にAI生成コンテンツの真贋判定を行う「Verify AI API」の提供を開始します。",
+        "source": "Google AI",
+        "published_at": "2026-12-11",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google、Geminiアプリに統合された高精度な音声文字起こしモデルを発表",
+        "content": "Googleが音声文字起こし用の新しい2つのAIモデルをGeminiアプリに直接統合しました。高精度な書き起こしに加え、最大1,000件のカスタム用語を追加可能で実用性が大きく向上しています。",
+        "source": "The Verge",
+        "published_at": "2026-12-11",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google ChromeのGemini、保存されたAIスキルを自動適用可能に",
+        "content": "Chromeに統合されたGeminiが、ユーザーが保存したAIスキルを自動的に適用できるようになりました。チャットを通じたスキルの新規作成やインストラクションへの参照ファイル追加もサポートされます。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-11",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google Search Live、音声会話に対応する視覚的レスポンス機能を追加",
+        "content": "GoogleのSearch Liveが音声会話に視覚的な応答を組み合わせる新機能を発表しました。ユーザーは音声による対話を行いながらリッチなビジュアル情報を受け取れるようになり、AIアシスタントの利便性が向上します。",
+        "source": "Google AI",
+        "published_at": "2026-12-11",
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Faceの音声合成モデル「Phonon TTS」が15言語に対応",
+        "content": "Hugging Faceの音声合成モデル「Phonon TTS」が対応言語を15言語に拡大したことを発表しました。多言語環境での自然な音声生成機能の強化により、グローバルなアプリケーション開発を加速させます。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-11",
+        "url": "https://huggingface.co/blog/phonon-15-languages",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Googleの長年勤続エンジニアが「AI開発の無謀なペース」に抗議して辞任",
+        "content": "Googleで14年間勤務したエンジニアのJeff Klinger氏が、同社のAI兵器開発に対する姿勢の変化と無謀な開発ペースを批判して公に辞任しました。AIの倫理とガバナンスを巡る社内の緊張を示す重要な事例です。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-11",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "RCS対応によりGoogle Messagesで利用可能になったAIエージェント「Instinct」",
+        "content": "InstinctのAIアシスタントがGoogleとのパートナーシップにより、RCS経由でGoogle Messagesから直接利用できるようになりました。新たなアプリのダウンロードなしでメッセージアプリからシームレスにAIへアクセスできます。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-11",
+        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+        "category": "エージェント・開発ツール"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "daily_summary": "本日のAIニュースは、GoogleやAnthropicによる業務向けエージェントの拡充やコラボレーション機能の強化といったビジネス活用の加速が伝えられる一方で、Anthropicによるサイバーセキュリティ上の安全制限や、米議員によるデータセンター規制法案の提出など、リスク管理やインフラに対する規制の動きも顕著になりました。また、Hugging Faceによるエージェント評価・解説ツールの公開や、マツダの自動車設計へのOpenAI活用、ニューヨーク州の行政改革など、産業界や公共分野の深部へのAI浸透が進む一方で、巨額なAIインフラ投資の経済合理性に対する見直し機運も示されるなど、技術の進化とガバナンス・実用性のバランスが問われる一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-12",
         "url": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
         "category": "エージェント・開発ツール"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "daily_summary": "本日のAIニュースは、OpenAIによるビジネスエージェントや企業情報管理機能の発表、GoogleとAdobeの提携、さらにAnthropicのオフィススイート展開など、ビジネスやワークフローへのAI統合を加速させる動きが目立ちました。また、Google Cloudの医療特化型GeminiやOuraによるヘルスケアAI企業の買収など特定領域での活用が進む一方、ニューヨーク州での厳格なAI安全法の施行により、主要開発企業に対する規制と監督がさらに強化される転換点となっています。",
-    "articles": [
-      {
-        "title": "ChatGPT、検証済みブランドを代表する「ビジネスエージェント」機能を導入",
-        "content": "ChatGPT上でブランドを代表する検証済みの「ビジネスエージェント」と対話し、比較ショッピングなどの支援を受けられる機能が発表された。まずは米国の適格なEコマースやオンラインサービス企業を対象に順次展開される。",
-        "source": "The Verge",
-        "published_at": "2026-11-11",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、ChatGPT内での企業情報管理機能「Businesses in ChatGPT」を発表",
-        "content": "ChatGPT上で自社のビジネス情報を管理し、表示状況のインサイト取得やユーザーの関心をアクションへ繋げる新機能が導入された。企業がAIプラットフォーム上で直接顧客とエンゲージメントを築くことが可能になる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-11",
-        "url": "https://openai.com/index/introducing-businesses-chatgpt",
-        "category": "事業・投資"
-      },
-      {
-        "title": "GoogleとAdobeが提携、GoogleアプリにAdobeのクリエイティブ機能等を統合",
-        "content": "GoogleとAdobeがパートナーシップを組み、GoogleドライブでのPDF編集やGeminiへのAdobe製AIツールの統合を発表した。日常的なワークフローの中で高度なクリエイティブ機能を利用できるようになる。",
-        "source": "Google AI",
-        "published_at": "2026-11-11",
-        "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Google Cloud、医療特化型Geminiを発表",
-        "content": "Google Cloudが臨床データの統合とワークフローの自動化を目的とした「Gemini for healthcare」を発表した。医療従事者の事務負担を軽減し、実務におけるAI活用を加速させる重要なソリューションとなる。",
-        "source": "Google AI",
-        "published_at": "2026-11-11",
-        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAIとUpworkが共同調査、フリーランス市場におけるAIの影響を発表",
-        "content": "OpenAIとUpworkの最新調査により、AI関連プロジェクトの需要急増と新たなスキル結合、予算増加の傾向が明らかになった。AIがフリーランスの働き方と市場構造に与える実態を示す内容となっている。",
-        "source": "OpenAI",
-        "published_at": "2026-11-11",
-        "url": "https://openai.com/index/ai-effect-on-freelance-work",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Anthropic、独自のAI駆動型オフィススイートを展開へ",
-        "content": "Anthropicがエンタープライズ顧客向けに独自のAI駆動型オフィススイートを展開していることが報じられた。Claude Codeの成功に続き、各社が開発する生産性ツール市場の競争激化を示唆している。",
-        "source": "The Verge",
-        "published_at": "2026-11-11",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Hugging Face、意思決定モデルのサポート機能「Decision Models」を追加",
-        "content": "Hugging Faceプラットフォーム上で意思決定モデル（Decision Models）の取り扱いや共有が可能になる機能が追加された。AIによる意思決定プロセスのオープン化と再利用性を促進する。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-11",
-        "url": "https://huggingface.co/blog/decision",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "ニューヨーク州の厳格なAI安全法が施行、OpenAIやAnthropicが新たな監督対象に",
-        "content": "ニューヨーク州で包括的なAI安全法が施行され、OpenAIやAnthropicなどの主要AI開発企業に対し、登録、安全対策の開示、重大インシデントの報告、違反時の罰則が義務付けられる。米国内での規制強化の波がさらに広がっている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-11",
-        "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Oura、AIヘルスケアスタートアップのCounsel Healthを6.25億ドルで買収",
-        "content": "スマートリングのOuraが、IPO延期発表の数週間後にAIネイティブの一次医療スタートアップCounsel Healthを6億2500万ドルで買収した。ヘルスケア分野におけるAI機能の垂直統合を加速させる戦略的な動きである。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-11",
-        "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "ソニーAIなど、画像生成AIのキャラ出力傾向を調査",
-        "content": "ソニーAIなどの研究チームが14の画像生成AIモデルを対象に、既存キャラクターの出力傾向を調査した結果を公開した。著作権やモデルの挙動を理解する上で、実務的なベンチマーク知見を提供する。",
-        "source": "Google News",
-        "published_at": "2026-11-11",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41c2RWWVJNOG1zQVVXVkpuYlE5ZVh0elNGeDFPamlvVVZMSkgwVk5vaG9FdjJVeXlJTnZqRkdEeHg4dzF4T0NxTWZvMVJ5OHBIMGxhLVZ2R0o4d1hiQmZpNzNlclJ0RGdralE?oc=5",
-        "category": "モデル・研究"
       }
     ]
   }
