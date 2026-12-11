@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-12",
+    "daily_summary": "本日のAIニュースは、OpenAIの次世代フラッグシップモデル「GPT-6.3 Astra」の発表をはじめとする最先端AIモデルの進化やマルチモーダル機能の強化が際立つ一日となりました。また、MozillaによるAIを活用したバグ発見や武田薬品の「自律型AIラボ」構想など、開発や医療分野での実用化が加速する一方、Hugging Faceの大規模データ対応やKarmanによるデータセンター冷却技術への巨額資金調達など、AIを支えるインフラ・環境面での改善も大きく進展しています。さらに、Googleによるコーディング環境の拡充や米中間のAI覇権・コスト競争に関する動向など、技術革新からビジネス、グローバル市場に至るまで多角的な発展が見られる総括的な一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表",
+        "content": "OpenAIは、困難なタスクを処理するための新フラッグシップモデル「GPT-6.3 Astra」を発表した。実務における最高峰のパフォーマンスを提供し、開発者や企業の高度なワークフローを強力に支援する。",
+        "source": "OpenAI",
+        "published_at": "2026-12-12",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAI「GPT-6.3 Astra」が音声と動画をネイティブ認識へ",
+        "content": "OpenAIが発表した「GPT-6.3 Astra」は、従来の画像や文字起こしへの変換プロセスを介さず、音声と動画をネイティブで直接認識・処理する機能を備えている。マルチモーダルAIの処理効率と精度を大きく引き上げるブレイクスルーとなる。",
+        "source": "The Verge",
+        "published_at": "2026-12-12",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Mozilla、GPT-6 Cyberを活用してFirefoxの146件のバグを発見",
+        "content": "Mozillaは約3週間のテスト期間中に「GPT-6 Cyber」を用いてFirefoxのバグ146件を発見したと報告した。エンジニアが検証と修正のレビューを行い、AI駆動の脆弱性検出の実用性を証明した。",
+        "source": "OpenAI",
+        "published_at": "2026-12-12",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging Face、Amazon S3からペタバイト級の高速ストリーミングコピーに対応",
+        "content": "Hugging Faceは、Amazon S3からHugging Face Bucketsへのペタバイト規模のデータ転送・ストリーミングを効率化する機能を実装した。大規模モデルのトレーニングやデータ管理におけるインフラ上の大きな改善となる。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-12",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "データセンター冷却のKarman、SpaceXインスパイアの技術で3.2億ドルを調達",
+        "content": "SpaceXから着想を得たヒートポンプスタートアップのKarmanは、10メガワットの熱を移動し従来の5台分のチラーを10%少ない電力で代替できるHPU開発のため3億2,000万ドルを調達した。AIデータセンターの電力・冷却問題に対する画期的なソリューションを提供する。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-12",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Google AI UltraプランのGemini 4が主要コーディングエージェントに対応",
+        "content": "Googleは、Google AI Ultraプランのユーザーが主要なコーディングエージェント（Amp CodeやHermes Agentなど）上で「Gemini 4」を直接利用できるようになったことを発表した。開発者は慣れ親しんだコーディング環境から最新のGeminiの能力をシームレスに活用できるようになる。",
+        "source": "Google AI",
+        "published_at": "2026-12-12",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Microsoft Research、NeurIPS 2026でのAI研究成果を発表",
+        "content": "Microsoft ResearchはNeurIPS 2026に向けた最新のAI研究成果を公開し、ビジネスや政府、地域社会における幅広い応用事例を紹介した。最先端の学術的トレンドと産業応用の結節点を示す重要な発表である。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-12",
+        "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、マルチエージェントの対話効果に関する研究考察を公開",
+        "content": "Hugging Faceは、スウォームやソロエージェント、メッセージボード等の構成において「エージェント同士を対話させることがいつ有効か」についての考察を発表した。複雑なAIシステム設計における実践的な設計指針を提供する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-12",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "武田薬品、米国で2027年稼働の「自律型AIラボ」により治験入り期間を1年半に短縮へ",
+        "content": "武田薬品工業が米国に開設する「自律型AIラボ」が2027年に稼働し、創薬から治験入りまでの期間を約1年半に短縮することを目指していると報じられた。製薬分野におけるAIの自律的活用が開発スピードに与えるインパクトを示す重要な動向である。",
+        "source": "Google News",
+        "published_at": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GaXR5d3BNN3pHSTNrZDB0XzhlaER0Z21GYjJ5MTJObnFvblBiMXEtdkZ4T0tDN0ZzRms1ZW5oN3ZBT3BIUkp4NGRNekwzWlJRdlo5eGd1WHF5T3VIU1RRcjRRWWFySzlLUnhKWA?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "中国製AI、世界のトップ10から姿を消す動きと米国のコスト優位性",
+        "content": "最新動向として中国製AIが世界トップ10のランキングから姿を消しつつあり、米国勢がコスト優位性の面でも中国勢を圧倒し始めていると報じられた。グローバルなAI覇権争いとコスト構造の変化を示す重要な市場分析である。",
+        "source": "Google News",
+        "published_at": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWX3dpVGVacWZ2eWQ1UThBMmpFLVkxNnRBdE5teEVqUjM3ZDdKdnAyQ29JS1ZlNWt3Ujk0NGV5TkFDajNWQ2pNZGJDX3RIdE9tWDd0U0QyVWZyeXRMbmQ3bG5lUdIBaEFVX3lxTFBNZ0lLaTlOZl9JNXJldDFPeGZmd2c4SnNlZ3BWN2pCMjdBWmFWQTFYcG1WXzNsWDJCVGtYQVhoQW9CR2xsWTdpUUxuaWhzU3VfTWNnOHkwRVF4cDd0NFRYREhHUEEwbm5J?oc=5",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "daily_summary": "本日のAIニュースでは、OpenAIやGoogleによる最先端モデルやベンチマークの発表、Hugging Faceの音声技術の拡充といった技術的進展が相次ぐ一方で、GoogleにおけるAI開発の倫理を巡るエンジニアの辞任事例など、急速な進化に伴う課題やガバナンスの重要性が改めて浮き彫りになる一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-13",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
         "category": "その他"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "daily_summary": "本日のAIニュースは、GoogleやMicrosoftによる医療解明や意思決定、3D生成などの新モデルおよびAPIの発表が相次ぐ一方で、AIエージェントに潜む新たなバックドア攻撃手法「Lazarus」の発見や、日本政府による開発事業者への罰則導入検討など、セキュリティとガバナンス強化の重要性が浮き彫りになる一日となりました。",
-    "articles": [
-      {
-        "title": "Microsoft Research、「Lazarus」と呼ばれるAIエージェントのバックドア攻撃手法を発見",
-        "content": "Microsoftの研究者が、AIモデル内の休眠ニューロンを再プログラミングしてバックドアを仕込む「Lazarus」手法を発見した。エージェント型AIのセキュリティ確保における新たな脆弱性と対策の重要性を示す。",
-        "source": "Microsoft Research",
-        "published_at": "2026-11-12",
-        "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Google DeepMind、細胞レベルの疾患原因を解明するAIモデル「AlphaGenome 2」を発表",
-        "content": "Google DeepMindがDNA配列の変化が細胞に与える影響を詳細に解析する新モデル「AlphaGenome 2」を発表した。難解な疾患の根源解明や新薬開発へのブレイクスルーが期待される。",
-        "source": "The Verge",
-        "published_at": "2026-11-12",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Google、高速で校正されたマルチモーダル判断を行う「Gemini Decisions API」を発表",
-        "content": "Google AIが高速かつ高精度なマルチモーダル判断に特化した「Gemini Decisions API」を発表した。実務における迅速な意思決定プロセスを自動化・高度化する重要なツールとなる。",
-        "source": "Google AI",
-        "published_at": "2026-11-12",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、10億パラメータ未満のエージェント向けモデル「BotPsy」を公開",
-        "content": "Hugging Faceがオンデバイスでの動作を想定した超軽量なエージェント向け言語モデル「BotPsy」を発表した。リソースが限られた環境でも高度なエージェント処理が可能になる。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-12",
-        "url": "https://huggingface.co/blog/qvac/botpsy",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Adobe Max公開：写真を3D化し対話型キャラを作る実験的AI",
-        "content": "Adobeが年次カンファレンスMaxで、2D画像を探索可能な3Dシーンに変換したり、対話を通じてAIキャラクターをデザインする実験的機能を発表しました。次世代のクリエイティブワークフローに大きな変革をもたらします。",
-        "source": "The Verge",
-        "published_at": "2026-11-12",
-        "url": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、マルチベクター埋め込みモデル向け「Token Pooling-Aware Training」を提案",
-        "content": "マルチベクター埋め込みモデルの精度向上のための新しい学習手法「Token Pooling-Aware Training」が提案された。検索精度や表現力の向上が期待できる。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-12",
-        "url": "https://huggingface.co/blog/token-pooling",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "JioStarチーフアーキテクトが語る、5億人規模でのAIディスカバリーと実運用への教訓",
-        "content": "5億人のユーザーを抱えるJioStarの幹部が、大規模システムにおけるAI評価やガードレール構築の実践的知見を共有した。プロダクション環境へのAI導入における貴重なベストプラクティスとなる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-12",
-        "url": "https://openai.com/index/jiostar-vijay-seshadri",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Hugging Face Hubの支払いにGoogle Cloudアカウントが利用可能に",
-        "content": "Hugging Face Hubの決済オプションとしてGoogle Cloudアカウントが選択できるようになりました。クラウド基盤とAIモデルプラットフォームの連携が強化され、法人利用の利便性が向上します。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-12",
-        "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "政府、AI開発事業者を対象とした罰則導入の検討に入ったと報道",
-        "content": "日本政府がAI開発事業者に対して法的な罰則を伴う規制の検討を進めていることが明らかになった。国内外のAIガバナンスとコンプライアンス体制に重大な影響を与える。",
-        "source": "Google News",
-        "published_at": "2026-11-12",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81NFlrelQzN0hjc0IwQlB1YlA0Mks1WEo3ZDZvQ2ptMUg0dG9GWHpuYmpJaV95THlMZDc2d3E1T3p5RVhWQlJzRldZaw?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Google、家族や友人とのコラボレーション用アプリを構築できる実験的AI「Tabletop」公開",
-        "content": "Googleがグループでの計画や調整を支援する新しい実験的AIプラットフォーム「Tabletop」を発表した。カスタムのコラボレーション空間をAI生成で容易に構築できる。",
-        "source": "The Verge",
-        "published_at": "2026-11-12",
-        "url": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
-        "category": "エージェント・開発ツール"
       }
     ]
   }

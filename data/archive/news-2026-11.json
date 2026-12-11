@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-12",
+    "daily_summary": "本日のAIニュースは、GoogleやMicrosoftによる医療解明や意思決定、3D生成などの新モデルおよびAPIの発表が相次ぐ一方で、AIエージェントに潜む新たなバックドア攻撃手法「Lazarus」の発見や、日本政府による開発事業者への罰則導入検討など、セキュリティとガバナンス強化の重要性が浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "Microsoft Research、「Lazarus」と呼ばれるAIエージェントのバックドア攻撃手法を発見",
+        "content": "Microsoftの研究者が、AIモデル内の休眠ニューロンを再プログラミングしてバックドアを仕込む「Lazarus」手法を発見した。エージェント型AIのセキュリティ確保における新たな脆弱性と対策の重要性を示す。",
+        "source": "Microsoft Research",
+        "published_at": "2026-11-12",
+        "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google DeepMind、細胞レベルの疾患原因を解明するAIモデル「AlphaGenome 2」を発表",
+        "content": "Google DeepMindがDNA配列の変化が細胞に与える影響を詳細に解析する新モデル「AlphaGenome 2」を発表した。難解な疾患の根源解明や新薬開発へのブレイクスルーが期待される。",
+        "source": "The Verge",
+        "published_at": "2026-11-12",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google、高速で校正されたマルチモーダル判断を行う「Gemini Decisions API」を発表",
+        "content": "Google AIが高速かつ高精度なマルチモーダル判断に特化した「Gemini Decisions API」を発表した。実務における迅速な意思決定プロセスを自動化・高度化する重要なツールとなる。",
+        "source": "Google AI",
+        "published_at": "2026-11-12",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、10億パラメータ未満のエージェント向けモデル「BotPsy」を公開",
+        "content": "Hugging Faceがオンデバイスでの動作を想定した超軽量なエージェント向け言語モデル「BotPsy」を発表した。リソースが限られた環境でも高度なエージェント処理が可能になる。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-12",
+        "url": "https://huggingface.co/blog/qvac/botpsy",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Adobe Max公開：写真を3D化し対話型キャラを作る実験的AI",
+        "content": "Adobeが年次カンファレンスMaxで、2D画像を探索可能な3Dシーンに変換したり、対話を通じてAIキャラクターをデザインする実験的機能を発表しました。次世代のクリエイティブワークフローに大きな変革をもたらします。",
+        "source": "The Verge",
+        "published_at": "2026-11-12",
+        "url": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、マルチベクター埋め込みモデル向け「Token Pooling-Aware Training」を提案",
+        "content": "マルチベクター埋め込みモデルの精度向上のための新しい学習手法「Token Pooling-Aware Training」が提案された。検索精度や表現力の向上が期待できる。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-12",
+        "url": "https://huggingface.co/blog/token-pooling",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "JioStarチーフアーキテクトが語る、5億人規模でのAIディスカバリーと実運用への教訓",
+        "content": "5億人のユーザーを抱えるJioStarの幹部が、大規模システムにおけるAI評価やガードレール構築の実践的知見を共有した。プロダクション環境へのAI導入における貴重なベストプラクティスとなる。",
+        "source": "OpenAI",
+        "published_at": "2026-11-12",
+        "url": "https://openai.com/index/jiostar-vijay-seshadri",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging Face Hubの支払いにGoogle Cloudアカウントが利用可能に",
+        "content": "Hugging Face Hubの決済オプションとしてGoogle Cloudアカウントが選択できるようになりました。クラウド基盤とAIモデルプラットフォームの連携が強化され、法人利用の利便性が向上します。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-12",
+        "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "政府、AI開発事業者を対象とした罰則導入の検討に入ったと報道",
+        "content": "日本政府がAI開発事業者に対して法的な罰則を伴う規制の検討を進めていることが明らかになった。国内外のAIガバナンスとコンプライアンス体制に重大な影響を与える。",
+        "source": "Google News",
+        "published_at": "2026-11-12",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81NFlrelQzN0hjc0IwQlB1YlA0Mks1WEo3ZDZvQ2ptMUg0dG9GWHpuYmpJaV95THlMZDc2d3E1T3p5RVhWQlJzRldZaw?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Google、家族や友人とのコラボレーション用アプリを構築できる実験的AI「Tabletop」公開",
+        "content": "Googleがグループでの計画や調整を支援する新しい実験的AIプラットフォーム「Tabletop」を発表した。カスタムのコラボレーション空間をAI生成で容易に構築できる。",
+        "source": "The Verge",
+        "published_at": "2026-11-12",
+        "url": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
+        "category": "エージェント・開発ツール"
+      }
+    ]
+  },
+  {
     "date": "2026-11-11",
     "daily_summary": "本日のAIニュースは、OpenAIによるビジネスエージェントや企業情報管理機能の発表、GoogleとAdobeの提携、さらにAnthropicのオフィススイート展開など、ビジネスやワークフローへのAI統合を加速させる動きが目立ちました。また、Google Cloudの医療特化型GeminiやOuraによるヘルスケアAI企業の買収など特定領域での活用が進む一方、ニューヨーク州での厳格なAI安全法の施行により、主要開発企業に対する規制と監督がさらに強化される転換点となっています。",
     "articles": [
