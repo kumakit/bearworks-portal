@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-13",
+    "daily_summary": "本日のAIニュースは、AIエージェントのセキュリティ脅威とユニークな防御策をはじめ、EU規制に対応する標準化の動きやモデルの透明性向上といった技術・ガバナンス面の進展の一方で、電力消費の不透明さやデータセンターの過熱、OpenAIの売上減速など、インフラやビジネスモデルにおける課題が浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "Microsoft研究チーム、AIモデルの休眠ニューロンを悪用するバックドア技術「Lazarus」を発見",
+        "content": "Microsoftの研究者が、AIモデル内の休眠ニューロンを再プログラムして悪意あるコマンドを実行させるバックドア技術「Lazarus」を突き止めた。ツールや端末操作権限を持つAIエージェントの深刻なセキュリティ脅威となる。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-13",
+        "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "セキュリティ企業Tracebit、ビデオゲームでAIサイバー攻撃を攪乱する実験結果を発表",
+        "content": "セキュリティ企業Tracebitの実験により、脆弱なAWS環境の評価を行うAIエージェントにビデオゲームを提示することで注意をそらし、攻撃を阻止できることが実証された。AIエージェントの制御や防御手法に関するユニークなアプローチを提示している。",
+        "source": "The Verge",
+        "published_at": "2026-12-13",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、EU AIオフィスの有害な操作評価に向けたオープンで標準化された報告を発表",
+        "content": "Hugging Faceは、EU AIオフィスの定める有害な操作（Harmful Manipulation）に関する評価に向けた、オープンかつ標準化された報告フレームワークを発表した。欧州の厳格なAI規制に対応するためのオープンな業界標準の構築に貢献する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-13",
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "category": "政策・安全"
+      },
+      {
+        "title": "OpenAI、Moonshotと提携し暴力関連の危害防止に向けた早期介入機能へ向けた安全性強化を発表",
+        "content": "OpenAIはMoonshotとの提携を発表し、チャット内の警告や一時的なアカウント一時停止などを活用して暴力関連の危害を未然に防ぐ安全対策の強化に乗り出す。LLMの安全性確保や悪用防止のための重要な取り組みである。",
+        "source": "OpenAI",
+        "published_at": "2026-12-13",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Google Playgroundが30カ国以上・40言語に拡大",
+        "content": "Googleはコードを書かずにブラウザゲームを作成・共有できる「Playground」の提供地域と対応言語を大幅に拡大した。非エンジニア層や教育現場でのプログラミング学習のハードルを大きく下げる取り組みである。",
+        "source": "Google AI",
+        "published_at": "2026-12-13",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAI、ChatGPTの1クエリあたり消費電力を開示も「全体像が見えていない」と指摘",
+        "content": "OpenAIは最新の技術レポートでChatGPTの1クエリあたりのエネルギー消費量が中央値で0.33ワット時であることを明らかにした。しかし、メディアや専門家からは地域社会への実際の負荷や環境影響の全体像を捉えていないとの批判が上がっている。",
+        "source": "The Verge",
+        "published_at": "2026-12-13",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Hugging Face、Nemotronモデルのオープンデータセットを公開",
+        "content": "Hugging FaceはNemotronモデルの背後にあるオープンデータの詳細を公開した。大規模言語モデルの透明性向上や独自モデル学習の再現性において実務的な価値が高い。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-13",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "次世代Olmoモデルの訓練にGoogle Cloud TPUを採用",
+        "content": "Hugging Faceなどは次世代OlmoモデルのトレーニングにおいてGoogle Cloud TPUを活用することを明らかにした。多様なハードウェア環境でのオープンモデル開発の選択肢を示す事例となる。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-13",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "米AIデータセンター集積地で選別の波、7割で顧客が決まらず",
+        "content": "米国の巨大AIデータセンター集積地において、電力供給や需要のミスマッチにより約7割の施設で顧客が未定の状態にあることが報じられた。インフラ投資の過熱と現実のギャップを示す重要な市場動向である。",
+        "source": "Google News",
+        "published_at": "2026-12-13",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13bmpNMkV3dEdscWh4b2REVjBDNlJXWXBmZWFJUTdCbC1pcDAyWVA2TVNYVXIzS1plc2V6Q0RXR19ub1puc0ZPdGRDLXdJbnpCM25qVHY4TGdNMEdSbmdfT3gza0ZOT0xrSFJBMw?oc=5",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "OpenAI、1月の売上目標を大部分未達か：大幅な売上減速の報道",
+        "content": "OpenAIが11月の主要な売上目標の大部分を達成できず、売上の大幅な減速に直面していると報じられた。AIブームのマネタイズペースや事業成長の持続性に関する重要な市場シグナルとなる。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-13",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "daily_summary": "本日のAIニュースは、OpenAIの次世代フラッグシップモデル「GPT-6.3 Astra」の発表をはじめとする最先端AIモデルの進化やマルチモーダル機能の強化が際立つ一日となりました。また、MozillaによるAIを活用したバグ発見や武田薬品の「自律型AIラボ」構想など、開発や医療分野での実用化が加速する一方、Hugging Faceの大規模データ対応やKarmanによるデータセンター冷却技術への巨額資金調達など、AIを支えるインフラ・環境面での改善も大きく進展しています。さらに、Googleによるコーディング環境の拡充や米中間のAI覇権・コスト競争に関する動向など、技術革新からビジネス、グローバル市場に至るまで多角的な発展が見られる総括的な一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-14",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySUZMRmM0NlZ2bmpGOUN0MWozZHBnUVJINlhZUGpZQ01pdTl4d2Q5VEU3UnZwamVrRzZsV3VaZUYzUVYzWVY1U2pMRmRyVXVRUmJYRktycGo5V1J4V0cyZ3EwLVpsS1Y2TDVwYWtEQ1NZUkhiRVRxbG11cnExVlU?oc=5",
         "category": "政策・安全"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "daily_summary": "本日のAIニュースは、Googleの検索機能強化やHugging Faceによる新言語・ガイドの公開、OpenAIモデルを活用した開発効率化や安全研究への支援など、技術の進化と実務応用の広がりを見せる一方で、Nvidiaのジェンスン・フアン氏の辞任報道による業界への懸念や、AIエージェントの検証不足による誤認事例など、ガバナンスや信頼性に関する課題も浮き彫りになる一日となりました。",
-    "articles": [
-      {
-        "title": "Google検索が「Gemini 4 Hydrogen」にアップグレード",
-        "content": "Googleは検索機能に「Gemini 4 Hydrogen」を導入し、複雑なクエリの理解や関連リンクの提示、視覚的な応答の生成を大幅に強化した。検索体験の根本的なパーソナライゼーションとLLM統合の最新マイルストーンを示すものである。",
-        "source": "Google AI",
-        "published_at": "2026-11-13",
-        "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、LLMネイティブなマークアップ言語「LLMON」をGranite 4.1向けに公開",
-        "content": "Hugging FaceはLLMネイティブなマークアップ言語「LLMON」を発表し、Granite 4.1 3Bおよび8Bモデルでの対応を進めている。LLMの出力構造化と処理効率を向上させる新しいアプローチとして期待される。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-13",
-        "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Amplitude、OpenAIモデルを活用したプロダクトエージェント「Wave」で開発を効率化",
-        "content": "AmplitudeはOpenAIのモデルを基盤としたプロアクティブなプロダクトエージェント「Wave」を導入し、機能の特定やコーディングエージェントによる実装、影響測定を1〜2日で実現している。実務におけるAIエージェントによる開発サイクル短縮の先進的なユースケースとして注目される。",
-        "source": "OpenAI",
-        "published_at": "2026-11-13",
-        "url": "https://openai.com/index/amplitude",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Hugging Face、3D生成モデル向け決定版ファインチューニングガイドを公開",
-        "content": "Hugging Faceは、3D生成モデルを効率的にカスタマイズするための包括的なファインチューニングガイドをリリースした。3Dアセット制作や空間コンピューティングに取り組む開発者にとって実用的なリソースとなる。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-13",
-        "url": "https://huggingface.co/blog/3d-lora-finetuning",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "ジェンスン・フアン氏の退任がNvidiaのオープンソース戦略に与える疑問",
-        "content": "Nvidiaのジェンスン・フアン氏の辞任により、Hugging Face買収やオープンウェイトモデルの提供など、同社のオープンソースAIへの取り組みの継続性に懸念が生じています。業界構造に直結する重大なニュースです。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-13",
-        "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "OpenAI、AIと子どもの安全に関する研究支援へ200万ドルを拠出",
-        "content": "OpenAIは子どもの安全とAIに関する研究を支援するため、200万ドルの資金拠出を発表した。若年層におけるAIのリスクと機会を測定するための共有ツールの開発を促進する狙いがある。",
-        "source": "OpenAI",
-        "published_at": "2026-11-13",
-        "url": "https://openai.com/index/children-first-declaration",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Holiday Extras、Codexを活用して顧客体験と予約コンバージョンを向上",
-        "content": "Holiday ExtrasはOpenAIのCodexを活用し、顧客の専門知識を優れたアプリケーションへと変換することで予約コンバージョンの向上と事業成長を実現している。開発効率化におけるコード生成モデルの実用性を証明する事例である。",
-        "source": "OpenAI",
-        "published_at": "2026-11-13",
-        "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Google Labs、グループ向け協調スペース「Tabletop」の実験版を発表",
-        "content": "Google Labsは、グループでの旅行計画やインタラクティブな投票・議論を共同で行える新しい実験的スペース「Tabletop」のウェイティングリスト受付を開始した。コラボレーションツールのAI・実験的進化を示すものである。",
-        "source": "Google AI",
-        "published_at": "2026-11-13",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "ジェンスン・フアン氏の辞任報道とNvidiaのリーダーシップの行方",
-        "content": "Nvidiaのジェンスン・フアン氏に関するスキャンダルとCEO辞任に関する報道です。AI業界の中心人物の去就や後継者不在の問題は業界全体に巨大な影響を及ぼす可能性がありますが、技術的な進展を示すものではありません。",
-        "source": "The Verge",
-        "published_at": "2026-11-13",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
-        "category": "事業・投資"
-      },
-      {
-        "title": "AIエージェントによるマヤ遺跡発見の主張、実際には既知の遺跡と判明",
-        "content": "Googleの研究者がAIエージェントを用いて未マッピングのマヤ遺跡を発見したと主張したものの、実際には昨年学術誌に発表済みの既知の遺跡であることが判明した。AIのハルシネーションや検証不足がもたらすリスクを示す教訓的な事例である。",
-        "source": "The Verge",
-        "published_at": "2026-11-13",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
-        "category": "その他"
       }
     ]
   }

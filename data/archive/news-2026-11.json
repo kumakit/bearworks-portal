@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-13",
+    "daily_summary": "本日のAIニュースは、Googleの検索機能強化やHugging Faceによる新言語・ガイドの公開、OpenAIモデルを活用した開発効率化や安全研究への支援など、技術の進化と実務応用の広がりを見せる一方で、Nvidiaのジェンスン・フアン氏の辞任報道による業界への懸念や、AIエージェントの検証不足による誤認事例など、ガバナンスや信頼性に関する課題も浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "Google検索が「Gemini 4 Hydrogen」にアップグレード",
+        "content": "Googleは検索機能に「Gemini 4 Hydrogen」を導入し、複雑なクエリの理解や関連リンクの提示、視覚的な応答の生成を大幅に強化した。検索体験の根本的なパーソナライゼーションとLLM統合の最新マイルストーンを示すものである。",
+        "source": "Google AI",
+        "published_at": "2026-11-13",
+        "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、LLMネイティブなマークアップ言語「LLMON」をGranite 4.1向けに公開",
+        "content": "Hugging FaceはLLMネイティブなマークアップ言語「LLMON」を発表し、Granite 4.1 3Bおよび8Bモデルでの対応を進めている。LLMの出力構造化と処理効率を向上させる新しいアプローチとして期待される。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-13",
+        "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Amplitude、OpenAIモデルを活用したプロダクトエージェント「Wave」で開発を効率化",
+        "content": "AmplitudeはOpenAIのモデルを基盤としたプロアクティブなプロダクトエージェント「Wave」を導入し、機能の特定やコーディングエージェントによる実装、影響測定を1〜2日で実現している。実務におけるAIエージェントによる開発サイクル短縮の先進的なユースケースとして注目される。",
+        "source": "OpenAI",
+        "published_at": "2026-11-13",
+        "url": "https://openai.com/index/amplitude",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging Face、3D生成モデル向け決定版ファインチューニングガイドを公開",
+        "content": "Hugging Faceは、3D生成モデルを効率的にカスタマイズするための包括的なファインチューニングガイドをリリースした。3Dアセット制作や空間コンピューティングに取り組む開発者にとって実用的なリソースとなる。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-13",
+        "url": "https://huggingface.co/blog/3d-lora-finetuning",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "ジェンスン・フアン氏の退任がNvidiaのオープンソース戦略に与える疑問",
+        "content": "Nvidiaのジェンスン・フアン氏の辞任により、Hugging Face買収やオープンウェイトモデルの提供など、同社のオープンソースAIへの取り組みの継続性に懸念が生じています。業界構造に直結する重大なニュースです。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-13",
+        "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "OpenAI、AIと子どもの安全に関する研究支援へ200万ドルを拠出",
+        "content": "OpenAIは子どもの安全とAIに関する研究を支援するため、200万ドルの資金拠出を発表した。若年層におけるAIのリスクと機会を測定するための共有ツールの開発を促進する狙いがある。",
+        "source": "OpenAI",
+        "published_at": "2026-11-13",
+        "url": "https://openai.com/index/children-first-declaration",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Holiday Extras、Codexを活用して顧客体験と予約コンバージョンを向上",
+        "content": "Holiday ExtrasはOpenAIのCodexを活用し、顧客の専門知識を優れたアプリケーションへと変換することで予約コンバージョンの向上と事業成長を実現している。開発効率化におけるコード生成モデルの実用性を証明する事例である。",
+        "source": "OpenAI",
+        "published_at": "2026-11-13",
+        "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google Labs、グループ向け協調スペース「Tabletop」の実験版を発表",
+        "content": "Google Labsは、グループでの旅行計画やインタラクティブな投票・議論を共同で行える新しい実験的スペース「Tabletop」のウェイティングリスト受付を開始した。コラボレーションツールのAI・実験的進化を示すものである。",
+        "source": "Google AI",
+        "published_at": "2026-11-13",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "ジェンスン・フアン氏の辞任報道とNvidiaのリーダーシップの行方",
+        "content": "Nvidiaのジェンスン・フアン氏に関するスキャンダルとCEO辞任に関する報道です。AI業界の中心人物の去就や後継者不在の問題は業界全体に巨大な影響を及ぼす可能性がありますが、技術的な進展を示すものではありません。",
+        "source": "The Verge",
+        "published_at": "2026-11-13",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
+        "category": "事業・投資"
+      },
+      {
+        "title": "AIエージェントによるマヤ遺跡発見の主張、実際には既知の遺跡と判明",
+        "content": "Googleの研究者がAIエージェントを用いて未マッピングのマヤ遺跡を発見したと主張したものの、実際には昨年学術誌に発表済みの既知の遺跡であることが判明した。AIのハルシネーションや検証不足がもたらすリスクを示す教訓的な事例である。",
+        "source": "The Verge",
+        "published_at": "2026-11-13",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
+        "category": "その他"
+      }
+    ]
+  },
+  {
     "date": "2026-11-12",
     "daily_summary": "本日のAIニュースは、GoogleやMicrosoftによる医療解明や意思決定、3D生成などの新モデルおよびAPIの発表が相次ぐ一方で、AIエージェントに潜む新たなバックドア攻撃手法「Lazarus」の発見や、日本政府による開発事業者への罰則導入検討など、セキュリティとガバナンス強化の重要性が浮き彫りになる一日となりました。",
     "articles": [
