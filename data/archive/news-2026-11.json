@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-14",
+    "daily_summary": "本日のAIニュースでは、OpenAIの「ChatGPT Wallet」発表をはじめとするAIエージェントの自律的な決済・作業自動化機能の実装が大きく進展した一方、GitHubによる再利用可能なエージェント構築ガイドの公開や、ElevenLabsの音声書き起こしアプリなど、開発・ビジネス両面でのエコシステム拡大が目立ちました。また、ローカルLLM基盤「llama.cpp v1.0.0」のリリースやHugging Faceのロボットシミュレーションなど技術基盤の強化が進む一方で、中国製AIの規制対象チップ使用疑惑やNvidiaを巡る地政学的リスク、さらにAIによる生命科学実験の安全性に対する懸念など、法規制やガバナンスの重要性が改めて浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAI、AIエージェントによる決済機能「ChatGPT Wallet」を発表",
+        "content": "OpenAIは、ユーザーの承認と既存のカード保護機能を活用し、ChatGPT WorkやCodex、Dotsなどのエージェントが安全に購入を実行できる「ChatGPT Wallet」を発表した。AIエージェントが自律的にタスクを完了させるだけでなく、商取引や決済まで実行する実用的なエコシステムの構築に向けた重要な一歩となる。",
+        "source": "OpenAI",
+        "published_at": "2026-11-14",
+        "url": "https://openai.com/index/introducing-chatgpt-wallet",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "ChatGPTの新機能「Wallet」によりAIエージェントのショッピング自動決済が可能に",
+        "content": "OpenAIはChatGPTに決済機能「Wallet」を導入し、AIエージェントがユーザーの代理でショッピングやチェックアウトを行えるようにした。米国Pro加入者向けを皮切りに、実用的なトランザクションを遂行するエージェントの進化を示す重要なマイルストーンとなる。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-14",
+        "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "GitHub、あらゆるエージェントで再利用可能な「エージェントスキル」構築ガイドを公開",
+        "content": "GitHubは、チームがレビューして再利用可能なファイル形式で反復的なエンジニアリング作業をカプセル化する「エージェントスキル」の構築ガイドを公開した。ツールやプロジェクトコンテキスト、権限をホスト環境ごとに分けたまま、エージェント間で一貫したスキル運用を可能にする。",
+        "source": "GitHub AI",
+        "published_at": "2026-11-14",
+        "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "llama.cpp v1.0.0がリリース、ローカルAIエコシステムの基盤を強化",
+        "content": "ローカルLLM実行のデファクトスタンダードであるllama.cppがv1.0.0に到達し、安定性とエコシステムの基盤が大幅に強化された。オフライン環境やエッジデバイスでのAI活用を推進する開発者にとって実用的なアップデートとなる。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-14",
+        "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "The Verge：ジェン・セン・フアン氏のNvidiaトップ辞任が意味する今後の重大な地政学的リスク",
+        "content": "NvidiaのCEOであるジェン・セン・フアン氏の辞任劇の一幕が一段落したものの、今後はNvidiaの中国での取引や米国政府の規制を巡るより大きな問題が表面化する見通しである。AI業界最大の企業における経営陣の変動と、半導体サプライチェーンの行方に注目が集まっている。",
+        "source": "The Verge",
+        "published_at": "2026-11-14",
+        "url": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
+        "category": "事業・投資"
+      },
+      {
+        "title": "中国の最先端AIモデルが輸出規制対象のNvidia製チップで訓練されていたことが判明",
+        "content": "新たな調査により、中国の最も高度なAIモデルが米国の輸出規制対象となっているNvidia製チップを使用して訓練されていたことが明らかになった。半導体規制の抜け穴や実効性をめぐる議論にさらなる波紋を広げている。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-14",
+        "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Anthropicのコンシュー向けエージェント「Duet」の体験レポートが公開",
+        "content": "Anthropicが一般ユーザー向けに提供するAIエージェント「Duet」の実用性とユニークな振る舞いが報じられた。コーディングを行わない一般層へのエージェント普及を目指す同社の戦略を占う重要なプロダクトである。",
+        "source": "The Verge",
+        "published_at": "2026-11-14",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、SimReadyアセットを用いたロボットのピック＆プレースシミュレーションを公開",
+        "content": "Hugging Faceは、SimReadyアセットを活用したロボットのピック＆プレース（把持・配置）シミュレーション構築ガイドを公開した。ロボット学習環境の構築を効率化し、実世界への展開を見据えたシミュレーション技術の向上に貢献する。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-14",
+        "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "ElevenLabs、チーム向け会議メモ・音声書き起こしアプリ「ElevenAI」を発表",
+        "content": "音声AI大手のElevenLabsが、チームや企業向けの会議ノート作成・音声書き起こしアプリ「ElevenAI」を投入した。音声生成技術の応用範囲をエンタープライズのコラボレーションツールへと広げる動きを示す。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-14",
+        "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "AIがロボットを操作して生命科学実験を行う中国チームの開発に懸念の声",
+        "content": "中国の研究チームがAIにロボットを操作させて生命科学実験を行わせるシステムを開発し、安全性や管理体制に対する懸念が示されている。自動化された高度な科学研究がもたらす利便性と、リスク管理の重要性が改めて問われている。",
+        "source": "Google News",
+        "published_at": "2026-11-14",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySUZMRmM0NlZ2bmpGOUN0MWozZHBnUVJINlhZUGpZQ01pdTl4d2Q5VEU3UnZwamVrRzZsV3VaZUYzUVYzWVY1U2pMRmRyVXVRUmJYRktycGo5V1J4V0cyZ3EwLVpsS1Y2TDVwYWtEQ1NZUkhiRVRxbG11cnExVlU?oc=5",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-11-13",
     "daily_summary": "本日のAIニュースは、Googleの検索機能強化やHugging Faceによる新言語・ガイドの公開、OpenAIモデルを活用した開発効率化や安全研究への支援など、技術の進化と実務応用の広がりを見せる一方で、Nvidiaのジェンスン・フアン氏の辞任報道による業界への懸念や、AIエージェントの検証不足による誤認事例など、ガバナンスや信頼性に関する課題も浮き彫りになる一日となりました。",
     "articles": [

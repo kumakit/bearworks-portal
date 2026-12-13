@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-14",
+    "daily_summary": "本日のAIニュースは、テトリスを用いたサイバー防衛やGoogleの偽情報対策強化といった技術的進展の一方で、元安全担当者や米議員による規制強化・刑事責任の追求の動き、韓国出版界によるAI学習への高額な著作権料要求など、ガバナンスや法規制をめぐる攻防が顕著な一日となりました。また、OpenAIによる大規模な住宅融資やGoogleの政策支援AI開発など、社会インフラや地域社会への影響力を強める動向も報じられています。",
+    "articles": [
+      {
+        "title": "テトリスがAIサイバー攻撃の防衛に役立つ？意外な研究結果が判明",
+        "content": "研究者により、テトリスのような一般的なビデオゲームがAIを活用した高度なサイバー攻撃の脅威に対抗するための意外なツールになり得ることが判明した。敵対的AIへの対抗策において、人間の認知スキルやゲームの要素を応用するユニークなアプローチとして注目される。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-14",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "GoogleのSynthID Detector、C2PAメタデータの検出に対応",
+        "content": "Googleの「SynthID Detector」がC2PAコンテンツクレデンシャルの検出に対応し、AI生成・編集されたメディアの識別能力が強化された。フェイク対策やトレーサビリティ向上のための実務的な前進である。",
+        "source": "The Verge",
+        "published_at": "2026-12-14",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAIやAnthropicの元安全担当者らが、規制強化に向け法整備をロビー活動",
+        "content": "OpenAIやAnthropicの元安全担当従業員らが、フロンティアAIの開発速度を抑制するための法整備を議員らに強く働きかけている。開発現場における過度な競争プレッシャーが安全性確保の取り組みを損なっているという懸念から、法的な拘束力を求めている。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-14",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "米上院のエリザベス・ウォーレン議員、AI企業の幹部に刑事責任を追及する姿勢",
+        "content": "上院銀行委員会の次期委員長に就任予定のエリザベス・ウォーレン議員が、AI企業や経営陣に対してモデルがもたらした害に対する民事および刑事責任を問う構えを見せている。AI産業に対する強力な政治的プレッシャーと、ガバナンス責任の厳罰化を示す動きとして注目される。",
+        "source": "The Verge",
+        "published_at": "2026-12-14",
+        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Google、政策立案者向けAIリサーチアシスタント「Policy Compass」を共同開発",
+        "content": "Googleが南アフリカの政策立案者を対象に、政策案のテストを支援するAIアシスタント「Policy Compass」の共同開発を発表した。行政や政策決定におけるAI活用の新たな応用事例を示している。",
+        "source": "Google AI",
+        "published_at": "2026-12-14",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "GitHubセキュリティバグ報奨金プログラムの12年間の歩みと成果",
+        "content": "GitHubが12年目を迎えたセキュリティバグ報奨金プログラムの振り返りを公開し、過去最大規模の報奨金や研究者コミュニティとの連携強化について報告した。プラットフォームの安全性向上に向けた継続的な取り組みと、OSSエコシステムを守るための知見が共有されている。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-14",
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAI、サンフランシスコの住宅開発へ最大1億ドルの融資を発表",
+        "content": "OpenAIがサンフランシスコの停滞した住宅プロジェクトを支援するため、住宅加速化基金に最大1億ドルの融資をコミットした。地域社会への貢献やAI企業の都市インフラ投資としての動向を示す取り組みとして重要である。",
+        "source": "OpenAI",
+        "published_at": "2026-12-14",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "category": "事業・投資"
+      },
+      {
+        "title": "韓国出版界、AI学習に書籍利用なら「定価の30倍」を要求へ",
+        "content": "韓国の出版界がAIモデルの学習における著作物利用について、定価の30倍の補償を求める権利保護の方針を打ち出した。著作権と生成AI開発のコスト構造に大きな影響を与える動きである。",
+        "source": "Google News",
+        "published_at": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvN0lYRjFWM25BdHc1c01aS1gtdEdUamZVNFJjS2ltQWhMWG1HVWZuTHY2Ylg0Q3RWb0ZyaUVIUlRXMm5ZdHpxQ2FWNXVlc0Z3WGxsRW1TTjhhdGJtdTVwdVVDb3R1UGM?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Google、データラベリングのMercorとの協業を一時停止か",
+        "content": "Googleがデータラベリングを手がけるスタートアップMercorとの協業を一時停止した可能性が報じられた。中国における同社のビジネスを巡る疑惑とは表向き無関係とされているが、AI開発におけるデータ供給網や外部ベンダー管理の動向として注目される。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-14",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Metaの新デバイス「Muse Charm」の実力、しかしターゲット層はどこに？",
+        "content": "Metaが発表した新ハードウェア「Muse Charm」は非常に魅力的であるものの、その具体的なターゲット層や実用性については疑問が残る評価が下されている。マーク・ザッカーバーグが主導する独自のハードウェア戦略の一環として、次世代デバイスの模索を映し出している。",
+        "source": "The Verge",
+        "published_at": "2026-12-14",
+        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "category": "インフラ・半導体"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "daily_summary": "本日のAIニュースは、AIエージェントのセキュリティ脅威とユニークな防御策をはじめ、EU規制に対応する標準化の動きやモデルの透明性向上といった技術・ガバナンス面の進展の一方で、電力消費の不透明さやデータセンターの過熱、OpenAIの売上減速など、インフラやビジネスモデルにおける課題が浮き彫りになる一日となりました。",
     "articles": [
@@ -2489,92 +2575,6 @@
         "source": "The Verge",
         "published_at": "2026-11-15",
         "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-        "category": "政策・安全"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-14",
-    "daily_summary": "本日のAIニュースでは、OpenAIの「ChatGPT Wallet」発表をはじめとするAIエージェントの自律的な決済・作業自動化機能の実装が大きく進展した一方、GitHubによる再利用可能なエージェント構築ガイドの公開や、ElevenLabsの音声書き起こしアプリなど、開発・ビジネス両面でのエコシステム拡大が目立ちました。また、ローカルLLM基盤「llama.cpp v1.0.0」のリリースやHugging Faceのロボットシミュレーションなど技術基盤の強化が進む一方で、中国製AIの規制対象チップ使用疑惑やNvidiaを巡る地政学的リスク、さらにAIによる生命科学実験の安全性に対する懸念など、法規制やガバナンスの重要性が改めて浮き彫りになる一日となりました。",
-    "articles": [
-      {
-        "title": "OpenAI、AIエージェントによる決済機能「ChatGPT Wallet」を発表",
-        "content": "OpenAIは、ユーザーの承認と既存のカード保護機能を活用し、ChatGPT WorkやCodex、Dotsなどのエージェントが安全に購入を実行できる「ChatGPT Wallet」を発表した。AIエージェントが自律的にタスクを完了させるだけでなく、商取引や決済まで実行する実用的なエコシステムの構築に向けた重要な一歩となる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-14",
-        "url": "https://openai.com/index/introducing-chatgpt-wallet",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "ChatGPTの新機能「Wallet」によりAIエージェントのショッピング自動決済が可能に",
-        "content": "OpenAIはChatGPTに決済機能「Wallet」を導入し、AIエージェントがユーザーの代理でショッピングやチェックアウトを行えるようにした。米国Pro加入者向けを皮切りに、実用的なトランザクションを遂行するエージェントの進化を示す重要なマイルストーンとなる。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-14",
-        "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "GitHub、あらゆるエージェントで再利用可能な「エージェントスキル」構築ガイドを公開",
-        "content": "GitHubは、チームがレビューして再利用可能なファイル形式で反復的なエンジニアリング作業をカプセル化する「エージェントスキル」の構築ガイドを公開した。ツールやプロジェクトコンテキスト、権限をホスト環境ごとに分けたまま、エージェント間で一貫したスキル運用を可能にする。",
-        "source": "GitHub AI",
-        "published_at": "2026-11-14",
-        "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "llama.cpp v1.0.0がリリース、ローカルAIエコシステムの基盤を強化",
-        "content": "ローカルLLM実行のデファクトスタンダードであるllama.cppがv1.0.0に到達し、安定性とエコシステムの基盤が大幅に強化された。オフライン環境やエッジデバイスでのAI活用を推進する開発者にとって実用的なアップデートとなる。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-14",
-        "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "The Verge：ジェン・セン・フアン氏のNvidiaトップ辞任が意味する今後の重大な地政学的リスク",
-        "content": "NvidiaのCEOであるジェン・セン・フアン氏の辞任劇の一幕が一段落したものの、今後はNvidiaの中国での取引や米国政府の規制を巡るより大きな問題が表面化する見通しである。AI業界最大の企業における経営陣の変動と、半導体サプライチェーンの行方に注目が集まっている。",
-        "source": "The Verge",
-        "published_at": "2026-11-14",
-        "url": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
-        "category": "事業・投資"
-      },
-      {
-        "title": "中国の最先端AIモデルが輸出規制対象のNvidia製チップで訓練されていたことが判明",
-        "content": "新たな調査により、中国の最も高度なAIモデルが米国の輸出規制対象となっているNvidia製チップを使用して訓練されていたことが明らかになった。半導体規制の抜け穴や実効性をめぐる議論にさらなる波紋を広げている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-14",
-        "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "Anthropicのコンシュー向けエージェント「Duet」の体験レポートが公開",
-        "content": "Anthropicが一般ユーザー向けに提供するAIエージェント「Duet」の実用性とユニークな振る舞いが報じられた。コーディングを行わない一般層へのエージェント普及を目指す同社の戦略を占う重要なプロダクトである。",
-        "source": "The Verge",
-        "published_at": "2026-11-14",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、SimReadyアセットを用いたロボットのピック＆プレースシミュレーションを公開",
-        "content": "Hugging Faceは、SimReadyアセットを活用したロボットのピック＆プレース（把持・配置）シミュレーション構築ガイドを公開した。ロボット学習環境の構築を効率化し、実世界への展開を見据えたシミュレーション技術の向上に貢献する。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-14",
-        "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "ElevenLabs、チーム向け会議メモ・音声書き起こしアプリ「ElevenAI」を発表",
-        "content": "音声AI大手のElevenLabsが、チームや企業向けの会議ノート作成・音声書き起こしアプリ「ElevenAI」を投入した。音声生成技術の応用範囲をエンタープライズのコラボレーションツールへと広げる動きを示す。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-14",
-        "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "AIがロボットを操作して生命科学実験を行う中国チームの開発に懸念の声",
-        "content": "中国の研究チームがAIにロボットを操作させて生命科学実験を行わせるシステムを開発し、安全性や管理体制に対する懸念が示されている。自動化された高度な科学研究がもたらす利便性と、リスク管理の重要性が改めて問われている。",
-        "source": "Google News",
-        "published_at": "2026-11-14",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySUZMRmM0NlZ2bmpGOUN0MWozZHBnUVJINlhZUGpZQ01pdTl4d2Q5VEU3UnZwamVrRzZsV3VaZUYzUVYzWVY1U2pMRmRyVXVRUmJYRktycGo5V1J4V0cyZ3EwLVpsS1Y2TDVwYWtEQ1NZUkhiRVRxbG11cnExVlU?oc=5",
         "category": "政策・安全"
       }
     ]
