@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-15",
+    "daily_summary": "本日のAIニュースは、OpenAIやGoogleによる次世代エージェント機能や高速PC操作ツールの発表、AppleのSiri大規模アップデートと将来のハードウェア展開といった実用・製品化の動きが際立つ一方、Perplexityの巨額資金調達による経済的成長、マイクロソフトやGitHubが示す安全性とセキュリティの重要性、そしてAnthropic CEOが指摘したAI学習のブラックボックス性など、技術革新と安全性のバランスが改めて問われる一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAI、macOS向け高速デスクトップ操作AI「Skydive」を発表",
+        "content": "OpenAIはmacOSアプリ向けに、新モデル「GPT-6.1 Terra」を搭載し人間の何倍もの速さでPCを操作する「Skydive」を発表しました。音声やテキストによるリアルタイムのGUI操作を実現し、エージェントの実用性を劇的に向上させます。",
+        "source": "The Verge",
+        "published_at": "2026-12-15",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "マイクロソフトの研究、モデルの小規模改変によるAI拒絶行動の除去と防御策を検証",
+        "content": "マイクロソフトの研究チームは、AIの有害な要求に対する拒絶を無効化する新手法「Sparbliterate」に対し、防御策「Fool’s Gold」が有効であると発表しました。LLMの安全性チューニングやアライメント研究における実用的な防衛知見を提供します。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-15",
+        "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "CodeRabbit、Codexを活用してデザインを迅速にソフトウェア化する事例を公開",
+        "content": "CodeRabbitのデザイナーがCodexを活用し、最初のプルリクエストからアニメーション実装までプロダクション品質に昇華させた事例を紹介しています。AIコーディングツールを活用した実務的な開発プロセスの好例です。",
+        "source": "OpenAI",
+        "published_at": "2026-12-15",
+        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Perplexity、Nvidia参加のもと350億ドル評価で資金調達を実施",
+        "content": "PerplexityはエンタープライズAI市場へのピボットの成功を背景に、Nvidiaの参加を得て350億ドルの評価額で資金調達を行いました。AI検索企業の事業成長と巨大資本の動向を示す重要な経済ニュースです。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-15",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Apple、SiriのAI機能を大幅拡張した「iOS 27.3」をリリース",
+        "content": "Appleは「iOS 27.3」をリリースし、SiriのAI機能の拡張やSafari、Healthアプリのアップデートを提供しました。9月のSiri AI刷新に続く大規模なソフトウェアアップデートとして実機展開が進んでいます。",
+        "source": "The Verge",
+        "published_at": "2026-12-15",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google、新Geminiエージェントを米国・カナダなどで提供開始",
+        "content": "Googleは、競合するAIツールに対抗する新たな「Geminiエージェント」を米国、カナダ、オーストラリア、韓国のユーザー向けに利用可能にした。実務における作業効率化やマルチモーダルな処理能力の強化が期待される。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-15",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "GitHub、2026年5月のセキュリティインシデントの根本原因と対策を報告",
+        "content": "GitHubは2026年5月に発生したセキュリティインシデントの事後レビューを公開し、根本原因と再発防止に向けた変更点を共有しました。プラットフォームの安全性とインフラの信頼性を高める上で重要な情報です。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-15",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Apple、iPhone登場20周年の2027年にスマートグラスや多数の新製品を投入か",
+        "content": "Appleは、iPhone発売20周年を迎える2027年に向けて、スマートグラスを含む多数の新製品や多様なiPhoneモデルの投入を計画している。ハードウェアとAIの融合を加速させる重要なマイルストーンとなる可能性がある。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-15",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "AIモデルの学習の仕組み「分からない」 アンソロピックCEOの発言が話題に",
+        "content": "AnthropicのCEOがAIモデルの内部学習メカニズムのブラックボックス性について言及し、BBCで報じられました。AIの解釈可能性（Interpretability）や安全性の課題を改めて浮き彫りにしています。",
+        "source": "Google News",
+        "published_at": "2026-12-15",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMUGdZTjJTOU9mZG1DRko0bWxPdGwzUXpSNXVuaTFHMzZxYVV0VTdMTGRMR1JhanN3RmdOOGdxZzNBY2NLWWRNT0pOTHF6UWVEcXQ3TTJ2NjlNelhYS2tXZdIBZkFVX3lxTE5fOUVLaEFFZFJPSjktX0JONUM0TW9aUTVlY3Fjc2Jhc1NoLVBoZGw1VURxNHNIVmk0b0hZLTVSOGlCaU01RFpaRTIza2s4X3VwZlBSV0tMbjZoWkVOSzNoUnZWTU45Zw?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Apple、Siriの「Recap」と「Live Rewind」機能をソフトウェア最新版から除外",
+        "content": "Appleは、Audio Intelligence機能および新Siriツールの展開を進める一方で、一部の高度なリスニング機能の一般提供を延期した。ユーザーからのフィードバック対応と品質改善を優先し、時期尚早なリリースを避ける方針を示している。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-15",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "category": "モデル・研究"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "daily_summary": "本日のAIニュースは、テトリスを用いたサイバー防衛やGoogleの偽情報対策強化といった技術的進展の一方で、元安全担当者や米議員による規制強化・刑事責任の追求の動き、韓国出版界によるAI学習への高額な著作権料要求など、ガバナンスや法規制をめぐる攻防が顕著な一日となりました。また、OpenAIによる大規模な住宅融資やGoogleの政策支援AI開発など、社会インフラや地域社会への影響力を強める動向も報じられています。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-16",
         "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
         "category": "事業・投資"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "daily_summary": "本日のAIニュースは、Googleの新モデル「Gemini 4 Hydrogen」の発表や、OpenAIの「ChatGPT Wallet」による自律決済機能の実装など、モデルの高性能化とAIエージェントの実用化に向けた大きな進展が目立ちました。また、LangChainの評価額が30億ドルに到達するなど開発エコシステムが急拡大する一方で、NvidiaのCEO辞任報道を巡る混乱や、元OpenAI取締役による経営陣への不信感の表明など、AI業界のガバナンスや安全性、倫理的監視の重要性を改めて問い直す複雑な動向も浮き彫りになった一日となりました。",
-    "articles": [
-      {
-        "title": "Google、複雑な質問への理解力を高めた新型「Gemini 4 Hydrogen」を発表",
-        "content": "Googleは、複雑なマルチパートの質問や誤字、具体的なリクエストに対して優れた応答性能を発揮する新モデル「Gemini 4 Hydrogen」を発表した。ユーザーの意図を正確に分解して回答する能力が大幅に向上しており、本日より提供が開始される。",
-        "source": "The Verge",
-        "published_at": "2026-11-15",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAI、自律エージェント向け決済機能「ChatGPT Wallet」を発表",
-        "content": "OpenAIは、Dots AIエージェント向けの新機能として「ChatGPT Wallet」を導入し、米国の一部のChatGPT Pro加入者を対象に順次提供を開始した。AIエージェントが自律的に購入や決済を行う新しいユースケースを切り拓くものである。",
-        "source": "The Verge",
-        "published_at": "2026-11-15",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Nvidiaジェンスン・フアンCEOの辞任報道を巡る混乱",
-        "content": "Nvidiaのジェンスン・フアンCEOが私生活のトラブルを理由に辞任したとの報道が浮上し、米中間の高度AIインフラ開発競争における安全保障への影響が懸念されている。AI半導体業界の覇権争いに重大な波紋を呼ぶ可能性のあるニュースである。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-15",
-        "url": "https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "Amazon、ネット上の全商品データを網羅する「World Product Graph」構想か",
-        "content": "Amazonが自社サイト以外のネット上の全商品の購買データを収集し統合する「World Product Graph」を構築中であることが報じられた。ユーザーがAmazon外で調べる手間を減らし、エコシステムを強化する狙いがある。",
-        "source": "The Verge",
-        "published_at": "2026-11-15",
-        "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Shield、OpenAI活用でITポータルの定型業務を自動化",
-        "content": "ShieldがOpenAIの技術を用いてレガシーポータル上の定型作業を自動化するForgeエージェントを発表した。IT技術者は人間の判断が必要な重要課題に集中できるようになり、業務効率が大きく向上する。",
-        "source": "OpenAI",
-        "published_at": "2026-11-15",
-        "url": "https://openai.com/business/customer-stories/shield",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Hugging Face、質問の背景課題に挑む「XYBench」を公開",
-        "content": "Hugging Faceが公開したXYBenchは、AIベンチマークにおける質問の裏にある根本的な課題解決を支援する。モデルの推論能力をより深く評価するための新たな手法を提供する。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-15",
-        "url": "https://huggingface.co/blog/allenai/xybench",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Gondola、Codex活用でリードエンジニアの生産性を50%向上",
-        "content": "GondolaはCodexの導入によりエンジニアの成果を50%向上させ、売上を倍増させた。AIツールを活用した開発プロセスの効率化が具体的な数値として示されている。",
-        "source": "OpenAI",
-        "published_at": "2026-11-15",
-        "url": "https://openai.com/business/customer-stories/gondola",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "AIエージェントのLangChain、評価額30億ドルに到達",
-        "content": "AIエージェント構築プラットフォームを展開するLangChainが、評価額30億ドル規模に達したことを発表した。管理ツール「LangSmith」は7000社以上の顧客を獲得しており、エージェント開発の実需拡大を示している。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-15",
-        "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Microsoft Research：ハッカー思考から学ぶAI時代のセキュリティ",
-        "content": "Microsoft Researchの研究マネージャーが、ハッカー文化やサイバーセキュリティ、AIの交差点について回顧した。困難な課題解決には好奇心や規律の理解が不可欠であると説いている。",
-        "source": "Microsoft Research",
-        "published_at": "2026-11-15",
-        "url": "https://www.microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "元OpenAI取締役ヘレン・トナーが語る「AI経営者への不信感」",
-        "content": "元OpenAI取締役で安全保障・新興技術センターのヘレン・トナーが、AI企業のガバナンスと経営陣への信頼について語った。AI業界における倫理的監視と安全性の重要性を改めて問い直す。",
-        "source": "The Verge",
-        "published_at": "2026-11-15",
-        "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-        "category": "政策・安全"
       }
     ]
   }
