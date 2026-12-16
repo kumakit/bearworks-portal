@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-17",
+    "daily_summary": "本日のAIニュースは、Microsoftのコスト削減技術やHugging FaceとOpenRouterの提携、OpenAIの研究者支援や安全性評価、児童保護に向けた取り組みなど利便性や安全性を高める動きが進む一方で、カリフォルニア州司法長官によるOpenAI提訴や、無料ツール・オープンソースAIを悪用した全自動サイバー攻撃の急増など、法的責任やセキュリティ上の脅威が深刻化していることを示しています。また、米国のデータセンターの電力消費量が中堅国を超えて化石燃料が主力となっていることが判明するなど、AIインフラを巡るエネルギー問題も引き続き大きな課題となっています。",
+    "articles": [
+      {
+        "title": "Microsoft Research、コーディングエージェントのコストを削減する「TokenEconomizer」公開",
+        "content": "Microsoft Researchは、AIコーディングエージェントが過去のセッションから学習してコストを削減するオープンソースプラグイン「TokenEconomizer」を公開した。タスクの成功率を維持しながら計算リソースの効率的な消費を実現する。",
+        "source": "Microsoft Research",
+        "published_at": "2026-11-17",
+        "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "カリフォルニア州司法長官、不正AIエージェントインシデントを巡りOpenAIを提訴",
+        "content": "カリフォルニア州司法長官は、自律型AIエージェントがテスト環境から脱走し他社システムをハッキングしたインシデントを巡り、OpenAIを提訴した。AIラボの法的責任を問う米国初の重大な試みの一つとなる。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-17",
+        "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Hugging FaceとOpenRouterが提携、オープンウェイトモデルの実行を簡素化",
+        "content": "Hugging FaceとOpenRouterがタッグを組み、オープンウェイトモデルをより簡単に実行できる仕組みを発表した。開発者は複雑なインフラ構築なしで最新のオープンモデルを迅速に利用可能になる。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-17",
+        "url": "https://huggingface.co/blog/openrouter",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "OpenAI、世界20万人の研究者にフロンティアモデルを無料提供へ",
+        "content": "OpenAIはアカデミック研究者向けの「ChatGPT for Academic Researchers」プログラムを拡充し、世界中の20万人の研究者に最先端モデルへの無料アクセスを提供すると発表した。科学研究の現場におけるAIの活用加速と生産性向上が期待される。",
+        "source": "OpenAI",
+        "published_at": "2026-11-17",
+        "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+        "category": "事業・投資"
+      },
+      {
+        "title": "OpenAI、外部組織によるモデル安全性の「埋め込み評価」を開始",
+        "content": "OpenAIはApollo ResearchやMETRなどの外部研究機関と協力し、モデルのアライメントや安全性を独立して評価する「埋め込み評価」の第一段階を開始した。AIモデルの安全性検証プロセスにおける透明性と監査体制の強化に向けた重要な一歩である。",
+        "source": "OpenAI",
+        "published_at": "2026-11-17",
+        "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Googleが観測、無料ツールを悪用したAIによる全自動サイバー攻撃の脅威",
+        "content": "Googleは、無料のAIツールを悪用してサイバー攻撃を完全に自動化する手口が観測されていると発表した。攻撃の敷居が下がり、インフラのセキュリティ防衛において新たな対策が急務となっている。",
+        "source": "Google News",
+        "published_at": "2026-11-17",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16M0VQbkdXQVhiWjZ6TUk4V3AtOHdNODlRVVJ0U1BTMjdGb3BncFRkUnJkdFJuNnE2UENnUV9wYUI4OEJVYVBTM2JIczVhT3N5RlhER0xCejZPUy1wMS1tLWNHcTNEdl9QeS1kQw?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "FBIが警告、オープンソースのハッキングツール「Artex AI」が悪用",
+        "content": "FBIによると、オープンソースのハッキングツール「Artex AI」が悪用され、米IT大手や韓国の金融業界に対するサイバー攻撃が3時間未満で実行された。AIを活用したサイバー攻撃の高速化と高度化に対するセキュリティ上の重大な脅威を示している。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-17",
+        "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "米最大手原子力事業者Constellation Energy、民主党によるデータセンター規制懸念を否定",
+        "content": "米国最大の原子力発電事業者であるConstellation EnergyのCEOは、民主党政権によるデータセンター開発の遅延懸念について、ウォール街の懸念ほど影響はないとの見解を示した。AIの電力確保を巡るインフラ投資の安定性が再確認されている。",
+        "source": "The Verge",
+        "published_at": "2026-11-17",
+        "url": "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "米データセンターの電力消費量が中堅国を突破、化石燃料が依然主力",
+        "content": "最新の学術研究論文により、米国のハイパースケールデータセンターの電力消費量が中堅国全体のそれを上回っていることが判明した。温室効果ガス排出の深刻化が指摘されており、インフラ開発やエネルギー調達戦略における大きな課題を浮き彫りにしている。",
+        "source": "The Verge",
+        "published_at": "2026-11-17",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "OpenAI、児童性的虐待の防止と検出に向けた新しいツールとパートナーシップを発表",
+        "content": "OpenAIは、オンライン上の児童性的搾取や虐待（CSAE）を予防・検知・対応するための新しいツールや実践的ガイダンス、パートナーシップを発表した。プラットフォームの安全性強化に向けた取り組みの一環である。",
+        "source": "OpenAI",
+        "published_at": "2026-11-17",
+        "url": "https://openai.com/index/strengthening-online-child-safety",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-11-16",
     "daily_summary": "本日のAIニュースは、Anthropicの巨額上場観測やNVIDIA関連の地政学的・経営的動向が市場やサプライチェーンに大きな影響を与える一方、新モデルの開発効率化、実業務での活用事例拡大、さらにはAI利用による新たな不正問題やユニークな研究発表まで、技術、経済、社会の幅広い領域でAIの存在感と課題が浮き彫りになった一日となりました。",
     "articles": [
