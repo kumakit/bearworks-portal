@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-19",
+    "daily_summary": "本日のAIニュースでは、OpenAIによるチップ設計の自動化やHugging Faceの効率的なモデル公開など、開発プロセスやリソース最適化における技術的進歩が際立つ一方で、Googleが警鐘を鳴らすAIを活用したサイバー攻撃の自動化や、シティバンクが言及したAIエージェント利用時の責任分界点など、セキュリティとリスク管理に関する重大な課題も浮き彫りになりました。",
+    "articles": [
+      {
+        "title": "OpenAI、GPT-6 Astraを用いたAI支援チップ設計の進展を発表",
+        "content": "OpenAIの先進モデルを活用してJalapeñoシリコンの回路最適化およびRISC-Vコア設計の改善に成功しました。AIを活用した半導体設計プロセスの自動化と効率化において大きなマイルストーンとなります。",
+        "source": "OpenAI",
+        "published_at": "2026-11-19",
+        "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "180Bパラメータを32GB RAMで動かすMoE推論の限界突破手法",
+        "content": "Transformersライブラリを用いて、巨大な180Bパラメータの混合専門家（MoE）モデルをわずか32GBのRAMで効率的に推論させる手法が解説されました。リソースが限られた環境でも超大型モデルの運用を可能にする実用的なアプローチです。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-19",
+        "url": "https://huggingface.co/blog/moe-expert-streaming",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、ポストトレーニング効率のフロンティアを押し上げる「DaisyRose-27B」公開",
+        "content": "Hugging Faceは、ポストトレーニングの効率を極限まで高めた27Bモデル「DaisyRose-27B」を発表した。オープンソースモデルの事前学習・微調整コスト削減の新たな選択肢として注目される。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-19",
+        "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、ファインチューニングの実行時間が理論値（FLOPs）を超える理由を解説",
+        "content": "Hugging Faceは、LLMのファインチューニングジョブが理論上の演算性能（FLOPs）から予想されるよりも長期化する原因とボトルネックを詳細に解説した。トレーニングの高速化やコスト最適化を目指すエンジニアにとって必読の内容である。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-19",
+        "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Snapchat、Claude CodeやCursorを活用したARレンズ開発機能を導入",
+        "content": "Snapchatは、開発者がClaude CodeやCursorなどのAIアシスタントを使用して、自然言語の指示からARレンズをゼロから作成できる機能を導入した。ノーコード・ローコードによるAR開発の敷居を大きく引き下げる。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-19",
+        "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAI、Codexサンドボックスの安全性とローカル実行の仕組みを公開",
+        "content": "OpenAIは、CodexがmacOS、Linux、Windows上でファイルシステムとネットワークの制限を強制しながらローカル環境でコマンドを実行する仕組みを解説した。開発者はセキュアなサンドボックス環境下での安全な自動コード実行メカニズムを深く理解できる。",
+        "source": "OpenAI",
+        "published_at": "2026-11-19",
+        "url": "https://openai.com/index/inside-the-codex-sandbox",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google、AIによる脆弱性発見から攻撃までの自動化に警鐘",
+        "content": "Googleは、AIがシステムの脆弱性発見から実際の攻撃コード作成までを自動化している現状について仮想通貨企業などを標的に警告を発した。セキュリティ実務者にとって、高度化するAI脅威に対する防御体制の見直しが急務となっている。",
+        "source": "Google News",
+        "published_at": "2026-11-19",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE54cXlDaEZFMGZnUXJzaGdxRWNSSHJrTTBhRXVjTmlUX1Y2THpmYVpvSlZMS1FZNGN6ZkRvU0VVRUthbTg?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "OpenAI、モデルのトレーニングからデプロイまでのフロンティアAIリスク管理手法を解説",
+        "content": "OpenAIは、モデルのアライメント、サンドボックス、セーフガードのブロック、モニタリングを活用して、トレーニングからデプロイまでのフロンティアAIリスクを管理する手法を公開した。安全なAI開発と運用を目指す組織にとってベストプラクティスとなる。",
+        "source": "OpenAI",
+        "published_at": "2026-11-19",
+        "url": "https://openai.com/index/managing-frontier-ai-risk",
+        "category": "政策・安全"
+      },
+      {
+        "title": "米シティバンク、ユーザーのAIエージェント利用時のハッキング被害に免責方針",
+        "content": "主要金融機関であるシティバンクが個人の財務管理用AIエージェント利用に関するセキュリティリスクについて警告を発しました。ユーザーがAIエージェントに起因してハッキングや不正送金被害に遭った場合の責任分界点に関する議論を呼んでいます。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-19",
+        "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "ストリームハウスにおける時系列モデルの新しいフロンティア",
+        "content": "ストリームハウス環境における時系列予測モデルの新しい活用事例とアーキテクチャが提案されました。リアルタイムデータ処理と予測の統合により、エッジおよびストリーミングシステムの効率が向上します。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-19",
+        "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
+        "category": "モデル・研究"
+      }
+    ]
+  },
+  {
     "date": "2026-11-18",
     "daily_summary": "本日のAIニュースでは、OpenAIやGoogleによる新世代モデルの発表や実用的なAIエージェントの展開が加速する一方で、カリフォルニア州によるOpenAI提訴やGoogleが確認したAIによる自律的なサイバー攻撃プログラムの自動作成など、AIの安全性やセキュリティリスクに関する重大な課題も浮き彫りになりました。さらに、法務や金融などの専門分野へのAI特化が進むとともに、国家安全保障での活用やNvidiaの経営体制の行方など、技術革新とガバナンスの両面で大きな動きが見られた一日となりました。",
     "articles": [

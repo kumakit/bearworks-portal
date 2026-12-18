@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-19",
+    "daily_summary": "本日のAIニュースは、OpenAIによるリアルタイム動画対応の「GPT-Live-1.2」発表やミラ・ムラティ氏の新興企業によるリアルタイムモデルのプレビュー開始など、インタラクティブ性とリアルタイム性を極めたマルチモーダル技術の大きな進化が際立ちました。同時に、AnthropicによるAI生成の科学的発見を検証する巨額の助成金提供や、Microsoft Researchによる数学難問の解決など、AIが単なる対話ツールから科学・開発の高度な自律的パートナーへと移行する実用的なマイルストーンも多数示された一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAI、リアルタイム全二重動画対応の「GPT-Live-1.2」を発表",
+        "content": "OpenAIは、ChatGPTとAPI向けにリアルタイムの全二重ビデオ対話が可能な「GPT-Live-1.2」を発表した。ユーザーが共有する映像をリアルタイムで視覚的に認識しながら、音声で同時かつ自然に対話できる。",
+        "source": "OpenAI",
+        "published_at": "2026-12-19",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Anthropic、Claudeが生成した数万件の生物学の発見を検証するため最大1億ドルの助成金を提供",
+        "content": "Anthropicは、Claudeエージェントが生物学分野で生成した数万件の仮説・発見の実証を外部の科学者に依頼するため、最大1億ドルのグラント提供を発表した。AIによる自律的科学発見を現実世界の実験で検証する、AIサイエンスの大きなマイルストーンとなる取り組みである。",
+        "source": "The Verge",
+        "published_at": "2026-12-19",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "category": "事業・投資"
+      },
+      {
+        "title": "OpenAI、ChatGPTに導入された「Intelligent UI」の構築手法を技術解説",
+        "content": "OpenAIは、ChatGPTにおける新しいレスポンス形式、サーバーサイドコンパイラ、クライアントランタイム、プラットフォーム固有のレンダラーを活用した「Intelligent UI」の構築裏話を公開した。リッチで動的なUIをLLMの出力から効率的にレンダリングするモダンなアーキテクチャを示している。",
+        "source": "OpenAI",
+        "published_at": "2026-12-19",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging Face、Qwen4向け単一LoRAアダプター「Qwen4 harness adapters」を公開",
+        "content": "Hugging Faceは、あらゆる推論レベルで効率的なエージェントコーディングを実現するQwen4向けの最適化されたLoRAアダプターを発表した。開発現場で特定モデルのコーディング能力や推論効率をコスト効率よく引き上げるための実用的なアセットとなる。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-19",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Microsoft Research、ユニバーサル翻訳や31年来の数学難問解決など最新研究成果を発表",
+        "content": "Microsoft Researchは最新のフォーカスエディション#98を公開し、AI駆動のユニバーサル翻訳、長年の数学的難問の解決、コーディングエージェントの高速化を発表した。実務での開発効率向上や基盤技術の飛躍的な進化に直接寄与する重要な成果が詰まっている。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-19",
+        "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAI、AI研究における人間の監視体制とCodexの自律性を測定する手法を公表",
+        "content": "OpenAIは、AIエージェントが実験設計を行う際にCodexが下す決定と、研究者がそれをどの程度正確に特定できるかを測定する調査結果を公開した。AIの高度化に伴う安全な人間監視のあり方を実証的に示すものであり、エージェントの自律化が進む開発現場において重要な知見を提供する。",
+        "source": "OpenAI",
+        "published_at": "2026-12-19",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "category": "政策・安全"
+      },
+      {
+        "title": "GitHub、Copilot Fusionのモデル選択メカニズムやコスト最適化の疑問に回答",
+        "content": "GitHubはCopilot Dayのセッションで、Copilot Fusionがどのように適切なモデルを選択しているか、コードレビューのファインチューニングやコスト予測の維持に関する開発者の疑問に答えた。AIコーディングツールの裏側のアーキテクチャやコスト管理戦略を理解する上で非常に価値が高い。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-19",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "元OpenAIのミラ・ムラティ率いるThinking Machines、リアルタイムAIモデルの限定プレビューを開始",
+        "content": "ミラ・ムラティ氏が率いるThinking Machinesが、予告していたリアルタイムAIモデルの限定プレビュー版を公開した。業界の注目を集める新興企業による初の本格的なモデル展開となる。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-19",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "ノエトラ、国産AIモデルの開発前倒しを達成：フィジカルAI特化で国内普及へ",
+        "content": "ノエトラはフィジカルAIに特化した国産AIモデルの開発スケジュールの大幅な前倒し達成を発表した。国内の産業現場やロボティクス領域におけるAI実装を加速させる独自の動きとして注目される。",
+        "source": "Google News",
+        "published_at": "2026-12-19",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tWFBpT096aVJCYkJoLThQNHdFejF4ZVk4NTF6U2lDYllyZ2h0OFZFSG0zcHdMTnEwUVAzLXNGMWh3NUs5TERVcGhWR3FjWmdwRUhVMl9uMHVqaXpRMVdyVE12VDZPOFA4Ty0tNA?oc=5",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、NVIDIA Nemotron 3.5を活用したアラビア語ASRにおけるプロンプト言語の影響を解説",
+        "content": "Hugging Faceは、NVIDIA Nemotron 3.5 Transcribeを用いたアラビア語音声認識（ASR）において、プロンプト言語の選択が認識精度に与える影響を検証・解説した。多言語音声モデルを実運用するエンジニアにとって、プロンプト設計のベストプラクティスとなる知見である。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-19",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "category": "モデル・研究"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "daily_summary": "本日のAIニュースは、MicrosoftやGoogle、Hugging Faceなどによる効率化・専門特化型モデルや開発ツールの発表が相次ぐ一方で、最新フラッグシップモデルの能力が浮き彫りにするプライバシーリスクや、密輸GPUの遠隔無効化方針、さらにはプライベートメッセージングの未来に対する警鐘など、AIの急速な浸透に伴うセキュリティ、ガバナンス、地政学的リスクの重大化が浮き彫りになる一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-20",
         "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
         "category": "事業・投資"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "daily_summary": "本日のAIニュースでは、OpenAIによるチップ設計の自動化やHugging Faceの効率的なモデル公開など、開発プロセスやリソース最適化における技術的進歩が際立つ一方で、Googleが警鐘を鳴らすAIを活用したサイバー攻撃の自動化や、シティバンクが言及したAIエージェント利用時の責任分界点など、セキュリティとリスク管理に関する重大な課題も浮き彫りになりました。",
-    "articles": [
-      {
-        "title": "OpenAI、GPT-6 Astraを用いたAI支援チップ設計の進展を発表",
-        "content": "OpenAIの先進モデルを活用してJalapeñoシリコンの回路最適化およびRISC-Vコア設計の改善に成功しました。AIを活用した半導体設計プロセスの自動化と効率化において大きなマイルストーンとなります。",
-        "source": "OpenAI",
-        "published_at": "2026-11-19",
-        "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "180Bパラメータを32GB RAMで動かすMoE推論の限界突破手法",
-        "content": "Transformersライブラリを用いて、巨大な180Bパラメータの混合専門家（MoE）モデルをわずか32GBのRAMで効率的に推論させる手法が解説されました。リソースが限られた環境でも超大型モデルの運用を可能にする実用的なアプローチです。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-19",
-        "url": "https://huggingface.co/blog/moe-expert-streaming",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、ポストトレーニング効率のフロンティアを押し上げる「DaisyRose-27B」公開",
-        "content": "Hugging Faceは、ポストトレーニングの効率を極限まで高めた27Bモデル「DaisyRose-27B」を発表した。オープンソースモデルの事前学習・微調整コスト削減の新たな選択肢として注目される。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-19",
-        "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、ファインチューニングの実行時間が理論値（FLOPs）を超える理由を解説",
-        "content": "Hugging Faceは、LLMのファインチューニングジョブが理論上の演算性能（FLOPs）から予想されるよりも長期化する原因とボトルネックを詳細に解説した。トレーニングの高速化やコスト最適化を目指すエンジニアにとって必読の内容である。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-19",
-        "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Snapchat、Claude CodeやCursorを活用したARレンズ開発機能を導入",
-        "content": "Snapchatは、開発者がClaude CodeやCursorなどのAIアシスタントを使用して、自然言語の指示からARレンズをゼロから作成できる機能を導入した。ノーコード・ローコードによるAR開発の敷居を大きく引き下げる。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-19",
-        "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、Codexサンドボックスの安全性とローカル実行の仕組みを公開",
-        "content": "OpenAIは、CodexがmacOS、Linux、Windows上でファイルシステムとネットワークの制限を強制しながらローカル環境でコマンドを実行する仕組みを解説した。開発者はセキュアなサンドボックス環境下での安全な自動コード実行メカニズムを深く理解できる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-19",
-        "url": "https://openai.com/index/inside-the-codex-sandbox",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Google、AIによる脆弱性発見から攻撃までの自動化に警鐘",
-        "content": "Googleは、AIがシステムの脆弱性発見から実際の攻撃コード作成までを自動化している現状について仮想通貨企業などを標的に警告を発した。セキュリティ実務者にとって、高度化するAI脅威に対する防御体制の見直しが急務となっている。",
-        "source": "Google News",
-        "published_at": "2026-11-19",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE54cXlDaEZFMGZnUXJzaGdxRWNSSHJrTTBhRXVjTmlUX1Y2THpmYVpvSlZMS1FZNGN6ZkRvU0VVRUthbTg?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "OpenAI、モデルのトレーニングからデプロイまでのフロンティアAIリスク管理手法を解説",
-        "content": "OpenAIは、モデルのアライメント、サンドボックス、セーフガードのブロック、モニタリングを活用して、トレーニングからデプロイまでのフロンティアAIリスクを管理する手法を公開した。安全なAI開発と運用を目指す組織にとってベストプラクティスとなる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-19",
-        "url": "https://openai.com/index/managing-frontier-ai-risk",
-        "category": "政策・安全"
-      },
-      {
-        "title": "米シティバンク、ユーザーのAIエージェント利用時のハッキング被害に免責方針",
-        "content": "主要金融機関であるシティバンクが個人の財務管理用AIエージェント利用に関するセキュリティリスクについて警告を発しました。ユーザーがAIエージェントに起因してハッキングや不正送金被害に遭った場合の責任分界点に関する議論を呼んでいます。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-19",
-        "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "ストリームハウスにおける時系列モデルの新しいフロンティア",
-        "content": "ストリームハウス環境における時系列予測モデルの新しい活用事例とアーキテクチャが提案されました。リアルタイムデータ処理と予測の統合により、エッジおよびストリーミングシステムの効率が向上します。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-19",
-        "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-        "category": "モデル・研究"
       }
     ]
   }
