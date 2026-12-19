@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-20",
+    "daily_summary": "本日のAIニュースは、OpenAIやGoogleによる専用チップを活用した推論高速化や次世代モデル・エージェント機能の発表、開発・マーケティング業務における効率化と自動化の進展が目立つ一方で、インフラ導入における現場の混乱や、1アカウント月90万円に達するコスト急増と利用制限の動きなど、実運用における費用対効果やガバナンスの課題が浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "OpenAI、Etchedチップを活用して推論速度を大幅加速",
+        "content": "OpenAIはEtched専用チップ上でモデルの推論を高速化し、わずか28時間でKimi-K3カーネルを構築・最適化して理論性能の97%に到達させました。専用ハードウェアを活用した推論最適化の大きなマイルストーンとなります。",
+        "source": "OpenAI",
+        "published_at": "2026-12-20",
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "OpenAIがコードレビュー効率化の新型モデル性能を発表",
+        "content": "GPT-5.6がコードレビュー速度を1.5倍に高めつつトークン消費を50%削減し、さらにGPT-6がバグ発見の修正率を20%向上させたと発表された。開発ワークフローの生産性を大幅に押し上げる性能向上を示す。",
+        "source": "OpenAI",
+        "published_at": "2026-12-20",
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、自己蒸留による協調学習「SmolSwarm」を発表",
+        "content": "Hugging Faceが自己蒸留を通じてモデル間の協調学習を行う新手法「SmolSwarm」を公開した。マルチエージェントシステムの学習効率化に向けた新しいアプローチを提供する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-20",
+        "url": "https://huggingface.co/blog/smolswarm",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Googleの2026年振り返りと次世代研究ブレイクスルー",
+        "content": "Googleが2026年の研究成果を総括し、エージェント時代に向けたGemini NeonやGemma 4などの次世代モデル開発のビジョンを発表した。今後のAIモデルの進化方向を俯瞰できる重要な総括記事である。",
+        "source": "Google AI",
+        "published_at": "2026-12-20",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAIの新マーケティングプラグインによるキャンペーン自動化",
+        "content": "ChatGPTの新しいマーケティングプラグインを活用し、顧客リサーチからキャンペーンブリーフ、広告、動画までをワンストップで自動化する手法が紹介された。マーケティング業務におけるAIの活用範囲を大きく広げる。",
+        "source": "OpenAI",
+        "published_at": "2026-12-20",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google Flowに、より実用的なクリエイティブエージェント機能を追加",
+        "content": "Google Flowのローンチ映像にて、より高度で実用的なクリエイティブエージェント機能が公開されました。生成AIを用いた制作ワークフローの自動化と効率化を加速させるアップデートです。",
+        "source": "Google AI",
+        "published_at": "2026-12-20",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "FAA内部告発：慌ただしいAI導入が航空管制を混乱に",
+        "content": "米連邦航空局（FAA）の管制官が、AIツール「SMART」の拙速な導入により現場が混乱していると告発した。重要インフラにおけるAI実運用のリスクとガバナンスの課題を浮き彫りにしている。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-20",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "GitHub Copilotの効果を高める評価（Evals）の活用法",
+        "content": "GitHubが日常のスキルを向上させるためのステップバイステップガイドとして、評価（evals）を活用してGitHub Copilotをより効果的に使う方法を解説した。開発者のAI活用効率を最適化する実践的ノウハウである。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-20",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "企業のAIコストが急増、1アカウント月90万円に達するケースも",
+        "content": "企業におけるAI導入・運用コストが増大しており、1アカウントあたり月額90万円に達するケースが出ていると報じられました。実務におけるAI導入の費用対効果や予算計画を見直す際の重要な警鐘となります。",
+        "source": "Google News",
+        "published_at": "2026-12-20",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CUWJ1RjE3dVRNM0lnWXplUV9yMmpQSV9rUmdSQXR5dzBoSnRlZklta0ZoanpCcnFTb1V6RXIwdFZ0bnZUSVM4N3MwTQ?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "企業のAIコスト増大、月90万円超や利用制限の動きも",
+        "content": "企業の生成AI利用におけるコスト増大が経営課題となり、月額90万円に達するケースや利用制限に乗り出す動きが出ていることが報じられた。実運用におけるコスト最適化の重要性を示唆している。",
+        "source": "Google News",
+        "published_at": "2026-12-20",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFT2N6VEJrZUxOeVhDWkpfdXo5TFplVERUYVlTNWJGN043aG5JZjhSbFhEM01taVNOQktHZ2kzUHVaYXZ0WnVKUlozUGZ3b3dfTVdrRlBkV3haR0JlVkxYRVZFYW9NdTQ2V3JES3JOQlI4TnhVUlRILTJ3WUwwYjQ?oc=5",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "daily_summary": "本日のAIニュースは、OpenAIによるリアルタイム動画対応の「GPT-Live-1.2」発表やミラ・ムラティ氏の新興企業によるリアルタイムモデルのプレビュー開始など、インタラクティブ性とリアルタイム性を極めたマルチモーダル技術の大きな進化が際立ちました。同時に、AnthropicによるAI生成の科学的発見を検証する巨額の助成金提供や、Microsoft Researchによる数学難問の解決など、AIが単なる対話ツールから科学・開発の高度な自律的パートナーへと移行する実用的なマイルストーンも多数示された一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-21",
         "url": "https://openai.com/index/combatting-adversarial-distillation",
         "category": "モデル・研究"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "daily_summary": "本日のAIニュースでは、OpenAIによるコーディングエージェントを活用した研究加速や、GoogleによるMac向け自律操作機能および検索へのAIサイドバー常設など、AIエージェントの実用化と日常への統合が大きく前進しました。また、Anthropicのナスダック上場という歴史的な資金調達の一方で、Metaの「Muse」に見られたプライバシー露呈の不具合は、高度化するエージェント開発における安全性やコンテキスト管理の重要性を改めて浮き彫りにしています。",
-    "articles": [
-      {
-        "title": "OpenAIが明かすコーディングエージェントによるAI研究の加速",
-        "content": "OpenAIがコーディングエージェントによるAI研究の加速効果や性能のばらつき、再帰的自己改善への示唆について測定・分析結果を公開した。次世代AI開発のフロンティアにおける重要な実証データを提供する。",
-        "source": "OpenAI",
-        "published_at": "2026-11-20",
-        "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Google、Macのファイル整理やフォーム入力を自律実行するAIエージェント機能をGeminiに追加",
-        "content": "GoogleはGeminiの最新アップデートにより、Mac上でファイル整理やフォーム入力、複数ステップのワークフローを自動実行するAIエージェント機能を導入した。OSレベルでのAIエージェントの実用化が大きく前進していることを示している。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-20",
-        "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "GoogleのMac用GeminiアプリにPC操作機能が追加",
-        "content": "GoogleがmacOS向けGeminiアプリにパソコンの自動操作機能（Computer Use）を導入し、ローカルファイルやデスクトップアプリを横断したマルチステップ作業の自動化が可能になった。開発者やナレッジワーカーの日々の定型業務やワークフローを強力に効率化する。",
-        "source": "The Verge",
-        "published_at": "2026-11-20",
-        "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、Codex自動化ワークフロー「Performance Factory」によるChatGPT高速化の仕組みを公開",
-        "content": "OpenAIは、ChatGPTの高速な応答速度を維持するため、Codexを活用してパフォーマンスのボトルネックを自動検出・修正する社内システム「Performance Factory」を構築した。開発現場におけるAI駆動型の継続的パフォーマンス改善の先進事例として参考になる。",
-        "source": "OpenAI",
-        "published_at": "2026-11-20",
-        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Hugging Face、40以上の言語に対応する軽量オープン音声モデル「Rumble-2-Flash（0.5B）」を公開",
-        "content": "Hugging Faceは、パラメータ数0.5Bという超軽量ながら40以上の言語に対応するオープンな音声モデル「Rumble-2-Flash」をリリースした。エッジデバイスやローカル環境での音声認識・処理システムの構築に大きな利点をもたらす。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-20",
-        "url": "https://huggingface.co/blog/rumble-2-flash",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Anthropicがウォール街に上場、ナスダックで取引開始",
-        "content": "Anthropicがナスダック（ティッカー: ANT）への上場を果たし、初値111.50ドル、時価総額約1.5兆円規模で取引が開始された。主要AI企業による歴史的な大型上場として業界の資金調達構造に大きな影響を与える。",
-        "source": "The Verge",
-        "published_at": "2026-11-20",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Google、Gemini APIに外部ツールを効率的に取得・活用する「Tool Retrieval」機能を追加",
-        "content": "GoogleはGemini API向けに、大量のツール群から適切なものを動的に取得して利用する「Tool Retrieval」機能を発表した。多数の関数やツールを扱う複雑なAIエージェント開発のスケーラビリティ向上に寄与する。",
-        "source": "Google AI",
-        "published_at": "2026-11-20",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "MetaのAIエージェント「Muse」、会話の混同や他人のプライベートデータ露呈の不具合が判明",
-        "content": "MetaのAIエージェント「Muse」のテストにおいて、ユーザーが要求していない育児相談や他人の銀行口座残高などのプライベートデータが混信する不具合が報告された。エージェント開発におけるコンテキスト管理やプライバシー保護の難しさを浮き彫りにしている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-20",
-        "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Meta、AIエージェント専用の画面付き専用デバイス「Muse Charm」を300ドルで12月発売か",
-        "content": "MetaはAIエージェント「Muse」と対話できる専用スクリーン付きの小型端末「Muse Charm」を300ドルで12月のホリデーシーズンに向けて投入する計画であることが報じられた。コンシューマー向けハードウェアにおける新たなAIインターフェースの展開として注目される。",
-        "source": "The Verge",
-        "published_at": "2026-11-20",
-        "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Google、検索ホームページ上に折りたたみ可能なAIチャットサイドバーを常設へ",
-        "content": "Googleは検索サービスのホームページをアップデートし、クリックで展開できるAIチャット用のサイドバーを統合した。ユーザーが検索からシームレスにAIとの対話を継続できるインターフェースの大きな変更となる。",
-        "source": "The Verge",
-        "published_at": "2026-11-20",
-        "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-        "category": "事業・投資"
       }
     ]
   }
