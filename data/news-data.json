@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-21",
+    "daily_summary": "本日のAIニュースは、OpenAIによる数学の難問解決や音声制御機能のWindows展開といった技術的進展をはじめ、JCBとGoogleによるAIショッピング機能の開発など実用化への動きが加速する一方、生成AI悪用の詐欺サイト急増という新たな脅威が浮き彫りになりました。さらに、米国の半導体輸出規制法案の可決や中国主導の新組織発足といった国際的なガバナンスおよび覇権争いの動きも活発化しており、AI技術が科学・産業・安全保障のあらゆる分野で急速に影響力を拡大している一日と言えます。",
+    "articles": [
+      {
+        "title": "OpenAI、数学の難問「ミレニアム懸賞問題」の一つを解決か",
+        "content": "OpenAIが世界中の数学者を長年悩ませてきた数学の難問の一つをAIによって解決したと主張している。検証されれば、AIが科学・数学のフロンティアを切り拓く歴史的なブレイクスルーとなる。",
+        "source": "The Verge",
+        "published_at": "2026-12-21",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAIの音声制御AI「Skydive」、Windows版アプリにも展開へ",
+        "content": "OpenAIがmacOS向けに発表したばかりの高速デスクトップ操作・音声制御機能「Skydive」を、Windows版ChatGPTデスクトップアプリにも拡大すると発表した。さらに、より安価なプランのユーザーにも一時的にアクセスを解放し、高度なエージェント機能の普及を急加速させている。",
+        "source": "The Verge",
+        "published_at": "2026-12-21",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "JCBとGoogle、商品選びから決済まで一任する「AIショッピング」開発へ",
+        "content": "JCBがGoogleと提携し、ユーザーの好みに合わせた商品選びから決済処理までをAIが一貫して代行する「AIショッピング」機能の開発に乗り出した。ECの購買体験を根底から変える可能性があり、決済事業者とAIプラットフォーマーの協業モデルとして実務的に重要である。",
+        "source": "Google News",
+        "published_at": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5icGxwRUdyQXhVRC0xOV94NjZybzlkM1U4VDBkUXhnUEtpV3dGRk5PY3B1M0Y0WXNKTzhjY0NWRUtoT2ZFNC1GQkMzN0xBamhLMzliQ3FfWWJlemVYYmNNbmtFcnUySVNGRkdBbw?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "AI評価エコシステムの現状とオープン性をマッピング",
+        "content": "AIの評価手法における専門性、アクセス性、オープン性のエコシステムを整理した分析レポートが公開された。モデル性能の客観的な評価基準を策定する上で重要な指針を提供する。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-21",
+        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "GitHub Code ScanningへのカスタムCodeQLクエリ追加方法",
+        "content": "GitHubのCode Scanningにおいて、アドバンスドセットアップでカスタムCodeQLクエリを設定する方法が解説された。開発チーム固有の脆弱性検出ルールをコード解析に組み込むことが可能になる。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-21",
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google AI調査：科学者が実際の研究現場でAIをどう活用しているか",
+        "content": "Googleの新データに基づき、実際の科学研究の現場でAIがどのように利用されているかの初期インサイトが公開された。アカデミアや研究開発におけるAI活用のリアルな動向と実用性が示されている。",
+        "source": "Google AI",
+        "published_at": "2026-12-21",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "生成AIを悪用した偽ショッピングサイト誘導、8月までで6千件超",
+        "content": "生成AI技術によって巧妙に作成された偽ショッピングサイトへ検索ユーザーを誘導する手口が急増し、8月までに6千件を超える被害が確認された。検索結果の汚染やサイバーセキュリティ上の新たな脅威に対する警戒と、プラットフォーム側の対策強化の必要性を浮き彫りにしている。",
+        "source": "Google News",
+        "published_at": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2YlV6VE5MZVlmYWlOMlA3bE9vUnpobUN4NnpVYVZpdlBvN1pGQ1ZvM1luTDlDMEE4ZENIMm9NanhpMGw5T19QWEtJanhYaE1lSVhHQko3RmstdWlmQ2tnRXY3ZkxfU2d3TDJadTR6T0Znemh5WGc?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "米上院、新たな半導体輸出規制法案を可決",
+        "content": "米上院がAI関連技術を含む半導体の新たな輸出規制法案を可決し、下院での審議を残すのみとなった。地政学的リスクとサプライチェーン戦略において業界全体に重大な影響を与える動向である。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-21",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "中国主導の「世界AI協力機構」が運用開始",
+        "content": "中国主導による「世界AI協力機構」が正式に発足し、王毅外相が安全確保のためのルール作りを呼びかけた。国際的なAIガバナンスと覇権争いの新たな枠組みとして注目される。",
+        "source": "Google News",
+        "published_at": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1QmlRc0x1ZXJVS3lBQm9rS241YlZ3alYzTC01ZF9iV2g4RFNWZFk1ZGpGTUV1RzFnVHVnRlRSTXZFQWtBWWxfRjkwM0pVcUt5?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Anthropicの安全制限は競合潰し？厳格なポリシーの裏側",
+        "content": "AnthropicがAI研究やモデル利用において厳しい安全制限を課している背景について、真の安全性追求か、あるいは競合他社をけん制するための戦略かという議論が浮上している。AI開発における倫理ガバナンスと商業競争のバランスに関する業界の複雑な内幕を映し出している。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-21",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "daily_summary": "本日のAIニュースは、OpenAIやGoogleによる専用チップを活用した推論高速化や次世代モデル・エージェント機能の発表、開発・マーケティング業務における効率化と自動化の進展が目立つ一方で、インフラ導入における現場の混乱や、1アカウント月90万円に達するコスト急増と利用制限の動きなど、実運用における費用対効果やガバナンスの課題が浮き彫りになる一日となりました。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-22",
         "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
         "category": "インフラ・半導体"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "daily_summary": "本日のAIニュースでは、AIと人間による数学の難問「リーマン予想」の解決主張という歴史的な科学的ブレイクスルーをはじめ、次世代モデルや新ベンチマークの発表、創薬や財務リサーチにおける実務適用の進展が報じられました。一方で、AIエージェントの台頭に伴うSignalのセキュリティ対策や、米国外のデータセンター建設に対する関税方針、Nvidiaの中国向けチップ販売停止など、地政学的リスクやプライバシーを巡る新たな課題も浮き彫りになっています。",
-    "articles": [
-      {
-        "title": "AIが167年の難問「リーマン予想」の解決を主張、人間の解答も登場",
-        "content": "最新のAI駆動型システムが数学の難問「リーマン予想」の解決策を導き出し、さらにそれに対抗する人間の解答も現れた。数学界に大きな衝撃を与えており、科学分野におけるAIのブレイクスルーを示す。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-21",
-        "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Anthropicの数学者、Claudeの支援でリーマン予想の証明を主張",
-        "content": "Anthropicの数学者レヴェント・アルポゲが、Claudeの支援を受けて数学の難問「リーマン予想」の証明に成功したと主張した。検証されれば、科学研究におけるAIの歴史的な成果となる。",
-        "source": "The Verge",
-        "published_at": "2026-11-21",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、ローカル環境向け「Inkling 2 Mini」を発表",
-        "content": "Hugging Faceは、ローカル環境で最先端のパフォーマンスを発揮する小型モデル「Inkling 2 Mini」を公開した。エッジやローカル環境でのAI開発・運用を効率化する選択肢として期待される。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-21",
-        "url": "https://huggingface.co/blog/inkling2mini",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hebbia、財務リサーチで「GPT-6 Astra」の性能向上を確認",
-        "content": "Hebbiaは事前リリース版の「GPT-6 Astra」を財務リサーチ業務でテストし、情報源の網羅性や引用の正確性において大幅な改善を確認した。次世代モデルの実務適用における具体的な進化を示している。",
-        "source": "OpenAI",
-        "published_at": "2026-11-21",
-        "url": "https://openai.com/business/customer-stories/hebbia",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Nvidia、ジェンスン・フアン氏辞任騒動の最中で中国向けH200チップの販売停止を発表",
-        "content": "NvidiaがCEO交代の混乱や好調な決算を発表する中、中国市場向けH200チップの販売停止を正式に決定した。半導体市場や地政学的リスクにおける重大なサプライチェーンの転換点となる。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-21",
-        "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "Signal、AIエージェントによる画面読み取りを防ぐためスクリーンショット制限を導入",
-        "content": "メッセージングアプリのSignalが、OS組み込みのAIエージェントによる機密情報の自動読み取りを阻止するためスクリーンショット制限を実装した。プライバシー保護とAIエージェントの台頭による新たなセキュリティ課題を浮き彫りにする。",
-        "source": "The Verge",
-        "published_at": "2026-11-21",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Hugging Face、モデル適合性を高める「ハーネスアダプター」を導入",
-        "content": "Hugging Faceは、お気に入りのモデルを任意の評価・実行ハーネスに適合させ、パフォーマンスとコストを最適化する「ハーネスアダプター」を発表した。LLMの評価・運用コスト削減に貢献する実用ツールである。",
-        "source": "Hugging Face",
-        "published_at": "2026-11-21",
-        "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、新ベンチマーク「MedChemBench」で創薬支援能力を評価",
-        "content": "OpenAIは、AIモデルの分子構造解釈、実験根拠に基づく推論、創薬初期段階の化合物選択能力を評価する新しいベンチマーク「MedChemBench」を発表した。ライフサイエンス分野へのAI適用の精度向上に寄与する。",
-        "source": "OpenAI",
-        "published_at": "2026-11-21",
-        "url": "https://openai.com/index/introducing-medchembench",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "トランプ米大統領、米国外でのAIデータセンター建設に巨額の関税を警告",
-        "content": "ドナルド・トランプ米大統領は、米国外にAIデータセンターを建設する企業に対して巨額の関税を課す方針を示した。インフラ投資の地政学的動向やAI半導体・データセンター戦略に大きな影響を与える。",
-        "source": "The Verge",
-        "published_at": "2026-11-21",
-        "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-        "category": "政策・安全"
-      },
-      {
-        "title": "OpenAIが明かす敵対的蒸留への多層防御アプローチ",
-        "content": "OpenAIは、モデルの能力抽出や不正なデータ抽出を防ぐため、モデル訓練、セーフガード、検出、強制執行を組み合わせた多層的な防御手法を発表した。AIモデルのセキュリティと知財保護を強化する実務的なアプローチとして重要である。",
-        "source": "OpenAI",
-        "published_at": "2026-11-21",
-        "url": "https://openai.com/index/combatting-adversarial-distillation",
-        "category": "モデル・研究"
       }
     ]
   }

@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-21",
+    "daily_summary": "本日のAIニュースでは、AIと人間による数学の難問「リーマン予想」の解決主張という歴史的な科学的ブレイクスルーをはじめ、次世代モデルや新ベンチマークの発表、創薬や財務リサーチにおける実務適用の進展が報じられました。一方で、AIエージェントの台頭に伴うSignalのセキュリティ対策や、米国外のデータセンター建設に対する関税方針、Nvidiaの中国向けチップ販売停止など、地政学的リスクやプライバシーを巡る新たな課題も浮き彫りになっています。",
+    "articles": [
+      {
+        "title": "AIが167年の難問「リーマン予想」の解決を主張、人間の解答も登場",
+        "content": "最新のAI駆動型システムが数学の難問「リーマン予想」の解決策を導き出し、さらにそれに対抗する人間の解答も現れた。数学界に大きな衝撃を与えており、科学分野におけるAIのブレイクスルーを示す。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-21",
+        "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Anthropicの数学者、Claudeの支援でリーマン予想の証明を主張",
+        "content": "Anthropicの数学者レヴェント・アルポゲが、Claudeの支援を受けて数学の難問「リーマン予想」の証明に成功したと主張した。検証されれば、科学研究におけるAIの歴史的な成果となる。",
+        "source": "The Verge",
+        "published_at": "2026-11-21",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、ローカル環境向け「Inkling 2 Mini」を発表",
+        "content": "Hugging Faceは、ローカル環境で最先端のパフォーマンスを発揮する小型モデル「Inkling 2 Mini」を公開した。エッジやローカル環境でのAI開発・運用を効率化する選択肢として期待される。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-21",
+        "url": "https://huggingface.co/blog/inkling2mini",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hebbia、財務リサーチで「GPT-6 Astra」の性能向上を確認",
+        "content": "Hebbiaは事前リリース版の「GPT-6 Astra」を財務リサーチ業務でテストし、情報源の網羅性や引用の正確性において大幅な改善を確認した。次世代モデルの実務適用における具体的な進化を示している。",
+        "source": "OpenAI",
+        "published_at": "2026-11-21",
+        "url": "https://openai.com/business/customer-stories/hebbia",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Nvidia、ジェンスン・フアン氏辞任騒動の最中で中国向けH200チップの販売停止を発表",
+        "content": "NvidiaがCEO交代の混乱や好調な決算を発表する中、中国市場向けH200チップの販売停止を正式に決定した。半導体市場や地政学的リスクにおける重大なサプライチェーンの転換点となる。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-21",
+        "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Signal、AIエージェントによる画面読み取りを防ぐためスクリーンショット制限を導入",
+        "content": "メッセージングアプリのSignalが、OS組み込みのAIエージェントによる機密情報の自動読み取りを阻止するためスクリーンショット制限を実装した。プライバシー保護とAIエージェントの台頭による新たなセキュリティ課題を浮き彫りにする。",
+        "source": "The Verge",
+        "published_at": "2026-11-21",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Hugging Face、モデル適合性を高める「ハーネスアダプター」を導入",
+        "content": "Hugging Faceは、お気に入りのモデルを任意の評価・実行ハーネスに適合させ、パフォーマンスとコストを最適化する「ハーネスアダプター」を発表した。LLMの評価・運用コスト削減に貢献する実用ツールである。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-21",
+        "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAI、新ベンチマーク「MedChemBench」で創薬支援能力を評価",
+        "content": "OpenAIは、AIモデルの分子構造解釈、実験根拠に基づく推論、創薬初期段階の化合物選択能力を評価する新しいベンチマーク「MedChemBench」を発表した。ライフサイエンス分野へのAI適用の精度向上に寄与する。",
+        "source": "OpenAI",
+        "published_at": "2026-11-21",
+        "url": "https://openai.com/index/introducing-medchembench",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "トランプ米大統領、米国外でのAIデータセンター建設に巨額の関税を警告",
+        "content": "ドナルド・トランプ米大統領は、米国外にAIデータセンターを建設する企業に対して巨額の関税を課す方針を示した。インフラ投資の地政学的動向やAI半導体・データセンター戦略に大きな影響を与える。",
+        "source": "The Verge",
+        "published_at": "2026-11-21",
+        "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
+        "category": "政策・安全"
+      },
+      {
+        "title": "OpenAIが明かす敵対的蒸留への多層防御アプローチ",
+        "content": "OpenAIは、モデルの能力抽出や不正なデータ抽出を防ぐため、モデル訓練、セーフガード、検出、強制執行を組み合わせた多層的な防御手法を発表した。AIモデルのセキュリティと知財保護を強化する実務的なアプローチとして重要である。",
+        "source": "OpenAI",
+        "published_at": "2026-11-21",
+        "url": "https://openai.com/index/combatting-adversarial-distillation",
+        "category": "モデル・研究"
+      }
+    ]
+  },
+  {
     "date": "2026-11-20",
     "daily_summary": "本日のAIニュースでは、OpenAIによるコーディングエージェントを活用した研究加速や、GoogleによるMac向け自律操作機能および検索へのAIサイドバー常設など、AIエージェントの実用化と日常への統合が大きく前進しました。また、Anthropicのナスダック上場という歴史的な資金調達の一方で、Metaの「Muse」に見られたプライバシー露呈の不具合は、高度化するエージェント開発における安全性やコンテキスト管理の重要性を改めて浮き彫りにしています。",
     "articles": [
