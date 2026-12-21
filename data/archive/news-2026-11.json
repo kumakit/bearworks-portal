@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-22",
+    "daily_summary": "本日のAIニュースでは、数学界における「リーマン予想」のAI共同証明をめぐる検証の動きや、Appleによる独自AIエージェント開発に向けた人材採用など、学術・産業界の大きなブレイクスルーが注目を集めました。また、OpenAIによる開発者向けセキュリティツールの相次ぐ発表や、俳優のデジタル顔売却に伴う倫理・雇用面の波紋、さらに医療分野での活用から宇宙データセンター構想、核融合ベンチャーへの出資に至るまで、AI技術の社会実装と応用領域が急速に多様化・深化していることが示されています。",
+    "articles": [
+      {
+        "title": "AIによるリーマン予想の「証明」か、数学界で続く精査",
+        "content": "AIが難問である「リーマン予想」を証明したとする情報が流れ、数学者自身も驚きを示すなど専門家の間で精査が進められている。これが事実であれば数学および暗号理論における歴史的ブレイクスルーとなるが、現在は真偽の確認が続けられている段階である。",
+        "source": "Google News",
+        "published_at": "2026-11-22",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DRDFOMjk2NHlWYXVUYVFaR0JaNVhvbE1aUW9wYVo0X3NITHhoMUhqVkJZaVhma29nVHRmNlV3U0w5NmR0U2NLM09mRmtRbVll?oc=5",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "アンソロピックの数学者がリーマン予想をAIと共同証明か、歴史的成果に迫る報道",
+        "content": "米アンソロピックの数学者がAIと共同で数学の難問「リーマン予想」の証明に取り組んだと朝日新聞が報じた。もし正しければ数学史に残る歴史的成果となり、科学分野におけるAIのブレイクスルーを示す重要なトピックとなる。",
+        "source": "Google News",
+        "published_at": "2026-11-22",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GYkpCb2VGS0E1VGI3ajdKeHRza1BHUjcxV25FZFQ2QTQ1a2hZam1jSGk3bVd2SUt6SG9ZVVBDZ2FPSk1wM3ZIYWkzaF9PMjhQZVR6YUwybmpMQkow?oc=5",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAI、コードセキュリティを強化する「Codex Security Plugin」のデモを公開",
+        "content": "OpenAIは、プルリクエストのワークフロー内で脆弱性やコード品質のチェックを行う「Codex Security Plugin」のデモ映像を公開した。開発現場におけるセキュリティ監査の自動化を促進し、コードレビューの手間を大幅に軽減するツールとして期待される。",
+        "source": "OpenAI",
+        "published_at": "2026-11-22",
+        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAI、監視付きセキュリティ調査向けリファレンスアーキテクチャ「Daybreak Red」を公開",
+        "content": "OpenAIは安全制御やセットアップ、監視機能を含む監視付きセキュリティ調査のためのリファレンスアーキテクチャ「Daybreak Red」を公開した。実務におけるセキュアなAI運用の設計手法を提供する。",
+        "source": "OpenAI",
+        "published_at": "2026-11-22",
+        "url": "https://openai.com/business/learn/deploying-daybreak-red",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "俳優の「顔」をAI動画スタートアップに売却、ハリウッドの未来に波紋",
+        "content": "ある俳優が自身の顔のライセンスをマイクロドラマ向けAIスタートアップに売却した事例が紹介され、中国で流行中のトレンドがハリウッドに波紋を広げている。デジタルアバターの商用利用が加速する一方で、著作権や俳優の雇用に関する長期的影響が懸念されている。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-22",
+        "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Apple、独自AIエージェント開発へ向けてエンジニアリング人材の採用を開始",
+        "content": "Bloombergの報道によると、AppleがWeb閲覧や複数アプリ間の連携、コード記述を自律的にこなす独自のAIエージェント開発のため、リードエンジニアの採用に乗り出した。Appleの本格的なエージェント市場への参入を示す動きとして重要である。",
+        "source": "The Verge",
+        "published_at": "2026-11-22",
+        "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Microsoft Researchらが語る「AIが医療にもたらす健康的未来」",
+        "content": "Microsoft Researchの幹部や著名医学者らが集結し、医療分野におけるAIの可能性と実現へのアプローチについて議論した。診断精度の向上や創薬プロセスの効率化など、ヘルスケア領域におけるAI実活用のロードマップを示唆している。",
+        "source": "Microsoft Research",
+        "published_at": "2026-11-22",
+        "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAI、「Daybreak Blue」のセットアップと導入ガイドを公開",
+        "content": "OpenAIの新プロジェクト「Daybreak Blue」のオンボーディングプロセスに関するウォークスルー動画が公開された。初期設定の手順や導入時の具体的な体験が示され、新機能の利用開始をスムーズにするためのガイドとなっている。",
+        "source": "OpenAI",
+        "published_at": "2026-11-22",
+        "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Spotify創業者ダニエル・エク、AI研究者による核融合ベンチャー「Europa Fusion」に出資",
+        "content": "Spotify創業者のダニエル・エクが、AI研究者が設立した核融合ベンチャー「Europa Fusion」への出資を明らかにした。AIとハードウェア技術の融合による次世代エネルギー開発の動向として注目される。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-22",
+        "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "宇宙空間のチップデータセンター、過酷な環境と資金調達の課題",
+        "content": "宇宙空間でのデータセンター運用において、過酷な宇宙環境にチップが耐えうるかという技術的課題に加え、宇宙に資産を打ち上げる際の担保としての資金調達の難しさが議論されている。宇宙AIインフラの未来を考えるうえでの独自の視点を提供する。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-22",
+        "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
+        "category": "インフラ・半導体"
+      }
+    ]
+  },
+  {
     "date": "2026-11-21",
     "daily_summary": "本日のAIニュースでは、AIと人間による数学の難問「リーマン予想」の解決主張という歴史的な科学的ブレイクスルーをはじめ、次世代モデルや新ベンチマークの発表、創薬や財務リサーチにおける実務適用の進展が報じられました。一方で、AIエージェントの台頭に伴うSignalのセキュリティ対策や、米国外のデータセンター建設に対する関税方針、Nvidiaの中国向けチップ販売停止など、地政学的リスクやプライバシーを巡る新たな課題も浮き彫りになっています。",
     "articles": [

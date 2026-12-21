@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-22",
+    "daily_summary": "本日のAIニュースは、OpenAIによる物理学の難問解決やサイバーセキュリティ・ゲーム開発特化型モデルの発表など、科学や実務におけるAIの応用範囲の拡大が目立ちました。また、Anthropicの新モデル登場やHugging Faceによるエッジデバイス向け高速化、エージェントのショッピング連携といった実用化の進展が見られる一方で、Google DeepMindのトップ研究者が安全性への懸念から辞任するなど、急速な開発ペースに伴うガバナンスや倫理面での課題も浮き彫りとなった一日でした。",
+    "articles": [
+      {
+        "title": "OpenAIの「GPT-Ada」、物理学の長年の難問解決を支援",
+        "content": "OpenAIのGPT-Adaが宇宙の加速膨張のモデリングや標準模型のリアルタイムシミュレーションに貢献したことがプレプリントで報告された。AIが科学的発見の強力なパートナーになる実例を示している。",
+        "source": "OpenAI",
+        "published_at": "2026-12-22",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAI、バイナリ解析と脆弱性研究向けの最新モデル「GPT-6.2 Cyber」を発表",
+        "content": "OpenAIはサイバーセキュリティとバイナリ逆解析に特化した新モデル「GPT-6.2 Cyber」をDaybreak Redを通じて早期アクセス提供開始しました。脆弱性研究の高度化や自動化において実務的なインパクトが非常に高い発表です。",
+        "source": "OpenAI",
+        "published_at": "2026-12-22",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Anthropic、「Claude Opus 5.6」および「Sonnet 5.6」を発表",
+        "content": "Anthropicは日常のコーディングや専門業務に向けた新モデル「Claude Opus 5.6」および「Sonnet 5.6」を発表した。AI研究への協力を制限する方針と併せて議論を呼んでいる。",
+        "source": "The Verge",
+        "published_at": "2026-12-22",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、DFlash2を活用しLFM3を最大4.5倍高速化",
+        "content": "Hugging FaceはDFlash2ドラフターを用いてノートPCやスマートフォン上でのLFM3モデルの実行速度を最大4.5倍に向上させたと発表した。エッジデバイスでの軽量LLM実用化を大きく加速する成果である。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-22",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAIの「GPT-Ada」、2週間で2つのゲーム開発に成功",
+        "content": "OpenAIはGPT-Adaを活用し、映画製作者らと共に2週間で「CRITTERZ」の適応とゼロからの「Bite Size Town」構築という2つのゲーム開発を成し遂げた。エンターテインメント制作におけるAIの爆発的な生産性向上を示している。",
+        "source": "OpenAI",
+        "published_at": "2026-12-22",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAIが新プログラム「OpenAI Voyager」を発表",
+        "content": "OpenAIは企業や研究者が最先端のAI機能にアクセスし長年の課題解決を目指す新プログラム「OpenAI Voyager」を発表した。実務における複雑な問題解決やブレイクスルーの加速が期待される。",
+        "source": "OpenAI",
+        "published_at": "2026-12-22",
+        "url": "https://openai.com/index/voyager",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、Isaac SimとJetsonを活用したマイクロダックのエージェント制御を公開",
+        "content": "Hugging Faceは、Isaac SimとJetson Orin Nanoを用いてプロンプトから実ロボットをエージェント制御する手法を公開した。シミュレーションから実機へのスムーズな展開手法を示している。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-22",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "AIエージェント「Instinct」がAmazonの公式ショッピング連携を獲得",
+        "content": "AIエージェント「Instinct」がAmazonとの提携により、商品レコメンドにAmazonのリスティングを含めることが承認されました。他社製AIエージェントとして初めて公式のショッピング連携を実現した事例となります。",
+        "source": "The Verge",
+        "published_at": "2026-12-22",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Google DeepMindの解釈可能性研究者が安全性への懸念から辞任",
+        "content": "Google DeepMindのフロンティアAI研究者であるNeel Nanda氏が、AIの急速な開発ペースと安全性メカニズムの陳腐化への懸念から辞任しました。トップ研究者による規制強化の訴えは、業界のガバナンス論争に大きな一石を投じます。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-22",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "GitHub従業員が日々活用しているCopilotスキルを公開",
+        "content": "5人のGitHub従業員が日々の業務効率化や自動化に活用しているCopilotの活用法と独自のスキル構築方法を明かした。実務でのプロンプト・エージェント運用の参考になる知見が詰まっている。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-22",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "category": "エージェント・開発ツール"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "daily_summary": "本日のAIニュースは、OpenAIによる数学の難問解決や音声制御機能のWindows展開といった技術的進展をはじめ、JCBとGoogleによるAIショッピング機能の開発など実用化への動きが加速する一方、生成AI悪用の詐欺サイト急増という新たな脅威が浮き彫りになりました。さらに、米国の半導体輸出規制法案の可決や中国主導の新組織発足といった国際的なガバナンスおよび覇権争いの動きも活発化しており、AI技術が科学・産業・安全保障のあらゆる分野で急速に影響力を拡大している一日と言えます。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-11-23",
         "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
         "category": "政策・安全"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "daily_summary": "本日のAIニュースでは、数学界における「リーマン予想」のAI共同証明をめぐる検証の動きや、Appleによる独自AIエージェント開発に向けた人材採用など、学術・産業界の大きなブレイクスルーが注目を集めました。また、OpenAIによる開発者向けセキュリティツールの相次ぐ発表や、俳優のデジタル顔売却に伴う倫理・雇用面の波紋、さらに医療分野での活用から宇宙データセンター構想、核融合ベンチャーへの出資に至るまで、AI技術の社会実装と応用領域が急速に多様化・深化していることが示されています。",
-    "articles": [
-      {
-        "title": "AIによるリーマン予想の「証明」か、数学界で続く精査",
-        "content": "AIが難問である「リーマン予想」を証明したとする情報が流れ、数学者自身も驚きを示すなど専門家の間で精査が進められている。これが事実であれば数学および暗号理論における歴史的ブレイクスルーとなるが、現在は真偽の確認が続けられている段階である。",
-        "source": "Google News",
-        "published_at": "2026-11-22",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DRDFOMjk2NHlWYXVUYVFaR0JaNVhvbE1aUW9wYVo0X3NITHhoMUhqVkJZaVhma29nVHRmNlV3U0w5NmR0U2NLM09mRmtRbVll?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "アンソロピックの数学者がリーマン予想をAIと共同証明か、歴史的成果に迫る報道",
-        "content": "米アンソロピックの数学者がAIと共同で数学の難問「リーマン予想」の証明に取り組んだと朝日新聞が報じた。もし正しければ数学史に残る歴史的成果となり、科学分野におけるAIのブレイクスルーを示す重要なトピックとなる。",
-        "source": "Google News",
-        "published_at": "2026-11-22",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GYkpCb2VGS0E1VGI3ajdKeHRza1BHUjcxV25FZFQ2QTQ1a2hZam1jSGk3bVd2SUt6SG9ZVVBDZ2FPSk1wM3ZIYWkzaF9PMjhQZVR6YUwybmpMQkow?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAI、コードセキュリティを強化する「Codex Security Plugin」のデモを公開",
-        "content": "OpenAIは、プルリクエストのワークフロー内で脆弱性やコード品質のチェックを行う「Codex Security Plugin」のデモ映像を公開した。開発現場におけるセキュリティ監査の自動化を促進し、コードレビューの手間を大幅に軽減するツールとして期待される。",
-        "source": "OpenAI",
-        "published_at": "2026-11-22",
-        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、監視付きセキュリティ調査向けリファレンスアーキテクチャ「Daybreak Red」を公開",
-        "content": "OpenAIは安全制御やセットアップ、監視機能を含む監視付きセキュリティ調査のためのリファレンスアーキテクチャ「Daybreak Red」を公開した。実務におけるセキュアなAI運用の設計手法を提供する。",
-        "source": "OpenAI",
-        "published_at": "2026-11-22",
-        "url": "https://openai.com/business/learn/deploying-daybreak-red",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "俳優の「顔」をAI動画スタートアップに売却、ハリウッドの未来に波紋",
-        "content": "ある俳優が自身の顔のライセンスをマイクロドラマ向けAIスタートアップに売却した事例が紹介され、中国で流行中のトレンドがハリウッドに波紋を広げている。デジタルアバターの商用利用が加速する一方で、著作権や俳優の雇用に関する長期的影響が懸念されている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-22",
-        "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Apple、独自AIエージェント開発へ向けてエンジニアリング人材の採用を開始",
-        "content": "Bloombergの報道によると、AppleがWeb閲覧や複数アプリ間の連携、コード記述を自律的にこなす独自のAIエージェント開発のため、リードエンジニアの採用に乗り出した。Appleの本格的なエージェント市場への参入を示す動きとして重要である。",
-        "source": "The Verge",
-        "published_at": "2026-11-22",
-        "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Microsoft Researchらが語る「AIが医療にもたらす健康的未来」",
-        "content": "Microsoft Researchの幹部や著名医学者らが集結し、医療分野におけるAIの可能性と実現へのアプローチについて議論した。診断精度の向上や創薬プロセスの効率化など、ヘルスケア領域におけるAI実活用のロードマップを示唆している。",
-        "source": "Microsoft Research",
-        "published_at": "2026-11-22",
-        "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAI、「Daybreak Blue」のセットアップと導入ガイドを公開",
-        "content": "OpenAIの新プロジェクト「Daybreak Blue」のオンボーディングプロセスに関するウォークスルー動画が公開された。初期設定の手順や導入時の具体的な体験が示され、新機能の利用開始をスムーズにするためのガイドとなっている。",
-        "source": "OpenAI",
-        "published_at": "2026-11-22",
-        "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Spotify創業者ダニエル・エク、AI研究者による核融合ベンチャー「Europa Fusion」に出資",
-        "content": "Spotify創業者のダニエル・エクが、AI研究者が設立した核融合ベンチャー「Europa Fusion」への出資を明らかにした。AIとハードウェア技術の融合による次世代エネルギー開発の動向として注目される。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-22",
-        "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "宇宙空間のチップデータセンター、過酷な環境と資金調達の課題",
-        "content": "宇宙空間でのデータセンター運用において、過酷な宇宙環境にチップが耐えうるかという技術的課題に加え、宇宙に資産を打ち上げる際の担保としての資金調達の難しさが議論されている。宇宙AIインフラの未来を考えるうえでの独自の視点を提供する。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-22",
-        "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-        "category": "インフラ・半導体"
       }
     ]
   }
