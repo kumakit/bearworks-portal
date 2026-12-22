@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-23",
+    "daily_summary": "本日のAIニュースは、自然言語による開発の浸透やGeminiの低メモリ端末対応といったアクセシビリティの向上、さらにコードレビューの自動化や手術ロボットへの応用など、多岐にわたる分野での実用化と効率化が進む一方で、Signalによるスクリーンショット制限やAI生成音楽への批判、国連での自律型兵器の規制見送りなど、プライバシー保護、著作権、安全保障における倫理的・法的な課題やリスクも浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "すべてのガジェットに波及する「バイブコーディング」革命",
+        "content": "自然言語やプロンプトで直感的にシステムやアプリを構築する「バイブコーディング」の波が、あらゆるハードウェアデバイスに押し寄せている。ソフトウェア開発のパラダイムシフトがハードウェア体験の変革をもたらす。",
+        "source": "The Verge",
+        "published_at": "2026-11-23",
+        "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAIが解説するAIモデルの評価指標「パープレキシティ」の重要性",
+        "content": "OpenAIがAIモデルの進歩を測定する指標であるパープレキシティについて解説し、新たな能力評価の共通アプローチを提案した。開発者が次世代AIの性能を正確に比較・検証するための重要な指針となる。",
+        "source": "OpenAI",
+        "published_at": "2026-11-23",
+        "url": "https://openai.com/index/perplexity-and-intelligence",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Signal、AI監視の脅威に対抗するためモバイル版のスクリーンショットを制限",
+        "content": "暗号化メッセージアプリのSignalが、AIによる監視やデータ収集の脅威に対抗するため、AndroidおよびiOSアプリでのスクリーンショット撮影機能を制限した。プライバシー保護を巡るセキュリティ対策の新たな動向を示す。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-23",
+        "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Google、低メモリのAndroid端末でも「Gemini」アプリを利用可能に",
+        "content": "Googleは、メモリ容量の少ないAndroid端末でもGeminiアプリのサポートを開始した。Gemini Liveやカスタム画像生成などの機能がより幅広いデバイスで利用可能になり、ユーザー層の拡大が期待される。",
+        "source": "Google AI",
+        "published_at": "2026-11-23",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "OpenAIがプルリクエスト自動スキャンの実演を公開",
+        "content": "プルリクエスト（PR）の自動スキャン機能の実際の動作と、開発ワークフロー内でのレビュー結果の確認方法が動画で公開された。コードレビューの効率化を狙うエンジニアにとって実践的なヒントを提供する。",
+        "source": "OpenAI",
+        "published_at": "2026-11-23",
+        "url": "https://openai.com/business/learn/pr-scans-demo",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAIチーフサイエンティストが語るAI開発の「速度制限」の必要性",
+        "content": "OpenAIのチーフサイエンティストが、急速に進展するAI開発に制限を設けるための計測基準について見解を示した。安全なAIエコシステムを構築するためのガバナンスと評価方法の議論に一石を投じる。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-23",
+        "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Googleマップ、ホリデーシーズンの旅行と準備を支援する新機能「Ask Maps」を追加",
+        "content": "Googleマップにホリデーシーズンの旅行計画や準備を支援する対話型機能「Ask Maps」が導入された。位置情報と生成AIを組み合わせた新しいユーザー体験を提供する。",
+        "source": "Google AI",
+        "published_at": "2026-11-23",
+        "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "AIで激変する手術ロボット市場、日本企業が直面する「ガラケー化」の危機",
+        "content": "生成AIや高度な制御技術の導入によって手術ロボット市場が急変する中、日本企業が国際競争でガラケー化するリスクが指摘されている。医療分野におけるAI実装と産業競争力の課題を浮き彫りにする。",
+        "source": "Google News",
+        "published_at": "2026-11-23",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vaS1QWjdsQm1TTHVvb2otS3NOZURKQnBqVzdJMGdOajlCbEhUVEN4WHN1UzJVRUlfU092Tk1xaUlDa0hKOU03SlhIN2paVzRnRzBZUlhR?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Steamゲーム『The Binding of Isaac』、AI生成音楽の使用で批判を受け削除",
+        "content": "人気インディーゲームの一部セクションでAI生成音楽が使用されていたことが発覚し、Steam上でユーザーからの低評価レビュー爆撃を受けて音楽が削除された。商用コンテンツにおけるAI利用の是非とユーザーの反発を示す事例となった。",
+        "source": "The Verge",
+        "published_at": "2026-11-23",
+        "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+        "category": "事業・投資"
+      },
+      {
+        "title": "国連、自律型致死兵器システム（LAWS）の規制合意に至らず議論は継続へ",
+        "content": "ジュネーブで開催された国連外交官会合において、いわゆる「殺人ロボット」などの自律型兵器を規制する国際ルールの策定は見送られた。実質的な合意形成には至らず、今後のオプション協議の継続のみで閉幕した。",
+        "source": "The Verge",
+        "published_at": "2026-11-23",
+        "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+        "category": "政策・安全"
+      }
+    ]
+  },
+  {
     "date": "2026-11-22",
     "daily_summary": "本日のAIニュースでは、数学界における「リーマン予想」のAI共同証明をめぐる検証の動きや、Appleによる独自AIエージェント開発に向けた人材採用など、学術・産業界の大きなブレイクスルーが注目を集めました。また、OpenAIによる開発者向けセキュリティツールの相次ぐ発表や、俳優のデジタル顔売却に伴う倫理・雇用面の波紋、さらに医療分野での活用から宇宙データセンター構想、核融合ベンチャーへの出資に至るまで、AI技術の社会実装と応用領域が急速に多様化・深化していることが示されています。",
     "articles": [
