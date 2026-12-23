@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-24",
+    "daily_summary": "本日のAIニュースは、Anthropicによる開発自動化やAmazonの巨額買収、Googleのパーソナライゼーション強化など技術革新が相次ぐ一方で、OpenAIの安全性提案やGrokのディープフェイクを巡る州司法長官による提訴など、AIのガバナンスや倫理面での規制・法的責任の動きも活発化している点が特徴です。さらに、トランプ大統領の産業への直接的介入やオラクルによるインフラ資金調達の完了など、AIエコシステムを支える経済・政治の巨大なうねりも浮き彫りになった一日となりました。",
+    "articles": [
+      {
+        "title": "Anthropic、Claudeによるプルリクエストの自動レビューと修正機能を発表",
+        "content": "Anthropicが新製品「Claude Ship」の一環として、Claudeが自律的にコードのプルリクエストをレビュー、修正、承認できる機能を発表した。ソフトウェアエンジニアの開発生産性を劇的に向上させる強力なツールとなる。",
+        "source": "The Verge",
+        "published_at": "2026-11-24",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Amazon、DecartのAI最適化技術を75億ドルで買収",
+        "content": "Amazonが独自AIチップ「Trainium」の販売強化に向け、DecartのAI最適化技術と研究チームを約75億ドルで買収した。インフラ効率化とハードウェア販売戦略の加速において重要な意味を持つ買収となる。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-24",
+        "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Google検索、ユーザーのプライベートデータを統合する「Personal Intelligence」発表",
+        "content": "Google検索がGoogleドライブやウォレット、Gmailなどエコシステム内の個人データを活用し、よりパーソナライズされた応答を提供する「Personal Intelligence」機能を発表した。ユーザー固有の文脈に深く寄り添った検索体験の向上を実現する。",
+        "source": "Google AI",
+        "published_at": "2026-11-24",
+        "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、ロボット操作向けポイント追跡モデル「RoboTrack」公開",
+        "content": "Hugging Faceが、現実世界のロボット操作における正確なポイント追跡を実現するオープンモデル「RoboTrack」を公開した。ロボティクス分野における高度な物理インタラクションと視覚追跡の発展に寄与する。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-24",
+        "url": "https://huggingface.co/blog/allenai/robotrack",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Nothing、AI文字起こし機能を搭載したイヤホン「Ear Note」発表",
+        "content": "Nothingが、会話の録音・文字起こしおよびAI要約機能を持つ充電ケース付きイヤホン「Ear Note」を発表した。AppleのWatch機能や他社製AIデバイスと同様に、ウェアラブル端末によるAIの日常的な活用を加速させる。",
+        "source": "The Verge",
+        "published_at": "2026-11-24",
+        "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Hugging Face、エージェント評価システムの構築・維持手法を解説",
+        "content": "Hugging Faceが、AIエージェントの性能を正確に測定・維持するためのエージェント評価システムの構築ガイドを公開した。開発者が複雑なエージェントワークフローの品質を担保するための実践的な手法を提示している。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-24",
+        "url": "https://huggingface.co/blog/agentic-evals",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAIが「速度制限」を提案、競合に手の内を明かした社内指標の狙い",
+        "content": "OpenAIがAIモデルの暴走やリスクを防ぐための「速度制限」を公開提案し、競合他社に対しても自社の安全指標の開示を行った。透明性を高めることで業界全体の安全基準底上げを図る戦略的な狙いがある。",
+        "source": "Google News",
+        "published_at": "2026-11-24",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oZHFPbnZUQThPTUxDbDZDTmlESnBUay1iMm0zZTFXY3RuNXQyVi1pOUR5a0hySkRZZy1aM3N5YlU3VUlqVXc4eUN5MUFFS0pPU2Z4QVh3QUxFUHdHYk93LWY2X0JVMkhUdHFQN2V0Y0VkazlKdHNOWTdYUXNQc28?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "オレゴン州とバージニア州、Grokのディープフェイク巡りSpaceXを提訴",
+        "content": "オレゴン州およびバージニア州の司法長官が、XのAI「Grok」によるポルノ系ディープフェイクおよび安全性機能の欠如を理由にSpaceXを提訴した。プラットフォームの安全性規制や企業責任を問う動きが加速している。",
+        "source": "The Verge",
+        "published_at": "2026-11-24",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
+        "category": "政策・安全"
+      },
+      {
+        "title": "トランプ大統領、Nvidia取締役会に電話しフアン氏の復帰を働きかけ",
+        "content": "トランプ米大統領がCNBCのインタビューで、ジェンスン・フアン氏のエヌビディアCEO復帰を促すため取締役会に直接働きかけたことを認めた。AI産業の競争力強化に向けた政権の強力な介入を示す事例となる。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-24",
+        "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "米オラクル、OpenAI向けインフラ契約の資金調達を完了",
+        "content": "米オラクルが、OpenAI向けの巨大なインフラ供給契約を支えるための資金を全額確保したと報じられた。AIモデルの急速なスケーリングを支えるデータセンター需要の旺盛さを示す指標となる。",
+        "source": "Google News",
+        "published_at": "2026-11-24",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNU1waWVDWXV0VER2SmpZbWJmeUVOZ0RiMERnZ1ZLZXZQakVfWWtuMFBra2hGcHZGcnlsTFZIN0toZGhUcUxMV1dncVNJcVpDX0R2R1dWN0M4WHlwOU52Ym5nbVJqU21xQTJRa2UwSWV4SllxMU9NYmxPal9VRlhybVJKM0E5Zw?oc=5",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-11-23",
     "daily_summary": "本日のAIニュースは、自然言語による開発の浸透やGeminiの低メモリ端末対応といったアクセシビリティの向上、さらにコードレビューの自動化や手術ロボットへの応用など、多岐にわたる分野での実用化と効率化が進む一方で、Signalによるスクリーンショット制限やAI生成音楽への批判、国連での自律型兵器の規制見送りなど、プライバシー保護、著作権、安全保障における倫理的・法的な課題やリスクも浮き彫りになる一日となりました。",
     "articles": [
