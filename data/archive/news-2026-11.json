@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-25",
+    "daily_summary": "本日のAIニュースは、OpenAIとCiscoによるLinux向けセキュリティランタイム「Shirudo」の発表やiFoodによる大規模コーディングエージェントの展開といった技術の実用化が進む一方、Tidalによる生成AI楽曲の全面禁止やAnthropicの株価下落に見られる市場の警戒感など、AIの普及と産業化における光と影が浮き彫りとなった一日でした。",
+    "articles": [
+      {
+        "title": "OpenAIとCiscoがLinux向けオープンソースランタイム「Shirudo」を発表",
+        "content": "OpenAIとCiscoが共同で、Linux向けのオープンソースランタイム「Shirudo」を発表しました。パッチ適用時のシステム保護を支援し、実運用環境での安全性を高めるため、インフラ管理やセキュリティ担当エンジニアにとって非常に実用的です。",
+        "source": "OpenAI",
+        "published_at": "2026-11-25",
+        "url": "https://openai.com/index/introducing-shirudo",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "iFood、1万5,000リポジトリにコーディングエージェントを大規模展開した手法を公開",
+        "content": "iFoodが1万5,000を超えるコードリポジトリにコーディングエージェントをスケールさせた実践的な手法と知見を公開した。大規模なソフトウェア開発組織におけるAIエージェントの全社展開のベストプラクティスとして非常に価値が高い。",
+        "source": "OpenAI",
+        "published_at": "2026-11-25",
+        "url": "https://openai.com/business/customer-stories/ifood",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "アマチュア天文家がOpenAIのAstraとCodexを活用し新たな系外惑星候補を発見",
+        "content": "2名のアマチュア天文家がNASAのケプラーおよびTESS宇宙望遠鏡の公開データから、OpenAIのAstraとCodexを用いて新たな系外惑星の候補を発見した。大規模言語モデルやAIエージェントが、専門知識が必要な天文学のデータ解析においても強力なツールとして機能することを示している。",
+        "source": "OpenAI",
+        "published_at": "2026-11-25",
+        "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、Isaac LabとNewtonを用いたSim2Realの障害物回避ワークフローを公開",
+        "content": "Hugging FaceがIsaac LabとNewtonを活用したマイクロダックの障害物回避に関するSim2Realワークフローを公開した。ロボティクス分野におけるシミュレーションから実世界への移行を効率化する実用的な手法を提供する。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-25",
+        "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Tidal、12月9日から生成AI楽曲の全面禁止と毎日数万曲の自動削除を発表",
+        "content": "音楽配信サービスのTidalが12月9日から生成AIによる楽曲の禁止に踏み切り、約2,900万曲の削除および毎日8万〜8万5,000曲の拒否を行う方針を明らかにした。プラットフォーム側による生成AIコンテンツの排除方針として極めて大規模かつ厳しい措置である。",
+        "source": "The Verge",
+        "published_at": "2026-11-25",
+        "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
+        "category": "政策・安全"
+      },
+      {
+        "title": "OpenAI、Web調査や提案書作成を自動化する「Intentful」の活用事例を公開",
+        "content": "ユーザーのAIアシスタント「Aria」を活用してWeb調査の実行や提案書の作成、メッセージのプロアクティブなフラグ立てを行うIntentfulの事例が公開された。日常的なデスクワークにおけるAIエージェントの具体的な生産性向上の形を示している。",
+        "source": "OpenAI",
+        "published_at": "2026-11-25",
+        "url": "https://openai.com/business/customer-stories/intentful-dots",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAIアルトマンが警告、AIエージェント時代に職場が整えるべき6つの備え",
+        "content": "OpenAIのサム・アルトマンがAIエージェントの普及に伴う職場の変化について「非常にまずい」と警鐘を鳴らし、企業が事前に整えるべき6つの備えを指摘した。実務現場においてAIエージェント導入時のセキュリティや組織体制の見直しが急務であることを示している。",
+        "source": "Google News",
+        "published_at": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02NWRLNklqaUhRS0JDT21scDM5NmN2RmUycnB4dHEzY2wzWml1dFpPZGVlRWEtTVlPV1RUa2RQVlg1Y2lXcm5DNVc5a09pR1p3SGV6S1hmZVpjU2JvalFQQy1Obk9JeDF1NHFwQXVPOVNMS0R3eGJla1RyN25KaGM?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Anthropicの株価がIPO価格を下回る、AIスタートアップの評価に警戒感",
+        "content": "Anthropicの株価がIPO価格を下回る水準まで下落し、AIスタートアップ全体の高すぎるバリュエーションに対する市場の警戒感が高まっている。巨額の投資を集めるAI企業のマネタイズと市場評価のギャップを映し出す象徴的な動向である。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-25",
+        "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Preferred Networks、AI製品から半導体まで企業連合へノウハウ提供",
+        "content": "Preferred NetworksがAI製品や半導体領域にわたり、企業連合に対して包括的な開発ノウハウを提供することが報じられました。国内のエコシステム強化やハードウェア開発における重要な産学・企業間連携の動きとなります。",
+        "source": "Google News",
+        "published_at": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nSGJaeVg5U0FvMk5Zb3NxcDhpRm5qUmZpUFZwU0haNk9MQVNzb2lwWEVmT0FzWnFYZVBBQXo5ZFItdkZ6WDQ4UEFSTENkYmlXSjJXd2JvUmVBeTN5RHprOUFYZmozZDdYZ3ZMRA?oc=5",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "次世代AIデータセンター向け太陽光・蓄電池の可能性",
+        "content": "膨大な電力を消費する次世代AIデータセンターの電源確保として、太陽光発電と蓄電池の組み合わせが注目を集めています。持続可能なインフラ構築におけるエネルギー問題の解決策として実務的な示唆を与えます。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-25",
+        "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
+        "category": "インフラ・半導体"
+      }
+    ]
+  },
+  {
     "date": "2026-11-24",
     "daily_summary": "本日のAIニュースは、Anthropicによる開発自動化やAmazonの巨額買収、Googleのパーソナライゼーション強化など技術革新が相次ぐ一方で、OpenAIの安全性提案やGrokのディープフェイクを巡る州司法長官による提訴など、AIのガバナンスや倫理面での規制・法的責任の動きも活発化している点が特徴です。さらに、トランプ大統領の産業への直接的介入やオラクルによるインフラ資金調達の完了など、AIエコシステムを支える経済・政治の巨大なうねりも浮き彫りになった一日となりました。",
     "articles": [
