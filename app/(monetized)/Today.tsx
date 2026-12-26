@@ -1,13 +1,23 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Bot, CloudSun } from "lucide-react";
+import { Bot, Cloud, CloudFog, CloudLightning, CloudRain, CloudSnow, CloudSun, Sun } from "lucide-react";
 import Link from "@/components/InternalLink";
 import { fetchLatestAiNews, type NewsGroup } from "@/lib/aiNewsUtils";
-import { getWeatherText, type WeatherData } from "../(non-monetized)/weather/lib/weatherUtils";
+import { getWeatherText, isRainyWeather, type WeatherData } from "../(non-monetized)/weather/lib/weatherUtils";
 import styles from "./home.module.css";
 
 const japanDate = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" });
+
+function ForecastIcon({ code }: { code: number }) {
+  if (code === 0 || code === 1) return <Sun />;
+  if (code === 2) return <CloudSun />;
+  if (code === 45 || code === 48) return <CloudFog />;
+  if ([71, 73, 75, 85, 86].includes(code)) return <CloudSnow />;
+  if ([95, 96, 99].includes(code)) return <CloudLightning />;
+  if (isRainyWeather(code)) return <CloudRain />;
+  return code === 3 ? <Cloud /> : null;
+}
 
 async function loadForecast() {
   const response = await fetch("https://apps.bearworks.uk/api/weather/weather.json", {
@@ -22,7 +32,7 @@ async function loadForecast() {
     const daily = city?.daily;
     if (!daily || ![daily.tempMax, daily.tempMin, daily.weatherCode].every(Number.isFinite)) return [];
     return [{
-      name, sky: getWeatherText(daily.weatherCode),
+      name, code: daily.weatherCode,
       high: Math.round(daily.tempMax), low: Math.round(daily.tempMin),
       umbrella: city?.umbrella === true,
     }];
@@ -43,10 +53,13 @@ export function WeatherCard() {
       {forecast?.length ? forecast.map(city => (
         <div key={city.name}>
           <div className="flex items-center justify-between gap-2">
-            <strong>{city.name}</strong>
-            <span>{city.high}° / {city.low}°</span>
+            <strong className={styles.city}>
+              <span aria-hidden="true"><ForecastIcon code={city.code} /></span>
+              {city.name}
+            </strong>
+            <span className={styles.temperature}><b>{city.high}°</b> / {city.low}°</span>
           </div>
-          <p>{city.sky}{city.umbrella && "・傘を忘れずに"}</p>
+          <p>{getWeatherText(city.code)}{city.umbrella && "・傘を忘れずに"}</p>
         </div>
       )) : <p>{forecast === undefined ? "予報を読み込み中…" : "今日の予報を取得できませんでした。"}</p>}
     </section>
