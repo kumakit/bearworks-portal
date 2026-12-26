@@ -1,0 +1,75 @@
+.home { width: 100%; max-width: 64rem; }
+.header, .header nav, .header a, .label {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.header {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .25rem 1.5rem;
+  margin-bottom: 1rem;
+  font-size: .875rem;
+  font-weight: 700;
+}
+.header nav { justify-content: space-between; width: 100%; }
+.header a { min-height: 44px; gap: .3rem; }
+.logo, .grid section {
+  background: white;
+  box-shadow: 0 5px 22px #142b500a;
+  border: 1px solid #18234008;
+}
+.logo { padding: 0 1rem; border-radius: 2rem; }
+.header .shortcuts {
+  padding: 0 .75rem;
+  background: #eaf1ff;
+  color: #234a92;
+  border-radius: 1.5rem;
+  font-size: clamp(.7rem, 3.4vw, .875rem);
+}
+.home a:hover { color: #245bc9; text-decoration: underline; text-underline-offset: 4px; }
+.grid { display: grid; gap: 1rem; }
+.grid section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .65rem;
+  min-width: 0;
+  padding: clamp(1.2rem, 2.7vw, 2rem);
+  border-radius: clamp(1.75rem, 3.6vw, 2.5rem);
+  overflow-wrap: anywhere;
+}
+.grid .weather { background: #fff9e9; --accent: #a34d00; }
+.grid .news { background: #f0fdf4; --accent: #08734c; }
+.grid .learn { background: #f5f3ff; --accent: #7539bd; }
+.grid .labs { background: #eff6ff; --accent: #2563ba; }
+.grid .play { background: #fff1f6; --accent: #be2468; }
+.intro, .profile { order: 1; }
+.intro h1 {
+  font: 900 clamp(1.25rem, 6.35vw, 2.8rem)/1.13 Arial, sans-serif;
+  letter-spacing: -.045em;
+}
+.intro svg { display: inline; width: .9em; height: .9em; vertical-align: -.05em; }
+.grid h2 { font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.35; font-weight: 750; }
+.grid p { color: #526075; font-size: .875rem; line-height: 1.6; }
+.label { color: var(--accent, #475569); font-size: .75rem; letter-spacing: .08em; font-weight: 700; }
+.links { margin-top: auto; }
+.links a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  padding: .4rem 0;
+  border-top: 1px solid #17294416;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.links a::after { content: "↗"; color: var(--accent, #475569); }
+@media (min-width: 710px) {
+  .header nav { width: auto; gap: 1rem; }
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+  .intro, .profile { order: 0; }
+  .intro, .news { grid-column: span 2; }
+  .intro h1 { font-size: min(4.45vw, 2.8rem); }
+}
