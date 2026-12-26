@@ -60,28 +60,28 @@ const screenshots = [
     description: "90分・35問の試験概要を確認してから、本番に近い形式で演習できます。",
     src: "/screenshots/toukei-exam.png",
     alt: "統計検定2級 CBT模擬試験の開始画面",
-    href: "https://toukei.bearworks.uk/exam",
+    href: "https://toukei.bearworks.uk/toukei/exam",
   },
   {
     title: "分野別ドリル",
     description: "出題分野、難易度、問題数を選び、苦手な領域を短時間で反復できます。",
     src: "/screenshots/toukei-drill.png",
     alt: "統計検定2級 分野別ドリルの設定画面",
-    href: "https://toukei.bearworks.uk/drill",
+    href: "https://toukei.bearworks.uk/toukei/drill",
   },
   {
     title: "学習分析",
     description: "解答数、正答率、継続日数、分野別の状態をまとめて確認できます。",
     src: "/screenshots/toukei-dashboard.png",
     alt: "統計検定2級 学習分析ダッシュボードの画面",
-    href: "https://toukei.bearworks.uk/dashboard",
+    href: "https://toukei.bearworks.uk/toukei/dashboard",
   },
   {
     title: "暗記カード",
     description: "公式や検定統計量を一問一答で復習し、理解度を記録できます。",
     src: "/screenshots/toukei-flashcard.png",
     alt: "統計学 暗記カードの画面",
-    href: "https://toukei.bearworks.uk/cheatsheet/flashcard",
+    href: "https://toukei.bearworks.uk/toukei/cheatsheet/flashcard",
   },
 ];
 
@@ -243,7 +243,7 @@ export default function ToukeiPage() {
                 <Target size={16} />
               </Link>
               <a
-                href="https://toukei.bearworks.uk/exam"
+                href="https://toukei.bearworks.uk/toukei/exam"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-200 bg-white px-6 py-3.5 text-sm font-bold text-primary hover:border-gray-300 hover:bg-gray-50 transition-colors"
@@ -415,7 +415,7 @@ export default function ToukeiPage() {
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
             <a
-              href="https://toukei.bearworks.uk/cheatsheet"
+              href="https://toukei.bearworks.uk/toukei/cheatsheet"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-accent-blue px-5 py-3 text-sm font-bold text-white hover:bg-blue-600 transition-colors"
@@ -424,7 +424,7 @@ export default function ToukeiPage() {
               <ArrowRight size={16} />
             </a>
             <a
-              href="https://toukei.bearworks.uk/dashboard"
+              href="https://toukei.bearworks.uk/toukei/dashboard"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-200 px-5 py-3 text-sm font-bold text-primary hover:bg-gray-50 transition-colors"
