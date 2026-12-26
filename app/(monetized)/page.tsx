@@ -38,6 +38,8 @@ const sections = [
     links: [
       ["八王子の人口・暮らし", population],
       ["八王子の気候・高尾山", "/labs#series-climate"],
+      ["八王子は都心より雨が多い？", "/labs/hachioji-rain"],
+      ["八王子の秋は本当に短くなった？", "/labs/hachioji-autumn"],
       ["Wikipediaは何時に眠るのか？", "/labs/wikipedia-clock"],
       ["データサイエンスのノート", docs],
     ],
