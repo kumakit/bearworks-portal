@@ -44,7 +44,7 @@ assert.equal(hash(csv), "69386719a3ad29b243d40a96ff7400dc8e9f2fd568af0b01e127649
 const manifestPath = "/data/hachioji-rain-autumn/source-manifest.json";
 assert.equal(hash(await get(manifestPath)), hash(await readFile(new URL("../data/hachioji-rain-autumn/source-manifest.json", import.meta.url))), "download manifest bytes match original");
 
-for (const path of ["/", "/sitemap.xml", "/labs/hachioji-climate", "/labs/hachioji-snow", "/labs/hachioji-heat", "/labs/hachioji-chill", "/labs/takao-gear", "/labs/takao-weather-shift"]) {
+for (const path of ["/labs", "/sitemap.xml", "/labs/hachioji-climate", "/labs/hachioji-snow", "/labs/hachioji-heat", "/labs/hachioji-chill", "/labs/takao-gear", "/labs/takao-weather-shift"]) {
   const text = (await get(path)).toString("utf8");
   for (const article of articles) assert(text.includes(article.path), `${path}: new article link`);
 }
