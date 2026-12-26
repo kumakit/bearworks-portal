@@ -1,6 +1,9 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
+import { CloudSun } from "lucide-react";
+import theme from "@/components/FeedTheme.module.css";
 import Link from "@/components/InternalLink";
 import { WeatherData, getRelativeTime } from "./lib/weatherUtils";
 import WeatherSummary from "./components/WeatherSummary";
@@ -124,10 +127,10 @@ export default function WeatherPage() {
 
   if (loading) {
     return (
-      <main className="max-w-4xl w-full mx-auto px-4 py-8">
+      <main className={`${theme.page} ${theme.weather} max-w-4xl w-full min-w-0 mx-auto px-4 py-8`}>
         <div className="flex flex-col items-center justify-center min-h-[60vh] gap-4">
           <div className="animate-spin text-4xl">🌀</div>
-          <p className="text-gray-400 font-medium">天気データを読み込み中...</p>
+          <p className="text-[var(--feed-muted)] font-medium">天気データを読み込み中...</p>
         </div>
       </main>
     );
@@ -135,10 +138,10 @@ export default function WeatherPage() {
 
   if (!data) {
     return (
-      <main className="max-w-4xl w-full mx-auto px-4 py-8">
+      <main className={`${theme.page} ${theme.weather} max-w-4xl w-full min-w-0 mx-auto px-4 py-8`}>
         <div className="flex flex-col items-center justify-center min-h-[60vh] gap-4">
           <span className="text-4xl">⚠️</span>
-          <p className="text-gray-500 font-medium">
+          <p className="text-[var(--feed-muted)] font-medium">
             天気データを取得できませんでした
           </p>
           {error && <p className="text-sm text-red-400">{error}</p>}
@@ -148,49 +151,35 @@ export default function WeatherPage() {
   }
 
   return (
-    <main className="max-w-4xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
+    <main className={`${theme.page} ${theme.weather} max-w-4xl w-full min-w-0 mx-auto px-4 py-6 flex flex-col gap-6`}>
       {/* Header */}
       <header className="flex items-center justify-between flex-wrap gap-3">
         <div className="flex items-center gap-3">
           <Link
             href="/"
-            className="flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-600 transition-colors"
+            className={theme.homeLink}
           >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="m15 18-6-6 6-6" />
-            </svg>
+            <Image src="/icon.png" alt="" width={20} height={20} unoptimized />
             bearworks.uk
           </Link>
         </div>
         <div className="flex items-center gap-2">
-          <span className="text-xs text-gray-400">
-            {getRelativeTime(data.updatedAt)} に更新
+          <span className="text-xs text-[var(--feed-muted)]">
+            {usingMock ? "サンプルデータ表示中" : `${getRelativeTime(data.updatedAt)} に更新`}
           </span>
         </div>
       </header>
 
       {/* Title */}
-      <div className="text-center">
-        <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">
-          ☁️ パーソナル天気ダッシュボード
+      <div className={theme.hero}>
+        <div className={theme.eyebrow}><CloudSun size={17} aria-hidden="true" /> TODAY</div>
+        <h1 className="text-2xl md:text-3xl font-extrabold text-[var(--feed-ink)] tracking-tight">
+          パーソナル天気ダッシュボード
         </h1>
-        <p className="text-sm text-gray-400 mt-1 font-medium">
-          八王子 🏠 ↔ 新宿 🏢 の天気を一目で
+        <p className="text-sm text-[var(--feed-muted)] mt-1 font-medium">
+          八王子と新宿の天気を一目で
         </p>
       </div>
-
-      {/* Summary Cards */}
-      <WeatherSummary locations={data.locations} />
 
       {/* Location Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -199,6 +188,8 @@ export default function WeatherPage() {
         ))}
       </div>
 
+      <WeatherSummary locations={data.locations} />
+
       {/* Temperature Chart */}
       <TemperatureChart locations={data.locations} />
 
@@ -206,14 +197,14 @@ export default function WeatherPage() {
       <WeatherTimeline locations={data.locations} />
 
       {/* Footer */}
-      <footer className="text-center text-xs text-gray-300 py-4">
+      <footer className="text-center text-xs text-[var(--feed-muted)] py-4">
         <p>
           Data by{" "}
           <a
             href="https://open-meteo.com/"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline hover:text-gray-500 transition-colors"
+            className="underline hover:text-[var(--feed-muted)] transition-colors"
           >
             Open-Meteo
           </a>
