@@ -1,6 +1,9 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import Image from "next/image";
+import { Bot } from "lucide-react";
+import theme from "@/components/FeedTheme.module.css";
 import Link from "@/components/InternalLink";
 import {
   NewsGroup,
@@ -117,46 +120,34 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
   const totalArticles = currentGroups.reduce((acc, curr) => acc + (curr.articles?.length || 0), 0);
 
   return (
-    <main className="max-w-4xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
+    <main className={`${theme.page} ${theme.news} max-w-4xl w-full mx-auto px-4 py-6 flex flex-col gap-6`}>
       {/* Header */}
       <header className="flex items-center justify-between flex-wrap gap-3 select-none">
         <div className="flex items-center gap-3">
           <Link
             href="/"
-            className="flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-600 transition-colors"
+            className={theme.homeLink}
           >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="m15 18-6-6 6-6" />
-            </svg>
+            <Image src="/icon.png" alt="" width={20} height={20} unoptimized />
             bearworks.uk
           </Link>
         </div>
         <div className="flex items-center gap-2">
           {latestDate && (
-            <span className="text-xs text-gray-400">
+            <span className="text-xs text-[var(--feed-muted)]">
               {selectedMonth ? `アーカイブ: ${selectedMonth}` : `最新データ: ${latestDate}`}
             </span>
           )}
           {isLiveUpdated && !selectedMonth && (
             <span
-              className="text-[10px] px-1.5 py-0.5 bg-green-50 text-green-700 border border-green-200 rounded font-mono"
+              className="text-[10px] px-1.5 py-0.5 bg-[var(--feed-green)] text-[var(--feed-mint)] border border-[var(--feed-green-line)] rounded font-mono"
               title="GitHub Raw から最新データを反映済み"
             >
               Live
             </span>
           )}
           {isLoadingLatest && (
-            <span className="text-[10px] text-zinc-400 animate-pulse font-mono">
+            <span className="text-[10px] text-[var(--feed-muted)] animate-pulse font-mono">
               [更新確認中...]
             </span>
           )}
@@ -164,20 +155,21 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
       </header>
 
       {/* Title */}
-      <div className="text-center">
-        <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight font-sans">
-          🤖 AI ニュースフィード
+      <div className={theme.hero}>
+        <div className={theme.eyebrow}><Bot size={17} aria-hidden="true" /> AI NEWS</div>
+        <h1 className="text-2xl md:text-3xl font-extrabold text-[var(--feed-ink)] tracking-tight font-sans">
+          AIニュースフィード
         </h1>
-        <p className="text-sm text-gray-400 mt-1 font-medium font-sans">
+        <p className="text-sm text-[var(--feed-muted)] mt-1 font-medium font-sans">
           ネットから収集された最新の AI トピックと要約
         </p>
       </div>
 
       {/* Content Box (Bento Card style) */}
-      <div className="w-full bg-white rounded-[2.5rem] p-6 md:p-10 shadow-soft border border-gray-100 font-mono text-green-700">
+      <div className="w-full min-w-0">
         {/* アーカイブ読込中インジケータ */}
         {isLoadingArchive && (
-          <div className="py-8 text-center text-zinc-400 select-none">
+          <div className="py-8 text-center text-[var(--feed-muted)] select-none">
             <p className="text-sm font-semibold">アーカイブデータを読み込み中...</p>
             <span className="inline-block w-2 h-4 bg-green-600 animate-pulse align-middle mt-2"></span>
           </div>
@@ -185,14 +177,14 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
 
         {/* アーカイブエラー表示 */}
         {archiveError && (
-          <div className="mb-6 p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-sm font-sans">
+          <div className="mb-6 p-4 rounded-xl bg-[#332d22] border border-[#5f4828] text-[#ffbf67] text-sm font-sans">
             {archiveError}
           </div>
         )}
 
         {/* ニュース表示エリア */}
         {!isLoadingArchive && !archiveError && sortedGroups.length === 0 ? (
-          <div className="py-16 text-center text-zinc-400 select-none">
+          <div className="py-16 text-center text-[var(--feed-muted)] select-none">
             <p className="text-lg font-bold">No news available.</p>
             <p className="text-xs mt-2">データが存在しないか、読み込みを待機しています。</p>
             <span className="inline-block w-2 h-4 bg-green-600 animate-pulse align-middle mt-4"></span>
@@ -203,10 +195,10 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
               {sortedGroups.map((group) => (
                 <div key={group.date} className="space-y-3">
                   {/* 日付ヘッダー */}
-                  <div className="flex items-center gap-4 text-green-800 font-bold border-b border-dashed border-green-100 pb-1 select-none">
+                  <div className="flex items-center gap-4 text-[var(--feed-mint)] font-bold border-b border-dashed border-[var(--feed-green-line)] pb-1 select-none">
                     <span>[ {group.date} ]</span>
-                    <div className="h-px bg-green-100 flex-grow"></div>
-                    <span className="text-xs font-normal text-zinc-400">
+                    <div className="h-px bg-[var(--feed-green)] flex-grow"></div>
+                    <span className="text-xs font-normal text-[var(--feed-muted)]">
                       {group.articles?.length || 0} item(s)
                     </span>
                   </div>
@@ -215,14 +207,14 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
                   {group.daily_summary && (
                     <details
                       open
-                      className="group rounded-2xl border border-blue-100 bg-blue-50/40 p-4 text-zinc-700 shadow-sm"
+                      className="group rounded-2xl border border-[var(--feed-green-line)] bg-[var(--feed-green)] p-4 text-[var(--feed-ink)] shadow-sm"
                     >
-                      <summary className="flex cursor-pointer list-none items-center gap-2 font-sans text-sm font-bold text-blue-700 select-none [&::-webkit-details-marker]:hidden">
+                      <summary className="flex min-h-7 cursor-pointer list-none items-center gap-2 font-sans text-sm font-bold text-[var(--feed-mint)] select-none [&::-webkit-details-marker]:hidden">
                         <span className="group-open:hidden">[+]</span>
                         <span className="hidden group-open:inline">[-]</span>
                         <span>今日の注目ニュース・まとめ</span>
                       </summary>
-                      <p className="mt-3 whitespace-pre-wrap border-t border-blue-100 pt-3 font-sans text-sm leading-relaxed text-zinc-800">
+                      <p className="mt-3 whitespace-pre-wrap border-t border-[var(--feed-green-line)] pt-3 font-sans text-sm leading-relaxed text-[var(--feed-ink)]">
                         {group.daily_summary}
                       </p>
                     </details>
@@ -233,18 +225,18 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
                     {group.articles?.map((article, idx) => (
                       <details
                         key={idx}
-                        className="group border border-gray-100 hover:border-green-200 rounded-2xl p-4 transition-colors bg-white hover:bg-green-50/10 shadow-sm hover:shadow-soft"
+                        className="group border border-[var(--feed-line)] hover:border-[var(--feed-green-line)] rounded-2xl p-4 transition-colors bg-[var(--feed-panel)] hover:bg-[#283a43] shadow-sm hover:shadow-soft"
                       >
                         <summary className="flex items-start justify-between gap-4 cursor-pointer list-none select-none [&::-webkit-details-marker]:hidden">
                           <div className="flex items-start gap-3 min-w-0 flex-1">
-                            <span className="text-green-600 font-bold group-open:hidden shrink-0 mt-0.5">[+]</span>
-                            <span className="text-green-700 font-bold hidden group-open:inline shrink-0">[-]</span>
+                            <span className="text-[var(--feed-mint)] font-bold group-open:hidden shrink-0 mt-0.5">[+]</span>
+                            <span className="text-[var(--feed-mint)] font-bold hidden group-open:inline shrink-0">[-]</span>
                             <div className="flex flex-col gap-1 min-w-0">
-                              <span className="text-zinc-800 group-hover:text-green-700 font-semibold transition-colors font-sans break-words text-sm sm:text-base leading-snug">
+                              <span className="text-[var(--feed-ink)] group-hover:text-[var(--feed-mint)] font-semibold transition-colors font-sans break-words text-sm sm:text-base leading-snug">
                                 {article.title}
                               </span>
-                              <span className="sm:hidden text-[10px] text-zinc-400 font-mono font-medium flex flex-wrap items-center gap-1 mt-1">
-                                <span className="px-1.5 py-0.5 bg-green-100 text-green-800 rounded-md font-sans">
+                              <span className="sm:hidden text-[10px] text-[var(--feed-muted)] font-mono font-medium flex flex-wrap items-center gap-1 mt-1">
+                                <span className="px-1.5 py-0.5 bg-[var(--feed-green)] text-[var(--feed-mint)] rounded-md font-sans">
                                   {article.category ?? "その他"}
                                 </span>
                                 <span>
@@ -254,8 +246,8 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
                               </span>
                             </div>
                           </div>
-                          <span className="hidden sm:flex text-xs text-zinc-400 shrink-0 select-none font-mono font-medium mt-0.5 flex-wrap items-center gap-2 text-right justify-end">
-                            <span className="px-1.5 py-0.5 bg-green-100 text-green-800 rounded-md font-sans">
+                          <span className="hidden md:flex max-w-[42%] text-xs text-[var(--feed-muted)] shrink-0 select-none font-mono font-medium mt-0.5 flex-wrap items-center gap-2 text-right justify-end">
+                            <span className="px-1.5 py-0.5 bg-[var(--feed-green)] text-[var(--feed-mint)] rounded-md font-sans">
                               {article.category ?? "その他"}
                             </span>
                             <span>
@@ -264,10 +256,10 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
                             </span>
                           </span>
                         </summary>
-                        <div className="mt-3 pt-3 border-t border-gray-100 text-sm text-zinc-650 font-sans leading-relaxed pl-6 space-y-3 bg-[#F0FDF4]/30 rounded-xl p-4 border border-[#F0FDF4]/80">
+                        <div className="mt-3 pt-3 border-t border-[var(--feed-line)] text-sm text-[var(--feed-muted)] font-sans leading-relaxed pl-6 space-y-3 bg-[var(--feed-inset)] rounded-xl p-4 border border-[var(--feed-line)]">
                           <p className="whitespace-pre-wrap">{article.content}</p>
                           {(article.url || article.published_at) && (
-                            <div className="pt-2 font-mono text-xs flex flex-wrap gap-4 text-zinc-400">
+                            <div className="pt-2 font-mono text-xs flex flex-wrap gap-4 text-[var(--feed-muted)]">
                               {article.published_at && (
                                 <span>Published: {article.published_at}</span>
                               )}
@@ -276,7 +268,7 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
                                   href={article.url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="text-blue-600 hover:text-blue-500 hover:underline inline-flex items-center gap-1 font-medium font-sans break-all"
+                                  className="text-[#b6d2ff] hover:text-white hover:underline inline-flex items-center gap-1 font-medium font-sans break-all"
                                 >
                                   <span>🔗 元記事を読む</span>
                                 </a>
@@ -294,11 +286,11 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
         )}
 
         {/* タイムライン下部: 表示期間および月別アーカイブ切替UI */}
-        <div className="mt-12 pt-6 border-t border-dashed border-green-100 font-sans">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-zinc-400">
+        <div className="mt-12 pt-6 border-t border-dashed border-[var(--feed-green-line)] font-sans">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[var(--feed-muted)]">
             <div>
               <span>表示期間: </span>
-              <span className="font-medium text-zinc-600">
+              <span className="font-medium text-[var(--feed-muted)]">
                 {selectedMonth ? `${selectedMonth} 月別アーカイブ` : "直近の配信データ（最新）"}
               </span>
             </div>
@@ -306,14 +298,14 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
             {/* 月別アーカイブ切替UI（archiveIndexが存在する場合のみ表示） */}
             {archiveIndex && archiveIndex.months.length > 0 && (
               <div className="flex flex-wrap items-center gap-1.5">
-                <span className="text-zinc-400 mr-1">アーカイブ:</span>
+                <span className="text-[var(--feed-muted)] mr-1">アーカイブ:</span>
                 <button
                   type="button"
                   onClick={handleSelectLatest}
                   className={`px-2.5 py-1 rounded-lg text-xs font-medium transition-colors ${
                     selectedMonth === null
-                      ? "bg-green-700 text-white font-semibold"
-                      : "bg-gray-100 text-zinc-600 hover:bg-gray-200"
+                      ? "bg-[#2a5246] text-[#e0fff2] font-semibold"
+                      : "bg-[var(--feed-inset)] text-[var(--feed-muted)] hover:bg-[var(--feed-inset)]"
                   }`}
                 >
                   最新
@@ -325,8 +317,8 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
                     onClick={() => handleSelectMonth(month)}
                     className={`px-2.5 py-1 rounded-lg text-xs font-medium transition-colors ${
                       selectedMonth === month
-                        ? "bg-green-700 text-white font-semibold"
-                        : "bg-gray-100 text-zinc-600 hover:bg-gray-200"
+                        ? "bg-[#2a5246] text-[#e0fff2] font-semibold"
+                        : "bg-[var(--feed-inset)] text-[var(--feed-muted)] hover:bg-[var(--feed-inset)]"
                     }`}
                   >
                     {month}
@@ -339,7 +331,7 @@ export default function AiNewsFeedClient({ initialGroups }: AiNewsFeedClientProp
       </div>
 
       {/* Footer */}
-      <footer className="text-center text-xs text-gray-300 py-4 font-sans select-none">
+      <footer className="text-center text-xs text-[var(--feed-muted)] py-4 font-sans select-none">
         <p>
           Data collected by OCI • Summaries by Gemini API • Total {totalArticles} news items
           {selectedMonth && ` (${selectedMonth} アーカイブ)`}

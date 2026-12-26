@@ -1,0 +1,58 @@
+body:has(.page) {
+  background: #141b27;
+  color-scheme: dark;
+}
+
+.page {
+  --feed-ink: #f3f7ff;
+  --feed-muted: #b0c1d7;
+  --feed-panel: #222b3a;
+  --feed-inset: #192333;
+  --feed-line: #394457;
+  --feed-mint: #70dab0;
+  --feed-green: #192f29;
+  --feed-green-line: #37564b;
+  color: var(--feed-ink);
+  overflow-wrap: anywhere;
+}
+
+.weather { --feed-accent: #ffbf67; }
+.news { --feed-accent: var(--feed-mint); }
+
+.hero {
+  background: linear-gradient(112deg, #222b3a 35%, #213753);
+  border: 1px solid var(--feed-line);
+  border-radius: 1.5rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.eyebrow {
+  align-items: center;
+  color: var(--feed-accent);
+  display: flex;
+  font-size: .75rem;
+  font-weight: 700;
+  gap: .5rem;
+  letter-spacing: .08em;
+  margin-bottom: .5rem;
+}
+
+.homeLink {
+  align-items: center;
+  background: var(--feed-panel);
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: .875rem;
+  font-weight: 700;
+  gap: .5rem;
+  min-height: 44px;
+  padding: .5rem .875rem;
+}
+
+.homeLink img { border-radius: 50%; background: white; }
+.homeLink:hover { color: #b6d2ff; }
+
+.page :is(a, button, summary):focus-visible {
+  outline: 2px solid #8ab9ff;
+  outline-offset: 2px;
+}

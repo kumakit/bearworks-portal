@@ -19,24 +19,24 @@ export default function WeatherTimeline({ locations }: WeatherTimelineProps) {
   });
 
   return (
-    <div className="rounded-3xl p-6 border bg-white shadow-sm">
+    <div className="rounded-3xl p-6 border border-[var(--feed-line)] bg-[var(--feed-panel)] shadow-sm">
       {/* Header */}
       <div className="flex items-center justify-between mb-4 flex-wrap gap-2">
         <div className="flex items-center gap-2">
           <span className="text-xl">🌤️</span>
-          <h3 className="text-lg font-bold text-gray-800">天気タイムライン</h3>
+          <h3 className="text-lg font-bold text-[var(--feed-ink)]">天気タイムライン</h3>
         </div>
 
         {/* Tab switcher */}
-        <div className="flex gap-1 p-1 bg-gray-100 rounded-2xl w-fit">
+        <div className="flex gap-1 p-1 bg-[var(--feed-inset)] rounded-2xl w-fit">
           {locations.map((loc, i) => (
             <button
               key={loc.name}
               onClick={() => setActiveTab(i)}
               className={`px-3 py-1 rounded-xl text-xs font-medium transition-all ${
                 activeTab === i
-                  ? "bg-white text-gray-800 shadow-sm"
-                  : "text-gray-500 hover:text-gray-700"
+                  ? "bg-[#324864] text-[#f3f7ff] shadow-sm"
+                  : "text-[var(--feed-muted)] hover:text-[var(--feed-ink)]"
               }`}
             >
               {loc.name === "八王子" ? "🏠" : "🏢"} {loc.name}
@@ -59,16 +59,16 @@ export default function WeatherTimeline({ locations }: WeatherTimelineProps) {
                 key={entry.hour}
                 className={`flex flex-col items-center py-3 px-2 rounded-2xl min-w-[52px] flex-1 transition-all ${
                   isCurrent
-                    ? "bg-blue-50 border-2 border-blue-200 shadow-sm scale-105"
+                    ? "bg-[#283d56] border-2 border-[#6c94cb] shadow-sm scale-105"
                     : isPast
-                    ? "opacity-50"
-                    : "hover:bg-gray-50"
+                    ? "opacity-80"
+                    : "hover:bg-[var(--feed-inset)]"
                 }`}
               >
                 {/* 時刻 */}
                 <span
                   className={`text-[10px] font-semibold mb-1.5 ${
-                    isCurrent ? "text-blue-600" : "text-gray-400"
+                    isCurrent ? "text-[#b6d2ff]" : "text-[var(--feed-muted)]"
                   }`}
                 >
                   {entry.hour}時
@@ -82,14 +82,14 @@ export default function WeatherTimeline({ locations }: WeatherTimelineProps) {
                 {/* 気温 */}
                 <span
                   className={`text-sm font-bold mb-1.5 ${
-                    isCurrent ? "text-blue-700" : "text-gray-700"
+                    isCurrent ? "text-[#d8e8ff]" : "text-[var(--feed-ink)]"
                   }`}
                 >
                   {formatTemp(entry.temp)}
                 </span>
 
                 {/* 降水確率バー */}
-                <div className="w-6 h-14 bg-gray-100 rounded-full overflow-hidden relative">
+                <div className="w-6 h-14 bg-[var(--feed-inset)] rounded-full overflow-hidden relative">
                   <div
                     className={`absolute bottom-0 w-full rounded-full transition-all ${
                       entry.precipProb >= 60
@@ -101,7 +101,7 @@ export default function WeatherTimeline({ locations }: WeatherTimelineProps) {
                     style={{ height: `${Math.max(entry.precipProb, 4)}%` }}
                   />
                 </div>
-                <span className="text-[9px] text-gray-400 mt-1 font-medium">
+                <span className="text-[9px] text-[var(--feed-muted)] mt-1 font-medium">
                   {entry.precipProb}%
                 </span>
               </div>
@@ -111,13 +111,13 @@ export default function WeatherTimeline({ locations }: WeatherTimelineProps) {
       </div>
 
       {/* Legend */}
-      <div className="flex items-center gap-4 mt-3 text-[10px] text-gray-400 justify-end">
+      <div className="flex items-center gap-4 mt-3 text-[10px] text-[var(--feed-muted)] justify-end">
         <div className="flex items-center gap-1">
           <div className="w-3 h-3 bg-blue-200 rounded-full" />
           <span>降水確率</span>
         </div>
         <div className="flex items-center gap-1">
-          <div className="w-3 h-3 bg-blue-50 border-2 border-blue-200 rounded" />
+          <div className="w-3 h-3 bg-[#283d56] border-2 border-[#6c94cb] rounded" />
           <span>現在の時刻</span>
         </div>
       </div>
