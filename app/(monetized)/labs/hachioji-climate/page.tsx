@@ -5,7 +5,7 @@ import { ArrowRight, Moon, Snowflake, Sun } from "lucide-react";
 import Link from "@/components/InternalLink";
 import ContentProvenance from "@/components/ContentProvenance";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import { AnnualHeatChart, RecentClimateBars, SeasonalRangeCharts, SegmentComparison } from "@/components/ClimateCharts";
 import { hachiojiClimateProvenance } from "@/lib/content-provenance";
 import { climateBundle, climateLock, deltaRange, recentAnnualRows, recentStationSummaries } from "@/lib/hachioji-climate-publication";
@@ -56,9 +56,9 @@ export default function HachiojiClimatePage() {
     publisher: { "@type": "Organization", name: "bearworks.uk", url: "https://bearworks.uk" },
     isBasedOn: climateBundle.attribution.source_url,
   };
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    <PublicSiteHeader />
+    <PortalHeader activePath="/labs" />
     <article className="space-y-10 leading-relaxed">
       <header className="overflow-hidden rounded-[2rem] bg-slate-900 text-white">
         <div className="grid items-center gap-8 p-6 md:p-10 lg:grid-cols-2">

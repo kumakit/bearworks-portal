@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "@/components/InternalLink";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import PopulationCharts from "@/components/PopulationCharts";
 import { populationBundle as data, populationNumber as n, populationPercent as percent, populationSigned as signed } from "@/lib/hachioji-population-publication";
@@ -24,9 +24,9 @@ export default function HachiojiPopulationPage() {
   const child = data.ageComposition.find((row) => row.key === "age0_14")!;
   const older = data.ageComposition.find((row) => row.key === "age65plus")!;
   const working = data.ageComposition.find((row) => row.key === "age15_64")!;
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: title, description, mainEntityOfPage: canonical, author: { "@type": "Organization", name: "bearworks.uk" }, isBasedOn: "https://www.city.hachioji.tokyo.jp/hachiouji/jinko/004/index.html" }) }} />
-    <PublicSiteHeader />
+    <PortalHeader activePath="/labs" />
     <article className="mx-auto max-w-5xl space-y-10 text-base leading-8">
       <header className="overflow-hidden rounded-[2rem] bg-slate-900 text-white">
         <div className="grid items-center gap-8 p-6 md:p-10 lg:grid-cols-2">

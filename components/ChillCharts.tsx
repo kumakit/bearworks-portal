@@ -316,14 +316,14 @@ export function MorningGapDistributionChart() {
 
           {/* Key Reference Markers */}
           {/* 0℃ marker (at bar index 9 left edge: 60 + 9*41 = 429) */}
-          <line x1="429" x2="429" y1="30" y2="220" stroke="#0f172a" strokeWidth="2" strokeDasharray="4 4" />
-          <text x="433" y="42" fontSize="10.5" fontWeight="bold" fill="#0f172a">
+          <line x1="429" x2="429" y1="30" y2="220" stroke="#f3f7ff" strokeWidth="2" strokeDasharray="4 4" />
+          <text x="433" y="42" fontSize="10.5" fontWeight="bold" fill="#f3f7ff">
             0℃（同温境界）
           </text>
 
           {/* -3℃ marker (at bar index 6 left edge: 60 + 6*41 = 306) */}
-          <line x1="306" x2="306" y1="30" y2="220" stroke="#1d4ed8" strokeWidth="1.5" strokeDasharray="3 3" />
-          <text x="302" y="42" textAnchor="end" fontSize="10.5" fontWeight="bold" fill="#1d4ed8">
+          <line x1="306" x2="306" y1="30" y2="220" stroke="#8ab9ff" strokeWidth="1.5" strokeDasharray="3 3" />
+          <text x="302" y="42" textAnchor="end" fontSize="10.5" fontWeight="bold" fill="#8ab9ff">
             −3℃差 (60.7%がこれ以下)
           </text>
         </svg>

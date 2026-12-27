@@ -5,7 +5,7 @@ import { ArrowRight, CloudRain, Flame, Snowflake, Sun, Thermometer, Wind } from 
 import Link from "@/components/InternalLink";
 import ContentProvenance from "@/components/ContentProvenance";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import {
   ConditionComparisonChart, HourlyProfileChart,
   MorningGapCalendarHeatmap, MorningGapDistributionChart,
@@ -104,9 +104,9 @@ export default function HachiojiChillPage() {
   };
 
   return (
-    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+    <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <PublicSiteHeader />
+      <PortalHeader activePath="/labs" />
 
       <article className="space-y-10 leading-relaxed">
         {/* Header / Hero */}

@@ -5,7 +5,7 @@ import { ArrowRight, ArrowDown, Moon, Sun } from "lucide-react";
 import Link from "@/components/InternalLink";
 import ContentProvenance from "@/components/ContentProvenance";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import { AnnualTrendChart, CoolingRateComparison, HourlyCaseChart, RecentDifferenceChart, RecentHeatBars } from "@/components/HeatCharts";
 import { hachiojiHeatProvenance } from "@/lib/content-provenance";
 import { caseCooling, fmt, heatBundle, heatLock, hourlyCases, recentDifference, recentYears, summary } from "@/lib/hachioji-heat-publication";
@@ -70,9 +70,9 @@ export default function HachiojiHeatPage() {
     isBasedOn: heatBundle.attribution.source_url,
   };
 
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    <PublicSiteHeader />
+    <PortalHeader activePath="/labs" />
     <article className="space-y-10 leading-relaxed">
       <header className="overflow-hidden rounded-[2rem] bg-slate-900 text-white">
         <div className="grid items-center gap-8 p-6 md:p-10 lg:grid-cols-2">

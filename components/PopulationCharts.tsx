@@ -40,8 +40,8 @@ export default function PopulationCharts({ data }: { data: PopulationChartData }
       <p className="mt-1 text-xs text-slate-600">住民基本台帳・日本人と外国人の合計 · 人</p><p className="mt-1 text-xs text-slate-600">対象：八王子市全市 · 分母：割合計算なし · 基準日：各年9月30日</p>
       <div className="mt-4 overflow-x-auto"><svg viewBox="0 0 800 230" role="img" aria-label="2016年から2026年まで、八王子市人口の9月末推移" className="min-w-[620px] w-full">
         {[0, 1, 2, 3].map((step) => { const y = 24 + step * 53; const label = Math.round(max - ((max - min) * step) / 3); return <g key={step}><line x1="50" x2="750" y1={y} y2={y} stroke="#cbd5e1" strokeDasharray="4 4"/><text x="45" y={y + 4} textAnchor="end" fontSize="11" fill="#475569">{n(label)}</text></g>; })}
-        <polyline points={points} fill="none" stroke="#0369a1" strokeWidth="4" strokeLinejoin="round" strokeLinecap="round"/>
-        {annual.map((row, index) => { const x = 50 + index * 70; const y = 24 + ((max - row.population) / (max - min)) * 160; return <g key={row.targetDate}><circle cx={x} cy={y} r="4" fill="white" stroke="#0369a1" strokeWidth="3"/><text x={x} y="210" textAnchor="middle" fontSize="11" fill="#334155">{row.targetDate.slice(0, 4)}</text></g>; })}
+        <polyline points={points} fill="none" stroke="#8ab9ff" strokeWidth="4" strokeLinejoin="round" strokeLinecap="round"/>
+        {annual.map((row, index) => { const x = 50 + index * 70; const y = 24 + ((max - row.population) / (max - min)) * 160; return <g key={row.targetDate}><circle cx={x} cy={y} r="4" fill="#141b27" stroke="#8ab9ff" strokeWidth="3"/><text x={x} y="210" textAnchor="middle" fontSize="11" fill="#b0c1d7">{row.targetDate.slice(0, 4)}</text></g>; })}
       </svg></div>
       <p className="mt-2 text-sm text-slate-700">11時点の実数は下の表にあります。比較した11時点では2017年が最多の563,538人となり、2026年は前年より56人増えています。</p>
     </figure>

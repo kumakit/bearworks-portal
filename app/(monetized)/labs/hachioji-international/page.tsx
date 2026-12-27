@@ -3,7 +3,7 @@ import Image from "next/image";
 import { BarChart3, Globe2, Map, MapPin } from "lucide-react";
 import Link from "@/components/InternalLink";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import {
   InternationalTrendCharts,
   NationalityContributionCharts,
@@ -94,12 +94,12 @@ export default function HachiojiInternationalPage() {
   };
 
   return (
-    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+    <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <PublicSiteHeader />
+      <PortalHeader activePath="/labs" />
       <article className="mx-auto max-w-5xl space-y-12 text-base leading-8">
         <header className="overflow-hidden rounded-[2rem] bg-slate-950 text-white">
           <div className="grid items-center gap-8 px-6 pb-8 pt-8 sm:px-10 sm:pt-12 lg:grid-cols-2">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "@/components/InternalLink";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import { Distribution, TemperatureScatter, CaseChart } from "@/components/SnowCharts";
 import { snowBundle as data, snowLock, percent, regression } from "@/lib/hachioji-snow-publication";
@@ -34,8 +34,8 @@ const quizzes = [
 ];
 
 export default function SnowPage() {
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
-    <PublicSiteHeader />
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+    <PortalHeader activePath="/labs" />
     <article className="space-y-10 leading-relaxed">
       <header className="overflow-hidden rounded-[2rem] bg-slate-900 text-white">
         <div className="grid items-center gap-8 p-6 md:p-10 lg:grid-cols-2">

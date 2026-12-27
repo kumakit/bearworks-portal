@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/InternalLink";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import ContentProvenance from "@/components/ContentProvenance";
 import { ClockCurves, ClockHeatmap, DayHourCalendar, WeekdayPanel } from "@/components/WikipediaClockCharts";
@@ -54,9 +54,9 @@ function Section({ id, number, heading, children }: { id: string; number: string
 }
 
 export default function WikipediaClockPage() {
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: title, description, datePublished: published, dateModified: published, author: { "@type": "Person", name: "kuma" }, mainEntityOfPage: canonical, isBasedOn: "https://wikimedia.org/api/rest_v1/metrics/pageviews/" }) }} />
-    <PublicSiteHeader />
+    <PortalHeader activePath="/labs" />
     <article className="mx-auto max-w-5xl space-y-14 py-6 text-base leading-8">
       <header className="overflow-hidden rounded-[2rem] bg-gradient-to-br from-indigo-950 via-slate-900 to-indigo-900 px-6 py-10 text-white sm:px-10 sm:py-14">
         <p className="text-xs font-bold tracking-[0.15em] text-amber-200">世界のデータを読み解く · Wikipedia閲覧数</p>

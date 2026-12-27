@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Building2, Footprints, Store } from "lucide-react";
 import Link from "@/components/InternalLink";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import { CityPopulationCharts, CityWalkingTrend, CityPointChanges, CityVacancyCharts } from "@/components/CityCenterCharts";
 import { cityCenterBundle as data, cityNumber as n, citySigned as signed, cityPercent as percent } from "@/lib/hachioji-city-center-publication";
@@ -36,9 +36,9 @@ export default function HachiojiCityCenterPage() {
   const mizuki = data.walking.pointChanges.find(p => p.id === "29")!;
   const station = data.walking.pointChanges.find(p => p.id === "13-1")!;
   const allLatest = data.walking.all32.at(-1)!;
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: title, description, mainEntityOfPage: canonical, datePublished: data.reviewedOn, dateModified: data.reviewedOn, author: { "@type": "Organization", name: "bearworks.uk" }, image, isBasedOn: sourceLinks.slice(0, 5).map(([url]) => url) }) }}/>
-    <PublicSiteHeader/>
+    <PortalHeader activePath="/labs"/>
     <article className="mx-auto max-w-5xl space-y-12 text-base leading-8">
       <header className="overflow-hidden rounded-[2rem] bg-slate-950 text-white">
         <div className="grid items-center gap-8 px-6 pb-8 pt-8 sm:px-10 sm:pt-12 lg:grid-cols-2">

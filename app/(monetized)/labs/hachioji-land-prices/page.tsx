@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "@/components/InternalLink";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import LandPriceMap from "@/components/LandPriceMap";
 import { LandPriceDistribution, LandPriceHistory } from "@/components/LandPriceCharts";
@@ -26,9 +26,9 @@ export default function HachiojiLandPricesPage() {
   const low = points.reduce((a, b) => a.price < b.price ? a : b);
   const high = points.reduce((a, b) => a.price > b.price ? a : b);
   const ome = data.cities.find(c => c.code === "13205")!;
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: title, description, mainEntityOfPage: canonical, datePublished: "2026-10-26", dateModified: "2026-10-26", author: { "@type": "Organization", name: "bearworks.uk" }, image: "https://bearworks.uk/images/hachioji-land-prices/hero-illustration.webp", isBasedOn: "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L01-2026.html" }) }} />
-    <PublicSiteHeader />
+    <PortalHeader activePath="/labs" />
     <article className="mx-auto max-w-5xl space-y-10 text-base leading-8">
       <header className="overflow-hidden rounded-[2rem] bg-slate-900 text-white">
         <div className="grid items-center gap-8 p-6 md:p-10 lg:grid-cols-2">
