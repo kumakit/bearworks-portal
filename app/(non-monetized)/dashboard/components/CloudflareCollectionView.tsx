@@ -40,7 +40,7 @@ export function CloudflareCollectionView({ collection, security, nowUpper, loadi
     return state !== "取得正常";
   });
 
-  return <main className="max-w-5xl mx-auto px-4 py-8 space-y-6">
+  return <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 space-y-6">
     <header className="flex flex-wrap items-center justify-between gap-4">
       <div><Link href="/dashboard" className="text-sm text-muted underline">ダッシュボード</Link><h1 className="text-3xl font-bold mt-2">Cloudflare</h1></div>
       <button type="button" onClick={onRefresh} disabled={refreshing} className="flex gap-2 items-center rounded-xl border px-4 py-2 bg-white disabled:opacity-50 focus:outline-2 focus:outline-blue-700">

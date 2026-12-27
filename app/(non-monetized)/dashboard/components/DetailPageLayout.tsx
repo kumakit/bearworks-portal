@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "@/components/InternalLink";
+import PortalHeader from "@/components/PortalHeader";
 import { RefreshCw, Clock, ArrowRight } from "lucide-react";
 import { getRelativeTime } from "../lib/dashboardUtils";
 
@@ -23,7 +24,8 @@ export function DetailPageLayout({
   children,
 }: DetailPageLayoutProps) {
   return (
-    <main className="max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
+    <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
+      <PortalHeader activePath="/dashboard" />
       {/* Breadcrumbs & Actions */}
       <header className="flex items-center justify-between flex-wrap gap-3">
         <div className="flex items-center gap-2 text-xs font-bold text-muted tracking-wide">

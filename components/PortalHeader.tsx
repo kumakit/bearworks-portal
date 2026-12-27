@@ -9,7 +9,7 @@ const apps = "https://apps.bearworks.uk/";
 const population = "/labs#series-population";
 
 type PortalHeaderProps = {
-  activePath?: "/labs" | "/weather" | "/ai-news";
+  activePath?: "/labs" | "/weather" | "/ai-news" | "/dashboard";
 };
 
 export default function PortalHeader({ activePath }: PortalHeaderProps) {
@@ -35,7 +35,7 @@ export default function PortalHeader({ activePath }: PortalHeaderProps) {
       <nav aria-label="よく使うページ" className={styles.shortcuts}>
         <Link href={population}>八王子シリーズ</Link>
         <a href={docs}>Docs</a>
-        <a href="/dashboard" title="認証が必要です">
+        <a href="/dashboard" title="認証が必要です" aria-current={activePath === "/dashboard" ? "page" : undefined} className={activePath === "/dashboard" ? styles.active : undefined}>
           <LockKeyhole size={14} />
           ダッシュボード
         </a>

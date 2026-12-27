@@ -17,8 +17,8 @@ export default function WeatherSummary({ locations }: WeatherSummaryProps) {
       {/* 傘の要否カード */}
       <div
         className={`rounded-3xl p-6 border transition-all ${needsUmbrella
-            ? "bg-gradient-to-br from-indigo-50 to-purple-50 border-indigo-100"
-            : "bg-gradient-to-br from-sky-50 to-cyan-50 border-sky-100"
+            ? "bg-[#29283c] border-[rgba(197,177,255,0.22)]"
+            : "bg-[#1d3049] border-[rgba(138,185,255,0.22)]"
           }`}
       >
         <div className="flex items-center gap-3 mb-3">
@@ -38,12 +38,12 @@ export default function WeatherSummary({ locations }: WeatherSummaryProps) {
           {locations[0]?.umbrellaAdvice}
         </p>
         {/* 各拠点の降水確率 */}
-        <div className="flex gap-4 mt-2">
+        <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-2">
           {locations.map((loc) => (
             <div key={loc.name} className="flex items-center gap-1.5 text-sm text-gray-500">
               <span className="text-base">{getWeatherEmoji(loc.daily.weatherCode)}</span>
-              <span className="font-medium text-gray-700">{loc.name}</span>
-              <span className="text-gray-400">
+              <span className="font-medium text-gray-700 whitespace-nowrap">{loc.name}</span>
+              <span className="text-gray-400 whitespace-nowrap">
                 降水確率 {loc.daily.precipitationProbMax}%
               </span>
             </div>
@@ -52,7 +52,7 @@ export default function WeatherSummary({ locations }: WeatherSummaryProps) {
       </div>
 
       {/* 服装アドバイスカード */}
-      <div className="rounded-3xl p-6 border bg-gradient-to-br from-amber-50 to-orange-50 border-amber-100 transition-all">
+      <div className="rounded-3xl p-6 border bg-[#332d22] border-[rgba(255,191,103,0.22)] transition-all">
         <div className="flex items-center gap-3 mb-3">
           <span className="text-4xl" role="img" aria-label="clothing">
             👕
@@ -70,7 +70,7 @@ export default function WeatherSummary({ locations }: WeatherSummaryProps) {
           {clothingAdvice}
         </p>
         {/* 気温レンジ */}
-        <div className="flex gap-4 mt-3">
+        <div className="flex flex-wrap gap-x-4 gap-y-1 mt-3">
           {locations.map((loc) => (
             <div key={loc.name} className="text-xs text-gray-500">
               <span className="font-medium text-gray-700">{loc.name}</span>{" "}

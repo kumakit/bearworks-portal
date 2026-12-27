@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "@/components/InternalLink";
+import PortalHeader from "@/components/PortalHeader";
 import {
   ShieldAlert,
   Zap,
@@ -163,7 +164,8 @@ export default function DashboardPage() {
 
   if (loading) {
     return (
-      <main className="max-w-5xl w-full mx-auto px-4 py-16">
+      <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
+        <PortalHeader activePath="/dashboard" />
         <div className="flex flex-col items-center justify-center min-h-[50vh] gap-4">
           <div className="animate-spin text-4xl text-purple-500">🌀</div>
           <p className="text-muted font-bold tracking-wide">ダッシュボードデータを読み込み中...</p>
@@ -195,43 +197,22 @@ export default function DashboardPage() {
 
 
   return (
-    <main className="max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
-      {/* Top Navigation Backlink */}
-      <header className="flex items-center justify-between flex-wrap gap-3">
-        <Link
-          href="/"
-          className="flex items-center gap-1.5 text-xs font-bold text-muted hover:text-primary transition-colors tracking-wide"
+    <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
+      <PortalHeader activePath="/dashboard" />
+      {/* Top Status & Refresh Bar */}
+      <div className="flex items-center justify-end flex-wrap gap-3">
+        <span className="text-[10px] bg-purple-50 border border-purple-100 text-purple-600 px-2 py-0.5 rounded-full font-bold tracking-wider">
+          🛡️ CLOUDFLARE ACCESS PROTECTED
+        </span>
+        <button
+          onClick={() => fetchDashboardData(true)}
+          disabled={refreshing}
+          className="flex items-center gap-1.5 text-xs font-bold text-muted hover:text-primary bg-white px-3 py-1.5 rounded-xl border border-gray-100 shadow-soft transition-all active:scale-95 disabled:opacity-50"
         >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="14"
-            height="14"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="m15 18-6-6 6-6" />
-          </svg>
-          BEARWORKS.UK
-        </Link>
-
-        <div className="flex items-center gap-3">
-          <span className="text-[10px] bg-purple-50 border border-purple-100 text-purple-600 px-2 py-0.5 rounded-full font-bold tracking-wider">
-            🛡️ CLOUDFLARE ACCESS PROTECTED
-          </span>
-          <button
-            onClick={() => fetchDashboardData(true)}
-            disabled={refreshing}
-            className="flex items-center gap-1.5 text-xs font-bold text-muted hover:text-primary bg-white px-3 py-1.5 rounded-xl border border-gray-100 shadow-soft transition-all active:scale-95 disabled:opacity-50"
-          >
-            <RefreshCw size={12} className={`${refreshing ? "animate-spin" : ""}`} />
-            更新
-          </button>
-        </div>
-      </header>
+          <RefreshCw size={12} className={`${refreshing ? "animate-spin" : ""}`} />
+          更新
+        </button>
+      </div>
 
       {/* Hero Header */}
       <div className="text-center md:text-left md:flex md:items-end md:justify-between border-b pb-6 border-gray-100">
