@@ -96,6 +96,29 @@ async function page(path, status = 200) {
   assert.equal(response.status, status, `${path} status`);
   return response.text();
 }
+const home = await page("/");
+assert(home.includes('href="/toukei">総合学習ページ</a>'), "home study link");
+const study = await page("/toukei");
+assert(manifest.routes["/toukei"], "static study page");
+assert(study.includes('<link rel="canonical" href="https://bearworks.uk/toukei"'));
+for (const anchor of ["question-policy", "study-flow", "topics"]) {
+  assert(study.includes(`id="${anchor}"`), `study anchor: ${anchor}`);
+}
+const drill = "https://toukei.bearworks.uk/toukei/drill";
+for (const path of ["/toukei/guides", "/toukei/problems", drill, "https://toukei.bearworks.uk/toukei/exam"]) {
+  for (const html of [home, study]) assert(html.includes(`href="${path}"`), `learning shortcut: ${path}`);
+}
+const topics = study.match(/<section[^>]*id="topics"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? "";
+const names = [...topics.matchAll(/<input[^>]*type="radio"[^>]*value="([^"]+)"/g)].map(match => match[1]);
+assert.deepEqual(names, ["記述統計", "確率", "確率分布", "標本分布", "推定", "仮説検定", "カイ二乗検定", "分散分析", "回帰分析", "データ収集"]);
+for (const name of names) {
+  const group = topics.split(`aria-label="${name}の教材"`)[1]?.split("</div>")[0] ?? "";
+  assert(group.includes('href="/toukei/problems/'), `${name} example`);
+  assert(group.includes(`href="${drill}"`), `${name} drill`);
+}
+for (const slug of expectedProblemSlugs) assert(topics.includes(`href="/toukei/problems/${slug}"`), slug);
+for (const slug of expectedGuideSlugs) assert(study.includes(`href="/toukei/guides/${slug}"`), slug);
+console.log("PASS: study links, anchors, 10 topics, all examples and guides");
 const index = await page("/toukei/problems");
 for (const problem of problems) {
   const path = `/toukei/problems/${problem.slug}`;

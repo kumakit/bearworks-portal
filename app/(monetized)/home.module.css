@@ -19,7 +19,7 @@ body:has(.home) {
   box-shadow: 0 5px 22px #142b500a;
   border: 1px solid #455c7b0d;
 }
-.home img { border-radius: 50%; }
+.profile img { border-radius: 50%; }
 .home footer, .home footer p { color: var(--muted); border-color: var(--line); }
 .home a:focus-visible { outline: 2px solid #8ab9ff; outline-offset: 3px; }
 .home a:hover { color: var(--accent, #b6d2ff); text-decoration: underline; text-underline-offset: 4px; }
@@ -34,8 +34,8 @@ body:has(.home) {
   border-radius: clamp(1.75rem, 3.6vw, 2.5rem);
   overflow-wrap: anywhere;
 }
-.grid .weather { background: #332d22; --accent: #ffbf67; }
-.grid .news { background: #192f29; --accent: #70dab0; }
+.grid .weather, .grid .amber { background: #332d22; --accent: #ffbf67; }
+.grid .news, .grid .green { background: #192f29; --accent: #70dab0; }
 .grid .learn { background: #29283c; --accent: #c5b1ff; }
 .grid .labs { background: #1d3049; --accent: #8ab9ff; }
 .grid .play { background: #342532; --accent: #f69dbc; }

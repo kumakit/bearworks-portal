@@ -159,7 +159,7 @@ const staticPaths: SitemapEntry[] = [
   },
   {
     pathname: "/",
-    lastModified: new Date("2026-10-03"),
+    lastModified: new Date("2026-12-27"),
     changeFrequency: "weekly",
     priority: 1,
   },
@@ -171,7 +171,7 @@ const staticPaths: SitemapEntry[] = [
   },
   {
     pathname: "/toukei",
-    lastModified: new Date("2026-07-11"),
+    lastModified: new Date("2026-12-27"),
     changeFrequency: "monthly",
     priority: 0.9,
   },
