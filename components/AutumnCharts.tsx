@@ -4,7 +4,7 @@ import { useState } from "react";
 import type { AutumnData } from "@/lib/hachioji-rain-autumn-publication";
 
 const fmt = (n: number) => n.toFixed(1);
-const colors = { cool: "#4f759b", middle: "#047857", warm: "#c2410c" };
+const colors = { cool: "#8ab9ff", middle: "#70dab0", warm: "#ffbf67" };
 
 export default function AutumnCharts({ data }: { data: AutumnData }) {
   const [threshold, setThreshold] = useState(1);
@@ -24,7 +24,7 @@ export default function AutumnCharts({ data }: { data: AutumnData }) {
       <div className="my-4 flex flex-wrap gap-x-5 gap-y-2 text-xs"><span style={{ color: colors.cool }}>■ {low}℃未満</span><span style={{ color: colors.middle }}>■ {low}℃以上{high}℃未満</span><span style={{ color: colors.warm }}>■ {high}℃以上</span></div>
       {[["2009〜2013年", comparison.early], ["2021〜2025年", comparison.late]].map(([label, item]) => { const c = item as typeof comparison.early; return <div key={String(label)} className="mt-5">
         <p className="mb-2 text-sm font-semibold">{String(label)} <span className="font-normal text-slate-500">採用{c.years.length}年の平均</span></p>
-        <div className="flex h-10 overflow-hidden rounded-lg" role="img" aria-label={`${label}：${low}℃未満${fmt(c.cool)}日、中間${fmt(c.middle)}日、${high}℃以上${fmt(c.warm)}日`}>{(["cool", "middle", "warm"] as const).map(key => <div key={key} className="flex items-center justify-center text-xs font-bold text-white" style={{ width: `${c[key] / 91 * 100}%`, backgroundColor: colors[key] }}>{fmt(c[key])}</div>)}</div>
+        <div className="flex h-10 overflow-hidden rounded-lg" role="img" aria-label={`${label}：${low}℃未満${fmt(c.cool)}日、中間${fmt(c.middle)}日、${high}℃以上${fmt(c.warm)}日`}>{(["cool", "middle", "warm"] as const).map(key => <div key={key} className="flex items-center justify-center text-xs font-bold text-[#141b27]" style={{ width: `${c[key] / 91 * 100}%`, backgroundColor: colors[key] }}>{fmt(c[key])}</div>)}</div>
         <p className="mt-1 text-xs text-slate-500">採用年：{c.years.join("・")}</p>
       </div>; })}
       <figcaption className="mt-4 text-xs leading-6 text-slate-600">両方とも横幅は91日。棒の数値は日数です。2021年は正常値が90日で、主集計の最近の期間は2022〜2025年の4年です。</figcaption>

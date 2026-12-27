@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "@/components/InternalLink";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import AgingRegions from "@/components/AgingRegions";
 import { agingBundle as data, agingNumber as n, agingShare as pct, agingSigned as signed } from "@/lib/hachioji-aging-publication";
@@ -32,7 +32,7 @@ export default function HachiojiAgingPage() {
   const lowest = data.regionalSummary.lowest;
   const maxBin = Math.max(...data.ageBins.flatMap(r => [r.before, r.after]));
   const compareCities = [...data.comparison].sort((a,b) => b.age65plus*a.population-a.age65plus*b.population);
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
       "@context": "https://schema.org", "@type": "Article", headline: title, description, mainEntityOfPage: canonical,
       datePublished: data.publishedDate, dateModified: data.publishedDate,
@@ -40,7 +40,7 @@ export default function HachiojiAgingPage() {
       author: { "@type": "Organization", name: "bearworks.uk" },
       isBasedOn: ["https://www.city.hachioji.tokyo.jp/hachiouji/jinko/005/index.html", "https://www.toukei.metro.tokyo.lg.jp/juukiy/2026/jy26000001.htm"],
     }) }} />
-    <PublicSiteHeader />
+    <PortalHeader activePath="/labs" />
     <article className="mx-auto max-w-5xl space-y-10 text-base leading-8">
       <header className="overflow-hidden rounded-[2rem] bg-slate-900 p-6 text-white md:p-10">
         <div className="grid items-center gap-8 lg:grid-cols-2">

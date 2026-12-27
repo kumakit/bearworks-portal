@@ -1,0 +1,445 @@
+/* Bearworks Labs 個別記事（/labs/*）専用ダークネイビーテーマ */
+/* body:has(.labs-article-shell) に限定し、/toukei や /about 等のライトページには影響させない */
+
+body:has(.labs-article-shell) {
+  background: #141b27;
+  color: #d6e2f2;
+  color-scheme: dark;
+}
+
+.labs-article-shell {
+  --bw-bg: #141b27;
+  --bw-surface: #222b3a;
+  --bw-surface-soft: #1a2333;
+  --bw-surface-deep: #0f1520;
+  --bw-surface-elevated: #273245;
+  --bw-fg: #f3f7ff;
+  --bw-body: #d6e2f2;
+  --bw-muted: #b0c1d7;
+  --bw-line: rgba(243, 247, 255, 0.14);
+  --bw-line-soft: rgba(243, 247, 255, 0.10);
+  --bw-sky-bg: #1d3049;
+  --bw-sky-fg: #8ab9ff;
+  --bw-mint-bg: #192f29;
+  --bw-mint-fg: #70dab0;
+  --bw-lavender-bg: #29283c;
+  --bw-lavender-fg: #c5b1ff;
+  --bw-amber-bg: #332d22;
+  --bw-amber-fg: #ffbf67;
+  --bw-rose-bg: #342532;
+  --bw-rose-fg: #f69dbc;
+  color: var(--bw-body);
+}
+
+.labs-article-shell article {
+  color: var(--bw-body);
+}
+
+/* フッター（PublicSiteFooter） */
+.labs-article-shell footer,
+.labs-article-shell footer p {
+  color: var(--bw-muted);
+  border-color: var(--bw-line-soft);
+}
+
+.labs-article-shell footer a:hover {
+  color: #b6d2ff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.labs-article-shell a:focus-visible,
+.labs-article-shell button:focus-visible,
+.labs-article-shell summary:focus-visible,
+.labs-article-shell select:focus-visible {
+  outline: 2px solid var(--bw-sky-fg);
+  outline-offset: 2px;
+}
+
+/* サーフェス変換（白・ライトグレー面） */
+.labs-article-shell .bg-white,
+.labs-article-shell .bg-white\/95,
+.labs-article-shell .bg-white\/80 {
+  background-color: var(--bw-surface);
+}
+
+.labs-article-shell .bg-slate-50,
+.labs-article-shell .bg-gray-50,
+.labs-article-shell .bg-gray-50\/70 {
+  background-color: var(--bw-surface-soft);
+}
+
+.labs-article-shell .bg-slate-100,
+.labs-article-shell .bg-gray-100,
+.labs-article-shell .bg-slate-200,
+.labs-article-shell .bg-gray-200 {
+  background-color: var(--bw-surface-elevated);
+}
+
+/* ポータル 5 色ティント変換（ライト系パステル面） */
+.labs-article-shell .bg-sky-50,
+.labs-article-shell .bg-cyan-50,
+.labs-article-shell .bg-blue-50,
+.labs-article-shell .bg-blue-50\/40,
+.labs-article-shell .bg-blue-50\/60 {
+  background-color: var(--bw-sky-bg);
+  border-color: rgba(138, 185, 255, 0.22);
+}
+
+.labs-article-shell .bg-indigo-50,
+.labs-article-shell .bg-indigo-50\/40,
+.labs-article-shell .bg-indigo-50\/60,
+.labs-article-shell .bg-indigo-50\/70,
+.labs-article-shell .bg-purple-50\/50,
+.labs-article-shell .bg-purple-50\/60,
+.labs-article-shell details[open].open\:bg-indigo-50\/40 {
+  background-color: var(--bw-lavender-bg);
+  border-color: rgba(197, 177, 255, 0.22);
+}
+
+.labs-article-shell .bg-emerald-50,
+.labs-article-shell .bg-emerald-100,
+.labs-article-shell .bg-green-50,
+.labs-article-shell .bg-green-50\/50,
+.labs-article-shell .bg-green-50\/10,
+.labs-article-shell .bg-green-100,
+.labs-article-shell .bg-teal-50 {
+  background-color: var(--bw-mint-bg);
+  border-color: rgba(112, 218, 176, 0.22);
+}
+
+.labs-article-shell .bg-amber-50,
+.labs-article-shell .bg-orange-50,
+.labs-article-shell .bg-orange-100,
+.labs-article-shell .bg-orange-200 {
+  background-color: var(--bw-amber-bg);
+  border-color: rgba(255, 191, 103, 0.22);
+}
+
+.labs-article-shell .bg-rose-50,
+.labs-article-shell .bg-rose-50\/60 {
+  background-color: var(--bw-rose-bg);
+  border-color: rgba(246, 157, 188, 0.22);
+}
+
+/* ホバー時のライト背景をダーク寄りへ補正 */
+.labs-article-shell .hover\:bg-slate-100:hover,
+.labs-article-shell .hover\:bg-gray-50:hover,
+.labs-article-shell .hover\:bg-emerald-100:hover {
+  background-color: #253a5a;
+}
+
+/* テキスト高コントラスト変換 */
+.labs-article-shell .text-slate-950,
+.labs-article-shell .text-slate-900,
+.labs-article-shell .text-slate-800,
+.labs-article-shell .text-gray-900,
+.labs-article-shell .text-zinc-800,
+.labs-article-shell .text-primary {
+  color: var(--bw-fg);
+}
+
+.labs-article-shell .text-slate-700,
+.labs-article-shell .text-slate-600,
+.labs-article-shell .text-slate-500,
+.labs-article-shell .text-gray-600,
+.labs-article-shell .text-zinc-700,
+.labs-article-shell .text-zinc-650,
+.labs-article-shell .text-zinc-600,
+.labs-article-shell .text-muted {
+  color: var(--bw-muted);
+}
+
+.labs-article-shell .text-sky-950,
+.labs-article-shell .text-sky-900,
+.labs-article-shell .text-sky-800,
+.labs-article-shell .text-sky-700,
+.labs-article-shell .text-cyan-950,
+.labs-article-shell .text-cyan-900,
+.labs-article-shell .text-cyan-800,
+.labs-article-shell .text-cyan-700,
+.labs-article-shell .text-blue-950,
+.labs-article-shell .text-blue-900,
+.labs-article-shell .text-blue-800,
+.labs-article-shell .text-blue-700,
+.labs-article-shell .text-blue-600,
+.labs-article-shell .text-blue-500 {
+  color: var(--bw-sky-fg);
+}
+
+.labs-article-shell .text-indigo-950,
+.labs-article-shell .text-indigo-900,
+.labs-article-shell .text-indigo-800,
+.labs-article-shell .text-indigo-700,
+.labs-article-shell .text-indigo-600,
+.labs-article-shell .text-purple-950,
+.labs-article-shell .text-purple-900,
+.labs-article-shell .text-purple-800 {
+  color: var(--bw-lavender-fg);
+}
+
+.labs-article-shell .text-emerald-950,
+.labs-article-shell .text-emerald-800,
+.labs-article-shell .text-emerald-700,
+.labs-article-shell .text-teal-950,
+.labs-article-shell .text-teal-900,
+.labs-article-shell .text-teal-800,
+.labs-article-shell .text-green-800,
+.labs-article-shell .text-green-700,
+.labs-article-shell .text-green-600 {
+  color: var(--bw-mint-fg);
+}
+
+.labs-article-shell .text-amber-950,
+.labs-article-shell .text-amber-900,
+.labs-article-shell .text-amber-800,
+.labs-article-shell .text-amber-700,
+.labs-article-shell .text-yellow-800,
+.labs-article-shell .text-orange-950,
+.labs-article-shell .text-orange-900,
+.labs-article-shell .text-orange-800,
+.labs-article-shell .text-orange-700 {
+  color: var(--bw-amber-fg);
+}
+
+.labs-article-shell .text-rose-950,
+.labs-article-shell .text-rose-900,
+.labs-article-shell .text-rose-800,
+.labs-article-shell .text-rose-700,
+.labs-article-shell .text-rose-500 {
+  color: var(--bw-rose-fg);
+}
+
+/* 濃い背景カード上の文字色は必ず明るく維持 */
+.labs-article-shell :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-900, .bg-sky-950, .bg-sky-800, .bg-indigo-900, .bg-blue-950, .bg-teal-900, .bg-emerald-800, .bg-cyan-800, .bg-rose-800, .bg-slate-800, .bg-slate-700) {
+  color: #f3f7ff;
+}
+
+.labs-article-shell :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-900, .bg-sky-950, .bg-sky-800, .bg-indigo-900, .bg-blue-950, .bg-teal-900, .bg-emerald-800, .bg-cyan-800, .bg-rose-800, .bg-slate-800, .bg-slate-700) :is(h1, h2, h3, strong) {
+  color: #f3f7ff;
+}
+
+.labs-article-shell :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-950, .bg-blue-950, .bg-teal-900, .bg-slate-800, .bg-slate-700) :is(p, figcaption, span.text-slate-300, span.text-slate-200) {
+  color: #c9d8eb;
+}
+
+/* ボタン・aria-pressed アクティブ状態 */
+.labs-article-shell button[aria-pressed="true"] {
+  color: #f3f7ff;
+}
+
+.labs-article-shell button[aria-pressed="false"] {
+  background-color: var(--bw-surface-deep);
+  border-color: var(--bw-line);
+  color: var(--bw-muted);
+}
+
+.labs-article-shell button[aria-pressed="false"]:hover {
+  background-color: #253a5a;
+  border-color: rgba(138, 185, 255, 0.45);
+  color: var(--bw-fg);
+}
+
+/* ボーダー色変換 */
+.labs-article-shell .border-slate-100,
+.labs-article-shell .border-slate-200,
+.labs-article-shell .border-slate-300,
+.labs-article-shell .border-slate-400,
+.labs-article-shell .border-gray-100,
+.labs-article-shell .border-gray-200,
+.labs-article-shell .border-sky-100,
+.labs-article-shell .border-sky-200,
+.labs-article-shell .border-cyan-100,
+.labs-article-shell .border-blue-100,
+.labs-article-shell .border-blue-200,
+.labs-article-shell .border-indigo-100,
+.labs-article-shell .border-indigo-300,
+.labs-article-shell .border-purple-100,
+.labs-article-shell .border-purple-200,
+.labs-article-shell .border-emerald-100,
+.labs-article-shell .border-emerald-200,
+.labs-article-shell .border-emerald-300,
+.labs-article-shell .border-green-100,
+.labs-article-shell .border-green-200,
+.labs-article-shell .border-teal-200,
+.labs-article-shell .border-amber-100,
+.labs-article-shell .border-amber-200,
+.labs-article-shell .border-orange-100,
+.labs-article-shell .border-rose-100 {
+  border-color: var(--bw-line);
+}
+
+.labs-article-shell .border-l-4.border-indigo-400 {
+  border-left-color: var(--bw-lavender-fg);
+}
+
+.labs-article-shell .decoration-sky-200 {
+  text-decoration-color: rgba(138, 185, 255, 0.45);
+}
+
+/* テーブル・フォーム・code・details */
+.labs-article-shell table {
+  color: var(--bw-body);
+}
+
+.labs-article-shell thead,
+.labs-article-shell thead.sticky {
+  background-color: var(--bw-surface-deep);
+  color: var(--bw-fg);
+}
+
+.labs-article-shell th,
+.labs-article-shell td {
+  border-color: var(--bw-line);
+}
+
+.labs-article-shell tbody th {
+  color: var(--bw-fg);
+}
+
+.labs-article-shell tbody tr:hover {
+  background-color: rgba(37, 58, 90, 0.25);
+}
+
+.labs-article-shell select,
+.labs-article-shell input[type="text"],
+.labs-article-shell input[type="number"],
+.labs-article-shell input[type="search"] {
+  background-color: var(--bw-surface-deep);
+  border-color: var(--bw-line);
+  color: var(--bw-fg);
+}
+
+.labs-article-shell select option {
+  background-color: var(--bw-surface-deep);
+  color: var(--bw-fg);
+}
+
+.labs-article-shell code:not(pre code) {
+  background-color: rgba(37, 58, 90, 0.55);
+  color: #b6d2ff;
+  border-radius: 6px;
+  padding: 0.1rem 0.35rem;
+}
+
+.labs-article-shell details[open] {
+  border-color: rgba(138, 185, 255, 0.28);
+}
+
+.labs-article-shell summary {
+  color: var(--bw-fg);
+}
+
+/* ヒーロー・シリーズナビのポータル調和 */
+.labs-article-shell header.rounded-\[2rem\],
+.labs-article-shell article > header {
+  background: linear-gradient(120deg, #222b3a 42%, #233c5d);
+  border: 1px solid rgba(182, 210, 255, 0.14);
+  box-shadow: 0 8px 28px rgba(6, 12, 24, 0.28);
+}
+
+.labs-article-shell nav[aria-label="八王子の気候シリーズ"] {
+  background-color: var(--bw-surface);
+  border: 1px solid rgba(182, 210, 255, 0.14);
+}
+
+.labs-article-shell nav[aria-label="八王子の気候シリーズ"] a {
+  background-color: var(--bw-surface-soft);
+  border-color: var(--bw-line);
+}
+
+.labs-article-shell nav[aria-label="八王子の気候シリーズ"] a[aria-current="page"] {
+  background-color: var(--bw-sky-bg);
+  border-color: var(--bw-sky-fg);
+}
+
+/* 制作・検証情報（ContentProvenance）をダークネイビーに調和 */
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] {
+  background-color: var(--bw-surface-soft);
+  border-color: rgba(182, 210, 255, 0.14);
+}
+
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-purple {
+  color: var(--bw-lavender-fg);
+}
+
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-blue {
+  color: var(--bw-sky-fg);
+}
+
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-green {
+  color: var(--bw-mint-fg);
+}
+
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-pink {
+  color: var(--bw-rose-fg);
+}
+
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-yellow {
+  color: var(--bw-amber-fg);
+}
+
+/* Recharts ダーク対応 */
+.labs-article-shell .recharts-cartesian-grid line {
+  stroke: rgba(243, 247, 255, 0.14);
+}
+
+.labs-article-shell .recharts-cartesian-axis-line,
+.labs-article-shell .recharts-cartesian-axis-tick-line {
+  stroke: rgba(243, 247, 255, 0.25);
+}
+
+.labs-article-shell .recharts-text,
+.labs-article-shell .recharts-legend-item-text {
+  fill: #b0c1d7;
+  color: #b0c1d7 !important;
+}
+
+.labs-article-shell .recharts-default-tooltip {
+  background-color: #222b3a !important;
+  border: 1px solid rgba(182, 210, 255, 0.28) !important;
+  border-radius: 12px;
+  color: #f3f7ff !important;
+  box-shadow: 0 8px 24px rgba(6, 12, 24, 0.40);
+}
+
+.labs-article-shell .recharts-tooltip-label,
+.labs-article-shell .recharts-tooltip-item {
+  color: #f3f7ff !important;
+}
+
+/* インライン SVG の暗色文字・明色グリッド線を自動補正 */
+.labs-article-shell svg text[fill="#0f172a"],
+.labs-article-shell svg text[fill="#1e293b"],
+.labs-article-shell svg text[fill="#334155"],
+.labs-article-shell svg text[fill="#475569"],
+.labs-article-shell svg text[fill="#64748b"],
+.labs-article-shell svg text[fill="#1d4ed8"] {
+  fill: #b0c1d7;
+}
+
+.labs-article-shell svg line[stroke="#e2e8f0"],
+.labs-article-shell svg line[stroke="#cbd5e1"],
+.labs-article-shell svg line[stroke="#f1f5f9"] {
+  stroke: rgba(243, 247, 255, 0.14);
+}
+
+.labs-article-shell svg line[stroke="#0f172a"],
+.labs-article-shell svg path[stroke="#334155"] {
+  stroke: #b0c1d7;
+}
+
+.labs-article-shell svg rect[fill="#f1f5f9"],
+.labs-article-shell svg rect[fill="#e2e8f0"] {
+  fill: #273245;
+}
+
+.labs-article-shell svg path[fill="#ffffff"] {
+  fill: #222b3a;
+  stroke: rgba(243, 247, 255, 0.22);
+}
+
+/* 地図・散布図などの選択ドット・境界線は視認性を維持 */
+.labs-article-shell svg line[stroke="#1d4ed8"] {
+  stroke: #8ab9ff;
+}

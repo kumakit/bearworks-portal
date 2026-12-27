@@ -145,7 +145,7 @@ export function HourlyCaseChart() {
           <rect x="58" y="306" width="594" height="66" fill="#fff7ed" /><rect x="58" y="372" width="594" height="66" fill="#eff6ff" />
           {[-6, -3, 0, 3, 6].map(value => <g key={value}><line x1="58" x2="652" y1={deltaY(value)} y2={deltaY(value)} stroke={value === 0 ? ink : grid} /><text x="45" y={deltaY(value) + 4} textAnchor="end" fontSize="12" fill={ink}>{signed(value, 0)}</text></g>)}
           <line x1={x(midnight.datetime)} x2={x(midnight.datetime)} y1="306" y2="438" stroke="#94a3b8" strokeDasharray="4 5" />
-          <path d={path(temperatureDifference, deltaY)} fill="none" stroke="#334155" strokeWidth="2" />
+          <path d={path(temperatureDifference, deltaY)} fill="none" stroke="#8ab9ff" strokeWidth="2" />
           {series.map(point => { const v = temperatureDifference(point); return v === null ? null : <circle key={point.datetime} cx={x(point.datetime)} cy={deltaY(v)} r="3" fill={v >= 0 ? orange : blue} />; })}
           <text x="646" y="323" textAnchor="end" fontSize="12" fill={orange}>＋ 八王子が高温</text><text x="646" y="427" textAnchor="end" fontSize="12" fill={blue}>− 八王子が低温</text>
           {series.filter(point => (point.date === initialDate && [1, 6, 12, 18].includes(point.hour)) || (point.date !== initialDate && [0, 6].includes(point.hour))).map(point => <text key={point.datetime} x={x(point.datetime)} y="461" textAnchor="middle" fontSize="13" fill={ink}>{point.date !== initialDate ? "翌" : ""}{point.hour}時</text>)}

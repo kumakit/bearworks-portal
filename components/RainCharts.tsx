@@ -4,7 +4,7 @@ import { useState } from "react";
 import type { RainData } from "@/lib/hachioji-rain-autumn-publication";
 
 const number = (n: number, digits = 1) => n.toLocaleString("ja-JP", { maximumFractionDigits: digits, minimumFractionDigits: digits });
-const colors = { h: "#0369a1", t: "#a16207" };
+const colors = { h: "#8ab9ff", t: "#ffbf67" };
 const options = [
   { key: "total", title: "降水量", unit: "mm/年", axis: 2500 },
   { key: "wet_days", title: "降水日数", unit: "日/年", axis: 150 },

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { ArrowRight, Backpack, Clock3, CloudSun, ExternalLink, Map, TriangleAlert } from "lucide-react";
 import InternalLink from "@/components/InternalLink";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import { takaoGearProvenance } from "@/lib/content-provenance";
 
@@ -84,9 +84,9 @@ export default function TakaoGearPage() {
   };
 
   return (
-    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+    <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <PublicSiteHeader />
+      <PortalHeader activePath="/labs" />
       <article className="space-y-10 leading-relaxed">
         <header className="overflow-hidden rounded-[2rem] bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-950 p-6 text-white md:p-10">
           <div className="grid items-center gap-8 lg:grid-cols-2">

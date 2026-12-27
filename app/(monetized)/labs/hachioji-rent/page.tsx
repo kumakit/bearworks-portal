@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "@/components/InternalLink";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
+import PortalHeader from "@/components/PortalHeader";
 import { HachiojiRentTrend, RentCityTrend, RentHousingTypes } from "@/components/hachioji/RentCharts";
 import data from "./data/rent-data.json";
 
@@ -54,8 +54,8 @@ const tableClass = "w-full min-w-[640px] border-collapse text-left text-sm";
 const cellClass = "border-b border-slate-200 px-3 py-3 tabular-nums";
 
 export default function HachiojiRentPage() {
-  return <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
-    <PublicSiteHeader />
+  return <main className="labs-article-shell mx-auto w-full min-w-0 max-w-6xl px-4 py-6 text-slate-700 sm:px-6">
+    <PortalHeader activePath="/labs" />
     <article className="mx-auto max-w-5xl space-y-12 py-6 text-base leading-8">
       <header className="overflow-hidden rounded-[2rem] bg-slate-950 text-white">
         <div className="grid items-center gap-8 px-6 py-10 sm:px-10 sm:py-14 lg:grid-cols-2">

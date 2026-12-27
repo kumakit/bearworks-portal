@@ -6,8 +6,8 @@ import { heatColor } from "@/lib/wikipedia-clock-colors";
 import type { ClockSeries, CurveMode, DayRow } from "@/lib/wikipedia-clock-publication";
 
 const modeLabels: Record<CurveMode, string> = { all: "28日すべて", workdays: "平日（祝日を除く）", weekends: "土日" };
-const colors: Record<string, string> = { ja: "#be123c", ko: "#2563eb", de: "#b45309", hi: "#047857", en: "#6d28d9", all: "#334155" };
-const axis = { fontSize: 12, fill: "#475569" };
+const colors: Record<string, string> = { ja: "#f69dbc", ko: "#8ab9ff", de: "#ffbf67", hi: "#70dab0", en: "#c5b1ff", all: "#b0c1d7" };
+const axis = { fontSize: 12, fill: "#b0c1d7" };
 const hours = Array.from({ length: 24 }, (_, h) => h);
 
 
@@ -78,9 +78,9 @@ export function WeekdayPanel({ series }: { series: ClockSeries }) {
       <YAxis domain={[0, 120]} ticks={[0, 50, 100]} tick={axis} width={40} />
       <Tooltip formatter={(v, name) => [v == null ? "—" : Number(v).toFixed(1), name === "workdays" ? "平日" : name === "weekends" ? "土日" : "平日の祝日"]} labelFormatter={(v) => `${v}時${series.minuteOffset ? "30分〜" : "台"}`} />
       <Legend formatter={(value) => (value === "workdays" ? "平日" : value === "weekends" ? "土日" : "平日の祝日")} />
-      <Line type="monotone" dataKey="workdays" stroke="#1e3a8a" strokeWidth={2.5} dot={false} isAnimationActive={false} />
-      <Line type="monotone" dataKey="weekends" stroke="#d97706" strokeWidth={2.5} dot={false} isAnimationActive={false} />
-      {series.curves.holidays ? <Line type="monotone" dataKey="holidays" stroke="#64748b" strokeWidth={1.5} strokeDasharray="5 4" dot={false} isAnimationActive={false} /> : null}
+      <Line type="monotone" dataKey="workdays" stroke="#8ab9ff" strokeWidth={2.5} dot={false} isAnimationActive={false} />
+      <Line type="monotone" dataKey="weekends" stroke="#ffbf67" strokeWidth={2.5} dot={false} isAnimationActive={false} />
+      {series.curves.holidays ? <Line type="monotone" dataKey="holidays" stroke="#b0c1d7" strokeWidth={1.5} strokeDasharray="5 4" dot={false} isAnimationActive={false} /> : null}
     </LineChart></ResponsiveContainer>
   </div>;
 }
