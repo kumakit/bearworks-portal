@@ -1,0 +1,69 @@
+.header,
+.header nav,
+.header a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #f3f7ff;
+}
+
+.header nav {
+  justify-content: space-between;
+  width: 100%;
+}
+
+.header a {
+  min-height: 44px;
+  gap: 0.3rem;
+}
+
+.header a:focus-visible {
+  outline: 2px solid #8ab9ff;
+  outline-offset: 3px;
+}
+
+.header a:hover {
+  color: #b6d2ff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.header a.active {
+  color: #8ab9ff;
+}
+
+.logo {
+  background: #222b3a;
+  box-shadow: 0 5px 22px #142b500a;
+  border: 1px solid #455c7b0d;
+  padding: 0 1rem;
+  border-radius: 2rem;
+}
+
+.logo img {
+  border-radius: 50%;
+}
+
+.header .shortcuts {
+  padding: 0 0.75rem;
+  background: #253a5a;
+  color: #b6d2ff;
+  border-radius: 1.5rem;
+  font-size: clamp(0.7rem, 3.4vw, 0.875rem);
+}
+
+@media (min-width: 710px) {
+  .header nav {
+    width: auto;
+    gap: 1rem;
+  }
+}

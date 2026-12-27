@@ -1,0 +1,321 @@
+body:has(.labsPage) {
+  background: #141b27;
+  color-scheme: dark;
+}
+
+.labsPage {
+  --muted: #b0c1d7;
+  --line: #f3f7ff1a;
+  --surface: #222b3a;
+  --accent: #8ab9ff;
+  width: 100%;
+  max-width: 64rem;
+  color: #f3f7ff;
+}
+
+.labsPage footer,
+.labsPage footer p {
+  color: var(--muted);
+  border-color: var(--line);
+}
+
+.labsPage a:focus-visible {
+  outline: 2px solid #8ab9ff;
+  outline-offset: 3px;
+}
+
+.labsPage footer a:hover {
+  color: #b6d2ff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+/* ポータル・Docs統一の高尾山稜線 Bento ヒーロー */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: clamp(1.4rem, 3.2vw, 2.25rem);
+  border-radius: clamp(1.75rem, 3.6vw, 2.5rem);
+  background: linear-gradient(120deg, #222b3a 42%, #233c5d);
+  border: 1px solid rgba(182, 210, 255, 0.12);
+  box-shadow: 0 8px 28px rgba(6, 12, 24, 0.28);
+}
+
+.ridge,
+.hero::after {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.ridge {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: #74b2ed;
+}
+
+.hero::after {
+  content: "";
+  top: 44%;
+  right: 11%;
+  transform: translate(50%, -50%);
+  width: clamp(2.5rem, 6.5vw, 4rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffbd6099;
+}
+
+@media (max-width: 639px) {
+  .hero::after {
+    top: 1.35rem;
+    right: 1.35rem;
+    transform: none;
+    width: 2.2rem;
+    opacity: 0.72;
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #8ab9ff;
+}
+
+.heroTitle {
+  font-size: clamp(1.6rem, 3.6vw, 2.35rem);
+  font-weight: 850;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: #f3f7ff;
+}
+
+.heroDesc {
+  max-width: 42rem;
+  font-size: 0.9rem;
+  line-height: 1.68;
+  color: var(--muted);
+}
+
+.jumpNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.35rem;
+}
+
+.jumpPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0.4rem 0.9rem;
+  border-radius: 9999px;
+  background: rgba(20, 27, 39, 0.62);
+  border: 1px solid rgba(182, 210, 255, 0.16);
+  color: #f3f7ff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  transition: transform 140ms ease, border-color 140ms ease, background-color 140ms ease;
+}
+
+.jumpPill:hover {
+  transform: translateY(-1px);
+  background: #253a5a;
+  border-color: rgba(182, 210, 255, 0.38);
+  color: #f3f7ff;
+}
+
+.jumpDot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--pill-accent, #8ab9ff);
+  flex-shrink: 0;
+}
+
+.jumpCount {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* シリーズセクション */
+.seriesSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  scroll-margin-top: 3rem;
+}
+
+.seriesHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0 0.25rem;
+}
+
+.seriesMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.seriesTag {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--series-accent, #8ab9ff);
+}
+
+.seriesHeading {
+  font-size: clamp(1.2rem, 2.3vw, 1.45rem);
+  font-weight: 800;
+  line-height: 1.3;
+  color: #f3f7ff;
+  scroll-margin-top: 3rem;
+}
+
+.seriesSub {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.seriesBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.7rem;
+  border-radius: 9999px;
+  background: var(--series-bg, #222b3a);
+  border: 1px solid var(--series-border, rgba(182, 210, 255, 0.16));
+  color: var(--series-accent, #8ab9ff);
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* カードグリッド */
+.cardGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .cardGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+}
+
+.cardLink {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+  height: 100%;
+  padding: 1.35rem 1.45rem;
+  border-radius: clamp(1.35rem, 2.5vw, 1.75rem);
+  background: var(--series-bg, #222b3a);
+  border: 1px solid var(--series-border, rgba(182, 210, 255, 0.12));
+  box-shadow: 0 5px 22px #142b500a;
+  color: #f3f7ff;
+  transition: transform 150ms ease, border-color 150ms ease, filter 150ms ease;
+}
+
+.cardLink:hover {
+  transform: translateY(-2px);
+  border-color: var(--series-hover, rgba(182, 210, 255, 0.4));
+  filter: brightness(1.07);
+}
+
+.cardKicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--series-accent, #8ab9ff);
+}
+
+.cardTitle {
+  margin-top: 0.45rem;
+  font-size: 1rem;
+  font-weight: 750;
+  line-height: 1.45;
+  color: #f3f7ff;
+}
+
+.cardSummary {
+  margin-top: 0.5rem;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.cardArrow {
+  color: var(--series-accent, #8ab9ff);
+  transition: transform 150ms ease;
+}
+
+.cardLink:hover .cardArrow {
+  transform: translateX(3px);
+}
+
+/* シリーズ別のポータル5色ティント */
+.toneSky {
+  --series-bg: #1d3049;
+  --series-accent: #8ab9ff;
+  --series-border: rgba(138, 185, 255, 0.18);
+  --series-hover: rgba(138, 185, 255, 0.45);
+  --pill-accent: #8ab9ff;
+}
+
+.toneMint {
+  --series-bg: #192f29;
+  --series-accent: #70dab0;
+  --series-border: rgba(112, 218, 176, 0.16);
+  --series-hover: rgba(112, 218, 176, 0.45);
+  --pill-accent: #70dab0;
+}
+
+.toneLavender {
+  --series-bg: #29283c;
+  --series-accent: #c5b1ff;
+  --series-border: rgba(197, 177, 255, 0.16);
+  --series-hover: rgba(197, 177, 255, 0.45);
+  --pill-accent: #c5b1ff;
+}

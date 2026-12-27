@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { BarChart3, BookOpen, Gamepad2, Hand, LockKeyhole, Sparkles, User } from "lucide-react";
+import { BarChart3, BookOpen, Gamepad2, Hand, Sparkles, User } from "lucide-react";
 import Link from "@/components/InternalLink";
+import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import { problems } from "./toukei/problems/problem-data";
 import { NewsCard, WeatherCard } from "./Today";
@@ -59,23 +60,7 @@ const sections = [
 export default function Home() {
   return (
     <main className={styles.home}>
-      <header className={styles.header}>
-        <Link href="/" className={styles.logo}>
-          <Image src="/icon.png" width={24} height={24} unoptimized alt="" />bearworks.uk
-        </Link>
-        <nav aria-label="主要ナビゲーション">
-          <Link href="/weather">天気</Link>
-          <Link href="/ai-news">AIニュース</Link>
-          <a href={drill}>ドリル</a>
-          <Link href="/labs">分析</Link>
-          <a href={apps}>アプリ</a>
-        </nav>
-        <nav aria-label="よく使うページ" className={styles.shortcuts}>
-          <Link href={population}>八王子シリーズ</Link>
-          <a href={docs}>Docs</a>
-          <a href="/dashboard" title="認証が必要です"><LockKeyhole size={14} />ダッシュボード</a>
-        </nav>
-      </header>
+      <PortalHeader />
       <div className={styles.grid}>
         <section className={styles.intro}>
           <svg className={styles.ridge} viewBox="0 0 600 250" preserveAspectRatio="none" aria-hidden="true" fill="currentColor">
