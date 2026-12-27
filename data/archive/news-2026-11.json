@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-28",
+    "daily_summary": "本日のAIニュースは、次世代ハードウェアを活用した技術革新や法務・防衛・スポーツなどの多岐にわたる分野での実用化が進む一方で、企業間の大型訴訟やNvidiaのガバナンス評価の揺らぎ、さらに破産したAIサービスにおけるユーザーデータの売却を巡り多数の州司法長官が異議を唱えるなど、法務・プライバシー・セキュリティ面での重大な課題やリスクも浮き彫りになる一日となりました。",
+    "articles": [
+      {
+        "title": "Hugging Face、AWS Trainium3上でLTX-2.5を用いた動画生成を披露",
+        "content": "Hugging FaceがAWSの最新チップ「Trainium3」を活用し、動画生成モデル「LTX-2.5」による動画生成の実行結果を公開した。次世代ハードウェアでの効率的なマルチモーダル推論の検証として重要である。",
+        "source": "Hugging Face",
+        "published_at": "2026-11-28",
+        "url": "https://huggingface.co/blog/video-trainium3",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "OpenAI、Appleを営業秘密の盗用で提訴か",
+        "content": "OpenAIがAppleに対して営業秘密の盗用を主張し提訴したと報じられた。業界トップ企業間の法的闘争は、エコシステムの構築や今後の提携関係に重大な影響を及ぼす可能性がある。",
+        "source": "Google News",
+        "published_at": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGtieDBobjNDaXM1bEx6bzY0dndSdDM2bC1iVl9XWG9JRFdoWTF1WHJrOGU2QTJLWFFDT3lnanF1YVB6WUhIa2tObzd4Znh0VHBsQlZwdmxXTzNXZkxDWS04dXFZX2llZ3JrM2hMWW9yY0xxaWxfLTl3eDRzVVVBSk1PaWtCSHM?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Character.AIの個人データ売却計画に対し、州司法長官らが法的異議を申し立て",
+        "content": "破産手続きを進めるCharacter.aiが2100万人以上の機密データを競売にかける計画に対し、米国の複数州の司法長官が異議を唱えた。AIサービスの破綻に伴うプライバシー保護やユーザーデータの取り扱いに関する重大な法的課題を浮き彫りにしている。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-28",
+        "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "英中央銀行が警告、量子コンピューターより先にAIが暗号を破るリスク",
+        "content": "英中央銀行が、量子コンピューターの登場よりも先にAIが既存の暗号システムを脅かす可能性を指摘した。耐量子計算機暗号への移行スケジュールやセキュリティ対策に新たな視点を与える。",
+        "source": "Google News",
+        "published_at": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJd0dycDhLSUR4UDlMXzBEa0NNM3VXZEVuRWlJVmpPX2VrYkFiaUJHTnNXWF9MMnRLVmE0Y2oyUGFPbXE3dUdOZWxoT1dMVXowUkxnQ01R?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "OpenAI、法務チーム向けAIソリューション「Connected intelligence」を発表",
+        "content": "OpenAIが企業内法務チーム向けに、ビジネスコンテキストの統合や再利用可能なワークフロー構築を支援するAIソリューションを発表した。法務業務の効率化と外部顧問弁護士との連携強化に寄与する。",
+        "source": "OpenAI",
+        "published_at": "2026-11-28",
+        "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+        "category": "事業・投資"
+      },
+      {
+        "title": "S&P、Nvidiaのガバナンスおよびキーマン・リスクを理由に格下げを検討",
+        "content": "格付け会社S&Pが、経営陣のコンプライアンス違反やキーマン・リスクを背景にNvidiaの格付けをAA-へ引き下げる検討に入った。半導体市場のサプライチェーンや投資家に重大な影響を与える可能性がある。",
+        "source": "TechCrunch",
+        "published_at": "2026-11-28",
+        "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "42州の司法長官、破産手続き中のCharacter.AIによるチャット履歴売却の差し止めを要求",
+        "content": "米国の42州の司法長官が、破産手続きを進めるCharacter.AIに対し、ユーザーのプライベートなチャット履歴の競売・売却を阻止するよう動き出した。AIサービスのユーザーデータの取扱いやプライバシー保護に関わる重要な問題である。",
+        "source": "The Verge",
+        "published_at": "2026-11-28",
+        "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+        "category": "政策・安全"
+      },
+      {
+        "title": "ポーランド国防省、パランティアのAIツール導入に向け協定を締結",
+        "content": "ポーランド国防省がパランティアのAI技術使用に向けた協定を締結し、防衛分野での活用を進める方針を固めた。国家安全保障や防衛領域におけるAIエージェント・データ基盤の実用化を加速させる事例として重要である。",
+        "source": "Google News",
+        "published_at": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51U3NRd3hIa1B6LTRZczlIUk9WMHNHUWY0R0dCYVA0R3JfWFdQelFVRkhGdnJfUnNleWNkdWticHJyQjdxa2YxOG5aWGpFai1YNG04cGhfbm9JejF1Qzk5eDhuRDRTVy10bjUyNmNoRXBjY2h6ZndDVk1lMTB6V2M?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "AndroidのDIYウィジェットとAIを活用した「バイブコーディング」の可能性",
+        "content": "ユーザーが日常のバスの到着時間などをリアルタイムで確認するため、AndroidのDIYウィジェットとAIを組み合わせた活用方法が紹介されている。プログラミングの敷居を下げる新しい体験として実用的である。",
+        "source": "The Verge",
+        "published_at": "2026-11-28",
+        "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google Gemini、ゴールデンステート・ウォリアーズの公式パートナーに就任",
+        "content": "GoogleがGeminiを活用し、NBAのゴールデンステート・ウォリアーズやチェイス・センターのファン体験および事業運営を強化すると発表した。スポーツエンターテインメント領域でのAI活用事例として注目される。",
+        "source": "Google AI",
+        "published_at": "2026-11-28",
+        "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "daily_summary": "本日のAIニュースでは、Hugging Face社によるマルチエージェントシステムのガイドやAMD向けベンチマークなどの実践的な開発支援情報の公開が相次ぐ一方、AIによるリーマン予想の証明に対する検証の難しさや、音楽機材業界へのソフトウェア自動化の波など技術革新が多方面で進んでいます。他方で、米国の対中規制強化に伴うNvidiaの東南アジアへのチップ出荷一時停止や、子どもの安全を守るためのニューヨーク州におけるAIおもちゃの5年間禁止、さらに日本政府による海外勢も対象とした安全対策不備への立ち入り検査導入検討など、国内外でAIの安全性確保や規制強化に向けた法整備・ガバナンスの動きが一段と加速していることが示されています。",
     "articles": [
