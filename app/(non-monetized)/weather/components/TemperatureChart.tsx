@@ -132,16 +132,16 @@ export default function TemperatureChart({ locations }: TemperatureChartProps) {
                 <stop offset="95%" stopColor="#a78bfa" stopOpacity={0} />
               </linearGradient>
             </defs>
-            <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" />
+            <CartesianGrid strokeDasharray="3 3" stroke="rgba(243,247,255,0.14)" />
             <XAxis
               dataKey="hour"
-              tick={{ fontSize: 11, fill: "#9ca3af" }}
+              tick={{ fontSize: 11, fill: "#b0c1d7" }}
               tickLine={false}
-              axisLine={{ stroke: "#e5e7eb" }}
+              axisLine={{ stroke: "rgba(243,247,255,0.20)" }}
               interval={2}
             />
             <YAxis
-              tick={{ fontSize: 11, fill: "#9ca3af" }}
+              tick={{ fontSize: 11, fill: "#b0c1d7" }}
               tickLine={false}
               axisLine={false}
               tickFormatter={(v) => `${v}°`}

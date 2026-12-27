@@ -1,13 +1,13 @@
-/* Bearworks Labs 個別記事（/labs/*）専用ダークネイビーテーマ */
-/* body:has(.labs-article-shell) に限定し、/toukei や /about 等のライトページには影響させない */
+/* Bearworks ダークネイビー共通テーマ（/labs/*・/weather・/ai-news・/dashboard/*） */
+/* body:has(...) に限定し、/toukei 等のライトページには影響させない */
 
-body:has(.labs-article-shell) {
+body:has(.labs-article-shell, .portal-dark-shell) {
   background: #141b27;
   color: #d6e2f2;
   color-scheme: dark;
 }
 
-.labs-article-shell {
+:is(.labs-article-shell, .portal-dark-shell) {
   --bw-bg: #141b27;
   --bw-surface: #222b3a;
   --bw-surface-soft: #1a2333;
@@ -31,302 +31,219 @@ body:has(.labs-article-shell) {
   color: var(--bw-body);
 }
 
-.labs-article-shell article {
+:is(.labs-article-shell, .portal-dark-shell) article {
   color: var(--bw-body);
 }
 
-/* フッター（PublicSiteFooter） */
-.labs-article-shell footer,
-.labs-article-shell footer p {
+/* フッター（PublicSiteFooter / 各サブサイトフッター） */
+:is(.labs-article-shell, .portal-dark-shell) footer,
+:is(.labs-article-shell, .portal-dark-shell) footer p {
   color: var(--bw-muted);
   border-color: var(--bw-line-soft);
 }
 
-.labs-article-shell footer a:hover {
+:is(.labs-article-shell, .portal-dark-shell) footer a:hover {
   color: #b6d2ff;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
-.labs-article-shell a:focus-visible,
-.labs-article-shell button:focus-visible,
-.labs-article-shell summary:focus-visible,
-.labs-article-shell select:focus-visible {
+:is(.labs-article-shell, .portal-dark-shell) :is(a, button, summary, select):focus-visible {
   outline: 2px solid var(--bw-sky-fg);
   outline-offset: 2px;
 }
 
 /* サーフェス変換（白・ライトグレー面） */
-.labs-article-shell .bg-white,
-.labs-article-shell .bg-white\/95,
-.labs-article-shell .bg-white\/80 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-white, .bg-white\/95, .bg-white\/90, .bg-white\/80) {
   background-color: var(--bw-surface);
 }
 
-.labs-article-shell .bg-slate-50,
-.labs-article-shell .bg-gray-50,
-.labs-article-shell .bg-gray-50\/70 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-slate-50, .bg-gray-50, .bg-gray-50\/70, .bg-gray-50\/40, .bg-gray-50\/20) {
   background-color: var(--bw-surface-soft);
 }
 
-.labs-article-shell .bg-slate-100,
-.labs-article-shell .bg-gray-100,
-.labs-article-shell .bg-slate-200,
-.labs-article-shell .bg-gray-200 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-slate-100, .bg-gray-100, .bg-slate-200, .bg-gray-200) {
   background-color: var(--bw-surface-elevated);
 }
 
 /* ポータル 5 色ティント変換（ライト系パステル面） */
-.labs-article-shell .bg-sky-50,
-.labs-article-shell .bg-cyan-50,
-.labs-article-shell .bg-blue-50,
-.labs-article-shell .bg-blue-50\/40,
-.labs-article-shell .bg-blue-50\/60 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-sky-50, .bg-cyan-50, .bg-blue-50, .bg-blue-50\/40, .bg-blue-50\/60, .bg-blue-100, .bg-blue-500\/5) {
   background-color: var(--bw-sky-bg);
   border-color: rgba(138, 185, 255, 0.22);
 }
 
-.labs-article-shell .bg-indigo-50,
-.labs-article-shell .bg-indigo-50\/40,
-.labs-article-shell .bg-indigo-50\/60,
-.labs-article-shell .bg-indigo-50\/70,
-.labs-article-shell .bg-purple-50\/50,
-.labs-article-shell .bg-purple-50\/60,
-.labs-article-shell details[open].open\:bg-indigo-50\/40 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-indigo-50, .bg-indigo-50\/40, .bg-indigo-50\/60, .bg-indigo-50\/70, .bg-purple-50, .bg-purple-50\/50, .bg-purple-50\/60, .bg-purple-100\/60, .bg-purple-500\/5, .bg-violet-50, details[open].open\:bg-indigo-50\/40) {
   background-color: var(--bw-lavender-bg);
   border-color: rgba(197, 177, 255, 0.22);
 }
 
-.labs-article-shell .bg-emerald-50,
-.labs-article-shell .bg-emerald-100,
-.labs-article-shell .bg-green-50,
-.labs-article-shell .bg-green-50\/50,
-.labs-article-shell .bg-green-50\/10,
-.labs-article-shell .bg-green-100,
-.labs-article-shell .bg-teal-50 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-emerald-50, .bg-emerald-100, .bg-green-50, .bg-green-50\/50, .bg-green-50\/10, .bg-green-100, .bg-teal-50) {
   background-color: var(--bw-mint-bg);
   border-color: rgba(112, 218, 176, 0.22);
 }
 
-.labs-article-shell .bg-amber-50,
-.labs-article-shell .bg-orange-50,
-.labs-article-shell .bg-orange-100,
-.labs-article-shell .bg-orange-200 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-amber-50, .bg-amber-50\/50, .bg-amber-100\/60, .bg-orange-50, .bg-orange-100, .bg-orange-200) {
   background-color: var(--bw-amber-bg);
   border-color: rgba(255, 191, 103, 0.22);
 }
 
-.labs-article-shell .bg-rose-50,
-.labs-article-shell .bg-rose-50\/60 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-rose-50, .bg-rose-50\/60, .bg-red-50, .bg-red-500\/5) {
   background-color: var(--bw-rose-bg);
   border-color: rgba(246, 157, 188, 0.22);
 }
 
 /* ホバー時のライト背景をダーク寄りへ補正 */
-.labs-article-shell .hover\:bg-slate-100:hover,
-.labs-article-shell .hover\:bg-gray-50:hover,
-.labs-article-shell .hover\:bg-emerald-100:hover {
+:is(.labs-article-shell, .portal-dark-shell) :is(.hover\:bg-slate-100, .hover\:bg-gray-50, .hover\:bg-gray-100, .hover\:bg-emerald-100, .hover\:bg-purple-100\/60):hover {
   background-color: #253a5a;
 }
 
 /* テキスト高コントラスト変換 */
-.labs-article-shell .text-slate-950,
-.labs-article-shell .text-slate-900,
-.labs-article-shell .text-slate-800,
-.labs-article-shell .text-gray-900,
-.labs-article-shell .text-zinc-800,
-.labs-article-shell .text-primary {
+:is(.labs-article-shell, .portal-dark-shell) :is(.text-slate-950, .text-slate-900, .text-slate-800, .text-gray-900, .text-gray-800, .text-zinc-800, .text-primary) {
   color: var(--bw-fg);
 }
 
-.labs-article-shell .text-slate-700,
-.labs-article-shell .text-slate-600,
-.labs-article-shell .text-slate-500,
-.labs-article-shell .text-gray-600,
-.labs-article-shell .text-zinc-700,
-.labs-article-shell .text-zinc-650,
-.labs-article-shell .text-zinc-600,
-.labs-article-shell .text-muted {
+:is(.labs-article-shell, .portal-dark-shell) :is(.text-slate-700, .text-slate-600, .text-slate-500, .text-gray-700, .text-gray-600, .text-gray-500, .text-gray-400, .text-gray-300, .text-zinc-700, .text-zinc-650, .text-zinc-600, .text-zinc-400, .text-muted) {
   color: var(--bw-muted);
 }
 
-.labs-article-shell .text-sky-950,
-.labs-article-shell .text-sky-900,
-.labs-article-shell .text-sky-800,
-.labs-article-shell .text-sky-700,
-.labs-article-shell .text-cyan-950,
-.labs-article-shell .text-cyan-900,
-.labs-article-shell .text-cyan-800,
-.labs-article-shell .text-cyan-700,
-.labs-article-shell .text-blue-950,
-.labs-article-shell .text-blue-900,
-.labs-article-shell .text-blue-800,
-.labs-article-shell .text-blue-700,
-.labs-article-shell .text-blue-600,
-.labs-article-shell .text-blue-500 {
+:is(.labs-article-shell, .portal-dark-shell) .text-muted\/60 {
+  color: rgba(176, 193, 215, 0.72);
+}
+
+:is(.labs-article-shell, .portal-dark-shell) :is(.text-sky-950, .text-sky-900, .text-sky-800, .text-sky-700, .text-cyan-950, .text-cyan-900, .text-cyan-800, .text-cyan-700, .text-blue-950, .text-blue-900, .text-blue-800, .text-blue-700, .text-blue-600, .text-blue-500) {
   color: var(--bw-sky-fg);
 }
 
-.labs-article-shell .text-indigo-950,
-.labs-article-shell .text-indigo-900,
-.labs-article-shell .text-indigo-800,
-.labs-article-shell .text-indigo-700,
-.labs-article-shell .text-indigo-600,
-.labs-article-shell .text-purple-950,
-.labs-article-shell .text-purple-900,
-.labs-article-shell .text-purple-800 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.text-indigo-950, .text-indigo-900, .text-indigo-800, .text-indigo-700, .text-indigo-600, .text-purple-950, .text-purple-900, .text-purple-800, .text-purple-700, .text-purple-600, .text-purple-500, .text-violet-700) {
   color: var(--bw-lavender-fg);
 }
 
-.labs-article-shell .text-emerald-950,
-.labs-article-shell .text-emerald-800,
-.labs-article-shell .text-emerald-700,
-.labs-article-shell .text-teal-950,
-.labs-article-shell .text-teal-900,
-.labs-article-shell .text-teal-800,
-.labs-article-shell .text-green-800,
-.labs-article-shell .text-green-700,
-.labs-article-shell .text-green-600 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.text-emerald-950, .text-emerald-800, .text-emerald-700, .text-emerald-600, .text-teal-950, .text-teal-900, .text-teal-800, .text-green-800, .text-green-700, .text-green-600) {
   color: var(--bw-mint-fg);
 }
 
-.labs-article-shell .text-amber-950,
-.labs-article-shell .text-amber-900,
-.labs-article-shell .text-amber-800,
-.labs-article-shell .text-amber-700,
-.labs-article-shell .text-yellow-800,
-.labs-article-shell .text-orange-950,
-.labs-article-shell .text-orange-900,
-.labs-article-shell .text-orange-800,
-.labs-article-shell .text-orange-700 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.text-amber-950, .text-amber-900, .text-amber-800, .text-amber-700, .text-amber-700\/90, .text-amber-600, .text-amber-500, .text-yellow-800, .text-orange-950, .text-orange-900, .text-orange-800, .text-orange-700, .text-orange-600) {
   color: var(--bw-amber-fg);
 }
 
-.labs-article-shell .text-rose-950,
-.labs-article-shell .text-rose-900,
-.labs-article-shell .text-rose-800,
-.labs-article-shell .text-rose-700,
-.labs-article-shell .text-rose-500 {
+:is(.labs-article-shell, .portal-dark-shell) :is(.text-rose-950, .text-rose-900, .text-rose-800, .text-rose-700, .text-rose-500, .text-red-600, .text-red-500, .text-red-400) {
   color: var(--bw-rose-fg);
 }
 
+:is(.labs-article-shell, .portal-dark-shell) :is(.hover\:text-gray-700, .hover\:text-gray-600, .hover\:text-gray-500, .hover\:text-primary):hover {
+  color: var(--bw-fg);
+}
+
+:is(.labs-article-shell, .portal-dark-shell) .hover\:text-purple-700:hover {
+  color: #ddd0ff;
+}
+
 /* 濃い背景カード上の文字色は必ず明るく維持 */
-.labs-article-shell :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-900, .bg-sky-950, .bg-sky-800, .bg-indigo-900, .bg-blue-950, .bg-teal-900, .bg-emerald-800, .bg-cyan-800, .bg-rose-800, .bg-slate-800, .bg-slate-700) {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-900, .bg-sky-950, .bg-sky-800, .bg-indigo-900, .bg-blue-950, .bg-teal-900, .bg-emerald-800, .bg-cyan-800, .bg-rose-800, .bg-slate-800, .bg-slate-700) {
   color: #f3f7ff;
 }
 
-.labs-article-shell :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-900, .bg-sky-950, .bg-sky-800, .bg-indigo-900, .bg-blue-950, .bg-teal-900, .bg-emerald-800, .bg-cyan-800, .bg-rose-800, .bg-slate-800, .bg-slate-700) :is(h1, h2, h3, strong) {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-900, .bg-sky-950, .bg-sky-800, .bg-indigo-900, .bg-blue-950, .bg-teal-900, .bg-emerald-800, .bg-cyan-800, .bg-rose-800, .bg-slate-800, .bg-slate-700) :is(h1, h2, h3, strong) {
   color: #f3f7ff;
 }
 
-.labs-article-shell :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-950, .bg-blue-950, .bg-teal-900, .bg-slate-800, .bg-slate-700) :is(p, figcaption, span.text-slate-300, span.text-slate-200) {
+:is(.labs-article-shell, .portal-dark-shell) :is(.bg-slate-900, .bg-slate-950, .bg-emerald-950, .bg-sky-950, .bg-blue-950, .bg-teal-900, .bg-slate-800, .bg-slate-700) :is(p, figcaption, span.text-slate-300, span.text-slate-200) {
   color: #c9d8eb;
 }
 
 /* ボタン・aria-pressed アクティブ状態 */
-.labs-article-shell button[aria-pressed="true"] {
+:is(.labs-article-shell, .portal-dark-shell) button[aria-pressed="true"] {
   color: #f3f7ff;
 }
 
-.labs-article-shell button[aria-pressed="false"] {
+:is(.labs-article-shell, .portal-dark-shell) button[aria-pressed="false"] {
   background-color: var(--bw-surface-deep);
   border-color: var(--bw-line);
   color: var(--bw-muted);
 }
 
-.labs-article-shell button[aria-pressed="false"]:hover {
+:is(.labs-article-shell, .portal-dark-shell) button[aria-pressed="false"]:hover {
   background-color: #253a5a;
   border-color: rgba(138, 185, 255, 0.45);
   color: var(--bw-fg);
 }
 
 /* ボーダー色変換 */
-.labs-article-shell .border-slate-100,
-.labs-article-shell .border-slate-200,
-.labs-article-shell .border-slate-300,
-.labs-article-shell .border-slate-400,
-.labs-article-shell .border-gray-100,
-.labs-article-shell .border-gray-200,
-.labs-article-shell .border-sky-100,
-.labs-article-shell .border-sky-200,
-.labs-article-shell .border-cyan-100,
-.labs-article-shell .border-blue-100,
-.labs-article-shell .border-blue-200,
-.labs-article-shell .border-indigo-100,
-.labs-article-shell .border-indigo-300,
-.labs-article-shell .border-purple-100,
-.labs-article-shell .border-purple-200,
-.labs-article-shell .border-emerald-100,
-.labs-article-shell .border-emerald-200,
-.labs-article-shell .border-emerald-300,
-.labs-article-shell .border-green-100,
-.labs-article-shell .border-green-200,
-.labs-article-shell .border-teal-200,
-.labs-article-shell .border-amber-100,
-.labs-article-shell .border-amber-200,
-.labs-article-shell .border-orange-100,
-.labs-article-shell .border-rose-100 {
+:is(.labs-article-shell, .portal-dark-shell) :is(
+  .border-slate-100, .border-slate-200, .border-slate-300, .border-slate-400,
+  .border-gray-100, .border-gray-200, .border-gray-300,
+  .border-sky-100, .border-sky-200, .border-cyan-100,
+  .border-blue-100, .border-blue-200,
+  .border-indigo-100, .border-indigo-300,
+  .border-purple-100, .border-purple-100\/40, .border-purple-100\/50, .border-purple-200,
+  .border-violet-200,
+  .border-emerald-100, .border-emerald-200, .border-emerald-300,
+  .border-green-100, .border-green-200, .border-teal-200,
+  .border-amber-100, .border-amber-200, .border-amber-300,
+  .border-orange-100, .border-orange-100\/50, .border-rose-100, .border-red-200
+) {
   border-color: var(--bw-line);
 }
 
-.labs-article-shell .border-l-4.border-indigo-400 {
+:is(.labs-article-shell, .portal-dark-shell) .divide-y > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--bw-line-soft);
+}
+
+:is(.labs-article-shell, .portal-dark-shell) .border-l-4.border-indigo-400 {
   border-left-color: var(--bw-lavender-fg);
 }
 
-.labs-article-shell .decoration-sky-200 {
+:is(.labs-article-shell, .portal-dark-shell) .decoration-sky-200 {
   text-decoration-color: rgba(138, 185, 255, 0.45);
 }
 
 /* テーブル・フォーム・code・details */
-.labs-article-shell table {
+:is(.labs-article-shell, .portal-dark-shell) table {
   color: var(--bw-body);
 }
 
-.labs-article-shell thead,
-.labs-article-shell thead.sticky {
+:is(.labs-article-shell, .portal-dark-shell) thead,
+:is(.labs-article-shell, .portal-dark-shell) thead.sticky {
   background-color: var(--bw-surface-deep);
   color: var(--bw-fg);
 }
 
-.labs-article-shell th,
-.labs-article-shell td {
+:is(.labs-article-shell, .portal-dark-shell) th,
+:is(.labs-article-shell, .portal-dark-shell) td {
   border-color: var(--bw-line);
 }
 
-.labs-article-shell tbody th {
+:is(.labs-article-shell, .portal-dark-shell) tbody th {
   color: var(--bw-fg);
 }
 
-.labs-article-shell tbody tr:hover {
+:is(.labs-article-shell, .portal-dark-shell) tbody tr:hover {
   background-color: rgba(37, 58, 90, 0.25);
 }
 
-.labs-article-shell select,
-.labs-article-shell input[type="text"],
-.labs-article-shell input[type="number"],
-.labs-article-shell input[type="search"] {
+:is(.labs-article-shell, .portal-dark-shell) :is(select, input[type="text"], input[type="number"], input[type="search"]) {
   background-color: var(--bw-surface-deep);
   border-color: var(--bw-line);
   color: var(--bw-fg);
 }
 
-.labs-article-shell select option {
+:is(.labs-article-shell, .portal-dark-shell) select option {
   background-color: var(--bw-surface-deep);
   color: var(--bw-fg);
 }
 
-.labs-article-shell code:not(pre code) {
+:is(.labs-article-shell, .portal-dark-shell) code:not(pre code) {
   background-color: rgba(37, 58, 90, 0.55);
   color: #b6d2ff;
   border-radius: 6px;
   padding: 0.1rem 0.35rem;
 }
 
-.labs-article-shell details[open] {
+:is(.labs-article-shell, .portal-dark-shell) details[open] {
   border-color: rgba(138, 185, 255, 0.28);
 }
 
-.labs-article-shell summary {
+:is(.labs-article-shell, .portal-dark-shell) summary {
   color: var(--bw-fg);
 }
 
@@ -359,43 +276,29 @@ body:has(.labs-article-shell) {
   border-color: rgba(182, 210, 255, 0.14);
 }
 
-.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-purple {
-  color: var(--bw-lavender-fg);
-}
-
-.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-blue {
-  color: var(--bw-sky-fg);
-}
-
-.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-green {
-  color: var(--bw-mint-fg);
-}
-
-.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-pink {
-  color: var(--bw-rose-fg);
-}
-
-.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-yellow {
-  color: var(--bw-amber-fg);
-}
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-purple { color: var(--bw-lavender-fg); }
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-blue { color: var(--bw-sky-fg); }
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-green { color: var(--bw-mint-fg); }
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-pink { color: var(--bw-rose-fg); }
+.labs-article-shell section[aria-labelledby="content-provenance-heading"] .text-accent-yellow { color: var(--bw-amber-fg); }
 
 /* Recharts ダーク対応 */
-.labs-article-shell .recharts-cartesian-grid line {
+:is(.labs-article-shell, .portal-dark-shell) .recharts-cartesian-grid line {
   stroke: rgba(243, 247, 255, 0.14);
 }
 
-.labs-article-shell .recharts-cartesian-axis-line,
-.labs-article-shell .recharts-cartesian-axis-tick-line {
+:is(.labs-article-shell, .portal-dark-shell) .recharts-cartesian-axis-line,
+:is(.labs-article-shell, .portal-dark-shell) .recharts-cartesian-axis-tick-line {
   stroke: rgba(243, 247, 255, 0.25);
 }
 
-.labs-article-shell .recharts-text,
-.labs-article-shell .recharts-legend-item-text {
+:is(.labs-article-shell, .portal-dark-shell) .recharts-text,
+:is(.labs-article-shell, .portal-dark-shell) .recharts-legend-item-text {
   fill: #b0c1d7;
   color: #b0c1d7 !important;
 }
 
-.labs-article-shell .recharts-default-tooltip {
+:is(.labs-article-shell, .portal-dark-shell) .recharts-default-tooltip {
   background-color: #222b3a !important;
   border: 1px solid rgba(182, 210, 255, 0.28) !important;
   border-radius: 12px;
@@ -403,43 +306,40 @@ body:has(.labs-article-shell) {
   box-shadow: 0 8px 24px rgba(6, 12, 24, 0.40);
 }
 
-.labs-article-shell .recharts-tooltip-label,
-.labs-article-shell .recharts-tooltip-item {
+:is(.labs-article-shell, .portal-dark-shell) .recharts-tooltip-label,
+:is(.labs-article-shell, .portal-dark-shell) .recharts-tooltip-item {
   color: #f3f7ff !important;
 }
 
 /* インライン SVG の暗色文字・明色グリッド線を自動補正 */
-.labs-article-shell svg text[fill="#0f172a"],
-.labs-article-shell svg text[fill="#1e293b"],
-.labs-article-shell svg text[fill="#334155"],
-.labs-article-shell svg text[fill="#475569"],
-.labs-article-shell svg text[fill="#64748b"],
-.labs-article-shell svg text[fill="#1d4ed8"] {
+:is(.labs-article-shell, .portal-dark-shell) svg text:is([fill="#0f172a"], [fill="#1e293b"], [fill="#334155"], [fill="#475569"], [fill="#64748b"], [fill="#1d4ed8"], [fill="#9ca3af"]) {
   fill: #b0c1d7;
 }
 
-.labs-article-shell svg line[stroke="#e2e8f0"],
-.labs-article-shell svg line[stroke="#cbd5e1"],
-.labs-article-shell svg line[stroke="#f1f5f9"] {
+:is(.labs-article-shell, .portal-dark-shell) svg line:is([stroke="#e2e8f0"], [stroke="#cbd5e1"], [stroke="#f1f5f9"], [stroke="#f0f0f0"], [stroke="#e5e7eb"]) {
   stroke: rgba(243, 247, 255, 0.14);
 }
 
-.labs-article-shell svg line[stroke="#0f172a"],
-.labs-article-shell svg path[stroke="#334155"] {
+:is(.labs-article-shell, .portal-dark-shell) svg line[stroke="#0f172a"],
+:is(.labs-article-shell, .portal-dark-shell) svg path[stroke="#334155"] {
   stroke: #b0c1d7;
 }
 
-.labs-article-shell svg rect[fill="#f1f5f9"],
-.labs-article-shell svg rect[fill="#e2e8f0"] {
+:is(.labs-article-shell, .portal-dark-shell) svg rect:is([fill="#f1f5f9"], [fill="#e2e8f0"]) {
   fill: #273245;
 }
 
-.labs-article-shell svg path[fill="#ffffff"] {
+:is(.labs-article-shell, .portal-dark-shell) svg path[fill="#ffffff"] {
   fill: #222b3a;
   stroke: rgba(243, 247, 255, 0.22);
 }
 
-/* 地図・散布図などの選択ドット・境界線は視認性を維持 */
-.labs-article-shell svg line[stroke="#1d4ed8"] {
+:is(.labs-article-shell, .portal-dark-shell) svg line[stroke="#1d4ed8"] {
   stroke: #8ab9ff;
+}
+
+/* ダーク面カードの影とボーダーを控えめに整える */
+.portal-dark-shell .shadow-soft,
+.portal-dark-shell .shadow-sm {
+  box-shadow: 0 6px 24px rgba(6, 12, 24, 0.26);
 }

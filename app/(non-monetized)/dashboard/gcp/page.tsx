@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import PortalHeader from "@/components/PortalHeader";
 import { AlertTriangle, TrendingUp, Sparkles, CreditCard } from "lucide-react";
 import { DashboardData, GoogleBillingCredit, formatJPY, normalizeDashboardData } from "../lib/dashboardUtils";
 import { DetailPageLayout } from "../components/DetailPageLayout";
@@ -157,7 +158,8 @@ export default function GCPCostsPage() {
 
   if (loading) {
     return (
-      <main className="max-w-5xl w-full mx-auto px-4 py-16">
+      <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
+        <PortalHeader activePath="/dashboard" />
         <div className="flex flex-col items-center justify-center min-h-[50vh] gap-4">
           <div className="animate-spin text-4xl text-purple-500">🌀</div>
           <p className="text-muted font-bold tracking-wide">GCPコストデータを読み込み中...</p>
