@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-29",
+    "daily_summary": "本日のAIニュースは、数学的証明を容易にする「PDD Kit」の公開や三菱電機のリスキリング支援など技術・人材面での前進が報じられる一方で、米国の対中輸出規制やAI生成コンテンツの氾濫に伴うクリエイティブ業界の混乱、投資加熱と安全性のジレンマといった深刻な課題も浮き彫りになりました。また、メール管理を自動化するAIエージェントの普及や、大手が急拡大するエコシステムの中でスタートアップが生存するための戦略が議論されるなど、AIが実用フェーズへ深く浸透する過渡期において、ガバナンスや倫理、ビジネスモデルの再構築が喫緊の課題となっていることが示されています。",
+    "articles": [
+      {
+        "title": "形式手法不要でAIコードの数学的証明を実現する「PDD Kit」公開",
+        "content": "ITmediaにて、形式手法の知識がないエンジニアでもAI生成コードに数学的証明を付与できる証明駆動開発ツールキット「PDD Kit」が公開されたと報じられました。AIコードの安全性や正確性を担保する画期的な開発ツールとして実務への貢献度が非常に高いです。",
+        "source": "Google News",
+        "published_at": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93SzlmYWZzZ2c3dmFGX3I4bmt6X3lmS211Y3dWWXVwZWh1Mkhtd2ZvTGZ4dV9zZVcwMVUyNnF4Z0lyM2FmaVk1Z3FnMzJyNFJzS2g2WXp1bTFqcFpobUZMQzRTYU9XTTlEVWU4cDdfc2hoZw?oc=5",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "トランプ米大統領、厳格なAI半導体輸出規制法案に署名せずも成立を容認へ",
+        "content": "トランプ米大統領は、中国の高度AIチップへのアクセスを制限する輸出規制法案に署名しない意向を示しつつも、成立させる方針であることが報じられた。法案がもたらす地政学的リスクやサプライチェーンへの影響が懸念されている。",
+        "source": "The Verge",
+        "published_at": "2026-12-29",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "category": "政策・安全"
+      },
+      {
+        "title": "単語推測ゲームはフロンティアAIの能力を正確に計測できるか",
+        "content": "Perplexityが提供する、最先端AIモデルの能力を正確に測定するための新しい手法について解説している。複雑化するフロンティアモデルの評価におけるベンチマークの課題とアプローチを示唆している。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-29",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "AIが文章世界の信頼を破壊した2027年",
+        "content": "小説、オピニオン記事、雑誌など、あらゆる出版物にAI生成的テキストが氾濫している現状を検証している。パブリッシャーがAI使用疑惑のある書籍の回収や文学賞の選考見直しを行うなど、クリエイティブ業界の混乱を伝えている。",
+        "source": "The Verge",
+        "published_at": "2026-12-29",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "category": "その他"
+      },
+      {
+        "title": "GitHub、DNSインフラを再構築して耐障害性を向上",
+        "content": "GitHubは、内部DNSルックアップの障害特定を容易にし、システム全体の耐障害性を高めるためにDNSインフラストラクチャを再構築した。大規模開発プラットフォームにおけるインフラの信頼性と運用効率の向上に寄与する。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-29",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "三菱電機、AIなどのデジタル人材育成でレベル評価し最高年100万円支給へ",
+        "content": "三菱電機がAIやデジタル分野の人材育成を強化するため、スキルレベルに応じて最高年100万円を支給する制度を導入し、2万人の育成を目指す。国内大手製造業におけるリスキリングとAI人材獲得競争の激化を示している。",
+        "source": "Google News",
+        "published_at": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0MkNUMXprcGFXYkdlU2V4dExINW9vQTQwRmE0dEp3S2ZJZnNRZTlLZ2hBZ1hUTEtHdE1RQWpSUmd3M3M5YmFOb2VTQU1wN3QxdHZiSjdjN1hFMko0TFRWc29RWGk?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "安全保障と科学技術をAIで結ぶ、内閣府が新設シンクタンクの特徴を解説",
+        "content": "内閣府が安全保障と科学技術の融合を図るために新設したシンクタンクの狙いや特徴について報じている。国家戦略としてのAI・先端技術政策の強化に向けた日本政府の具体的な動きを示している。",
+        "source": "Google News",
+        "published_at": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9EUExnTzJxY1VOaVRnVjFBZGxOcS1FR0RNWEM1LWdmR3pHVWE5REhBQTlldHpIeERhdEhNUWp4UWFqUQ?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "AI開発競争の行き着く先はどこか：加速する投資と安全性のジレンマ",
+        "content": "莫大な計算資源の投資、低品質なコンテンツの氾濫、安全基準の緩和など、AIレースの過熱がもたらす歪みを多角的に検証する。業界全体がスピードを優先するあまり見落としている本質的な課題を浮き彫りにしている。",
+        "source": "The Verge",
+        "published_at": "2026-12-29",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "category": "政策・安全"
+      },
+      {
+        "title": "メール受信トレイの管理をAIに完全に委ねる時代の到来",
+        "content": "終わりのないメールマガジンの購読解除やスパム処理といった受信トレイ管理の負担を、AIエージェントに完全に任せる時期が近づいていることを論じている。個人の生産性向上におけるAIエージェントの極めて現実的なユースケースを提示している。",
+        "source": "The Verge",
+        "published_at": "2026-12-29",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "OpenAIの急速なエコシステム拡大に立ち向かう、AIファウンドer向けの5つの教訓",
+        "content": "OpenAIやAnthropicが新市場へ急速に拡大する中で、VCやテック幹部が2027年のAIスタートアップ生存戦略について5つの教訓を共有した。大手に飲み込まれず競争力を維持するための実践的な事業戦略を示唆している。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-29",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "daily_summary": "本日のAIニュースでは、北朝鮮ハッカーグループによるAIを駆使したサイバー攻撃やアジア太平洋地域での警戒態勢の強化などセキュリティ上の脅威が浮き彫りになる一方、国会の超速報化や個人によるメールサーバー自作といった実務的な活用事例も報じられました。また、AIの急速な普及に伴い、倫理や道徳との向き合い方、執筆現場における人間の主体性といった哲学的・社会的課題に関する議論も深まるなど、技術の高度化と実社会への浸透がもたらす光と影の両面が意識される一日となりました。",
     "articles": [
@@ -2489,92 +2575,6 @@
         "source": "Google News",
         "published_at": "2026-11-30",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yRnM0VUE4NzdOa2JISzYyNHF4eExJelk5Q25IeFYxM1Mxb3VKVS1GdDhIY1NqVFVYVkZ5OXBweGgtakJfSVA1TmJpZUFWZTlKaFJmRTlvblU5TWFjYWZxT0M2dHRZZjN0TFBZaQ?oc=5",
-        "category": "事業・投資"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "daily_summary": "本日のAIニュースは、JASRACによるAI生成曲の管理除外やビッグテック間の法廷闘争といった権利・法制面での動きに加え、国内特化型モデルの意義やGitHub Copilotによる開発効率化など実務的な活用が進む様子が報じられています。さらに、AIアシスタントの自動化機能の拡張や組織・金融市場におけるAIの限界と影響が議論される一方、AI株の調整に伴う投資家のポートフォリオ見直しの動きなど、技術の高度化と普及に伴う社会・経済的な適応と葛藤が浮き彫りになった一日となりました。",
-    "articles": [
-      {
-        "title": "JASRAC、AI生成曲を水際で防ぐため「管理対象外に」指定へ、虚偽届は違反",
-        "content": "JASRACはAIによって生成された楽曲を管理対象外とすることを決定し、人間による創作と偽った虚偽の届出を明確な規約違反とした。著作権管理団体がAI生成コンテンツに対して厳格な水際対策を講じる実務的な動きとして注目される。",
-        "source": "Google News",
-        "published_at": "2026-11-29",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdTNLNzZ1YzBNbWpEeUNaSVRoNlc4dWY4blU2T01jTDlIQUtYY0lPMnBISElQT01OZm5lU19jdkYwUGMzVHZ6cVFpSkM5aGh0RURacF9nbGR4QWlE?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Sakana AI CEOが語る、国内向けモデル構築の意義と国家安全保障",
-        "content": "Sakana AIの最高経営責任者が、日本独自の基盤モデル開発が単なる国家安全保障にとどまらず、産業全体の競争力強化に不可欠であると語った。国内における固有の文化や言語に特化したAI開発のアプローチを示す内容である。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-29",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Javaチャンピオン3名が語るGitHub Copilotによる生産性向上",
-        "content": "3名の著名なJavaプログラマーが、GitHub Copilotを活用して複雑な課題を解決し開発を加速させる実践的なワークフローを共有した。AIにコード生成を委ねつつ、人間が責任を持つ開発スタイルの具体的な示唆が得られる。",
-        "source": "GitHub AI",
-        "published_at": "2026-11-29",
-        "url": "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "OpenAI、Appleを「ベンダーへの不当な圧力」で反訴",
-        "content": "今夏にAppleから提訴されていたOpenAIが、新たにAppleに対してベンダーへの不当な圧力をかけているとして反訴を提起した。ビッグテック間のAI主導権争いと法的な鍔迫り合いが激化していることを示している。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-29",
-        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "GoogleのカスタムAI動画フィード特許に見るエンタメの未来",
-        "content": "Googleが出願した、ユーザーデータに基づきAI生成動画と広告を動的に組み合わせる「My Channel」システムの特許情報が注目を集めている。却下されたものの将来的なコンテンツ制作や広告のパーソナライゼーションの方向性を示している。",
-        "source": "The Verge",
-        "published_at": "2026-11-29",
-        "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Google、ユーザーのタスクを自動化するGeminiの新インターフェースを訴求",
-        "content": "Googleは、ユーザーが日常のタスクを簡単に記述して実行できるGeminiの新インターフェースおよび機能の訴求を開始した。AIアシスタントのユースケースをより実用的なタスク処理へと広げる取り組みとなっている。",
-        "source": "Google AI",
-        "published_at": "2026-11-29",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "アンソロピック、Claudeが「仕事を妨害するよう訓練されている」という批判を否定",
-        "content": "Anthropicは、同社の対話AI「Claude」が特定の業務を意図的に妨害するように設計・訓練されているというユーザーからの批判や非難に対し、公式にこれを否定した。AIの挙動に関する誤解や信頼性確保の難しさを浮き彫りにしている。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-29",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "シリコンバレー発「もう管理職はいらない」、AI時代に消える肩書と階層",
-        "content": "生成AIの普及と業務効率化に伴い、シリコンバレーを中心に企業の階層構造や管理職の役割が根本から見直されている。組織のフラット化が進むことで、実務を担うエンジニアやプレイヤーの役割と評価基準が大きく変化することを示唆している。",
-        "source": "Google News",
-        "published_at": "2026-11-29",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvcEZSNElnNm9vNS1MUERGbmVjdVk5ZWtMbHpsR1BFRkxUUllqdkYwRlZ6TUU0Z29uLU8wUkhHM0t4ZVFIdWI4ZXVlTXpXOHZXTWtieFo4UGxXdkwzQUllaGI2X05OS25VRFRUMw?oc=5",
-        "category": "事業・投資"
-      },
-      {
-        "title": "AIが金融市場を攻略できない理由、数学とは異なる投資の構造的難問",
-        "content": "数学的問題と異なり、金融市場はAIの予測に対してゲーム理論的に動的に反応するため攻略が困難であるという指摘。AI投資の限界や金融データ特有のノイズと非定常性に対する実務的な示唆を与える。",
-        "source": "Google News",
-        "published_at": "2026-11-29",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazNCN3NpekFIc2J2RE90bmZvbG1ldkJnc2lRMUxCVXkxbW84V1I3UFQybW5aaHBocF9IRzZpUW9JU2txYzhYd1VtRmxRY25PdWxLQXRFd0wxRmQwOHFtVzczczFPcm9ZUFM4Y29MbWRsbmx0VnpPZWU1VGZiVEdhNG5UNlBLN016QzJUVHRrbUk?oc=5",
-        "category": "事業・投資"
-      },
-      {
-        "title": "AI株急落で急浮上した勝ち組6銘柄、バークシャーは過去最高値を更新",
-        "content": "AI関連株の調整局面において、ディフェンシブなバリュー株や非テック系企業が「勝ち組」として再評価され、バークシャー・ハサウェイが過去最高値を更新した。AI一極集中からポートフォリオの分散を進める実務的な教訓となる。",
-        "source": "Google News",
-        "published_at": "2026-11-29",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95ZnQ4Zm9Xel9vUEc5Mi14aDNVd01FUC10N1JKQkt4U21MNkpmTERuWXFYV3NnOHUtLTZ0UFVONm5iRFYzdko1YTBfZTUzQmJZTmJOcDI2cXZjZ1NrVjBKcU4tdnpLUUFUdVgxb2oxWTdHUktMSGxwREYxTTdTTEE?oc=5",
         "category": "事業・投資"
       }
     ]
