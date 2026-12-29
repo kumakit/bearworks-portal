@@ -1,3 +1,4 @@
+import { LibraryLink } from "../../LibraryNavigation";
 import { notFound } from "next/navigation";
 import Link from "@/components/InternalLink";
 import {
@@ -101,13 +102,13 @@ export default async function ProblemDetailPage({ params }: PageProps) {
     <main className="max-w-4xl w-full mx-auto px-4 py-8 md:py-16">
       <PublicSiteHeader />
       <div className="mb-6">
-        <Link
+        <LibraryLink
           href="/toukei/problems"
           className="inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-primary transition-colors"
         >
           <ArrowLeft size={16} />
           例題一覧に戻る
-        </Link>
+        </LibraryLink>
       </div>
 
       <article className="bg-white rounded-[2.5rem] p-6 md:p-12 shadow-soft border border-gray-100 mb-6">

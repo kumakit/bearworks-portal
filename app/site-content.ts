@@ -171,19 +171,19 @@ const staticPaths: SitemapEntry[] = [
   },
   {
     pathname: "/toukei",
-    lastModified: new Date("2026-12-27"),
+    lastModified: new Date("2026-12-29"),
     changeFrequency: "monthly",
     priority: 0.9,
   },
   {
     pathname: "/toukei/guides",
-    lastModified: new Date("2026-07-11"),
+    lastModified: new Date("2026-12-29"),
     changeFrequency: "monthly",
     priority: 0.8,
   },
   {
     pathname: "/toukei/problems",
-    lastModified: new Date("2026-09-04"),
+    lastModified: new Date("2026-12-29"),
     changeFrequency: "monthly",
     priority: 0.8,
   },
