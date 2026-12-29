@@ -148,7 +148,7 @@ export default function ToukeiPage() {
           <h2>問題作成の方針</h2>
           <p>このサイトは個人が運営する非公式の学習サイトです。公開されている出題範囲や公式問題集を参考に、題材や数値を独自に設定したオリジナル問題を作成しています。公式問題の転載・複製はしていません。</p>
           <div className={portal.links}>
-            <Link href="/toukei/methodology">編集・作問方針</Link>
+            <LibraryLink href="/toukei/methodology">編集・作問方針</LibraryLink>
           </div>
         </section>
         <section className={styles.wide}>

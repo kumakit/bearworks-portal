@@ -1,0 +1,82 @@
+.policy { --accent: #96caff; }
+.policy section > h3 { margin-top: 1.25rem; }
+.policy section > h3 + p, .policy .roles p, .policy .steps p { margin-top: .3rem; }
+.policy section > div > a { display: inline-flex; align-items: center; min-height: 44px; }
+.highlights, .roles { display: grid; gap: .75rem; }
+.highlights li, .roles > div, .operator {
+  background: #222b3a;
+  border-radius: 1.15rem;
+  padding: var(--pad);
+}
+.highlights li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 1rem;
+  padding-block: .75rem;
+}
+.highlights svg { grid-row: span 2; color: var(--accent); }
+.highlights small { color: var(--muted); font-size: .85rem; }
+.policy .notice {
+  padding: .9rem 1.1rem;
+  color: #ffdaab;
+  background: #332c25;
+  border-left: 3px solid #ffc17b;
+  border-radius: .35rem 1rem 1rem .35rem;
+}
+.steps, .timeline { margin-top: 1.4rem; }
+.steps { counter-reset: step; }
+.steps li, .timeline li { position: relative; padding-left: 3.2rem; }
+.steps li:not(:last-child), .timeline li:not(:last-child) { padding-bottom: 1.3rem; }
+.steps li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  width: 2.15rem;
+  line-height: 2.15rem;
+  border-radius: 50%;
+  color: #132235;
+  background: var(--accent);
+  font-weight: 800;
+  text-align: center;
+}
+.steps li:not(:last-child)::after, .timeline li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 1.06rem;
+  top: 2.15rem;
+  bottom: 0;
+  border-left: 1px solid #496786;
+}
+.roles h3 { display: flex; align-items: center; gap: .6rem; color: #c5b1ff; }
+.roles > div:first-child { background: #29283c; }
+.roles > div:last-child { background: #192f29; }
+.roles > div:last-child h3 { color: #70dab0; }
+.timeline li { padding-left: 2rem; }
+.timeline time { display: block; color: var(--accent); font-size: .9rem; font-weight: 650; }
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: .2rem;
+  top: .55rem;
+  background: var(--accent);
+  border-radius: 50%;
+  width: .65rem;
+  height: .65rem;
+}
+.timeline li:not(:last-child)::after { left: .5rem; top: 1.2rem; bottom: -.55rem; }
+.policy .operator a {
+  margin-top: 1rem;
+  background: var(--accent);
+  color: #122338;
+  border-radius: .85rem;
+  font-weight: 700;
+  padding: .55rem 1rem;
+}
+@media (min-width: 700px) {
+  .highlights { grid-template-columns: repeat(3, 1fr); }
+  .highlights li { grid-template-columns: 1fr; padding: 1.2rem; }
+  .highlights svg { margin-bottom: .6rem; }
+  .roles { grid-template-columns: 1fr 1fr; }
+}

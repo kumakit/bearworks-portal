@@ -120,12 +120,32 @@ for (const name of names) {
 for (const slug of expectedProblemSlugs) assert(topics.includes(`href="/toukei/problems/${slug}"`), slug);
 for (const slug of expectedGuideSlugs) assert(study.includes(`href="/toukei/guides/${slug}"`), slug);
 console.log("PASS: study links, anchors, 10 topics, all examples and guides");
+const policyPath = "/toukei/methodology";
+const policy = await page(policyPath);
+assert(manifest.routes[policyPath] && study.includes(`href="${policyPath}"`));
+assert(policy.includes(`rel="canonical" href="https://bearworks.uk${policyPath}"`));
+assert(adPattern.test(policy) && policy.includes('href="/contact"'));
+for (const id of ["scope", "references", "creation", "verification", "ai-policy", "history", "operator"]) {
+  assert(policy.includes(`id="${id}"`) && policy.includes(`href="#${id}"`), id);
+}
+for (const value of ["非公式教材", "第三者監修・査読は受けていません", "2026年7月12日", "2026年8月18日"]) {
+  assert(policy.includes(value), value);
+}
+function verifyPolicyLinks(html, path) {
+  const from = encodeURIComponent(path.slice("/toukei/".length));
+  const sections = ["", "#verification", "#ai-policy"];
+  if (path.startsWith("/toukei/problems/")) sections.push("#creation");
+  for (const hash of sections) {
+    assert(html.includes(`href="${policyPath}?from=${from}${hash}"`), path + hash);
+  }
+}
 const index = await page("/toukei/problems");
 for (const problem of problems) {
   const path = `/toukei/problems/${problem.slug}`;
   assert(manifest.routes[path], `${path} must be statically generated`);
   assert(index.includes(`href="${path}"`), `${path} index link`);
   const html = await page(path);
+  verifyPolicyLinks(html, path);
   assert(html.includes(`<link rel="canonical" href="https://bearworks.uk${path}"`), `${path} canonical`);
   assert(adPattern.test(html), `${path} ads`);
   assert(html.includes("ca-pub-0000000000000000"), `${path} use the dummy ad ID for QA`);
@@ -232,7 +252,7 @@ assert.equal(readLibraryQuery("?count=7").count, 6);
 for (const [path, html] of [["/toukei/problems", index], ["/toukei/guides", guideIndex]]) {
   assert(manifest.routes[path], `${path} static index`);
   assert(html.includes(`rel="canonical" href="https://bearworks.uk${path}"`));
-  assert(html.includes('href="/toukei/methodology"') && html.includes("非公式教材"));
+  assert(html.includes(`href="${policyPath}?from=${path.split("/").pop()}"`) && html.includes("非公式教材"));
   assert(adPattern.test(html), `${path} ads`);
 }
 const listRows = [...index.matchAll(/<li([^>]*)><a[^>]+href="\/toukei\/problems\/([^"]+)"/g)];
@@ -245,6 +265,7 @@ for (const guide of guides) {
   assert(manifest.routes[path], `${path} must be statically generated`);
   assert(guideIndex.includes(`href="${path}"`), `${path} index link`);
   const html = await page(path);
+  verifyPolicyLinks(html, path);
   assert(html.includes(`<link rel="canonical" href="https://bearworks.uk${path}"`), `${path} canonical`);
   assert(adPattern.test(html), `${path} ads`);
   for (const value of [guide.title, guide.question, guide.author, guide.publishedAt, guide.reviewedAt, guide.provenance.finalReviewedBy]) {

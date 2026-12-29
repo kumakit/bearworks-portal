@@ -189,7 +189,7 @@ const staticPaths: SitemapEntry[] = [
   },
   {
     pathname: "/toukei/methodology",
-    lastModified: new Date("2026-07-12"),
+    lastModified: new Date("2026-12-30"),
     changeFrequency: "monthly",
     priority: 0.8,
   },
