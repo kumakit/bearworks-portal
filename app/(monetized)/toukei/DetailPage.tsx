@@ -2,17 +2,17 @@ import type { ReactNode } from "react";
 import { ArrowLeft, BookOpen, PencilLine } from "lucide-react";
 import ContentProvenance from "@/components/ContentProvenance";
 import type { ContentProvenance as Provenance } from "@/lib/content-provenance";
-import Link from "@/components/InternalLink";
 import PortalRidge from "../PortalRidge";
 import portal from "../home.module.css";
 import { LibraryShell } from "./LibraryPage";
-import { LibraryLink } from "./LibraryNavigation";
+import { LibraryLink, PolicyLink } from "./LibraryNavigation";
 import styles from "./detail.module.css";
 
 type Resource = { title: string; url: string };
 type Props = {
   section: "guides" | "problems";
   item: {
+    slug: string;
     title: string;
     author: string;
     publishedAt: string;
@@ -26,6 +26,7 @@ type Props = {
 };
 
 export default function DetailPage({ section, item, context, children }: Props) {
+  const source = `${section}/${item.slug}`;
   const practice = section === "problems";
   const Icon = practice ? PencilLine : BookOpen;
   const back = (
@@ -34,7 +35,7 @@ export default function DetailPage({ section, item, context, children }: Props) 
     </LibraryLink>
   );
   return (
-    <LibraryShell section={section} detail>
+    <LibraryShell section={section} slug={item.slug}>
       <article className={styles.article}>
         <div className={portal.grid}>
           <section className={`${portal.intro} ${styles.hero}`}>
@@ -64,12 +65,15 @@ export default function DetailPage({ section, item, context, children }: Props) 
           {item.references.map(ref => (
             <a key={ref.url} href={ref.url} target="_blank" rel="noopener noreferrer">{ref.title} ↗</a>
           ))}
+          <h2>教材の確認体制</h2>
+          <PolicyLink from={source} section="verification">公開前の確認工程 →</PolicyLink>
+          <PolicyLink from={source} section="ai-policy">AIと人の役割 →</PolicyLink>
           <ContentProvenance provenance={item.provenance} />
         </details>
         {practice && (
           <p className={styles.policy}>
             本サイトの例題はすべて架空のデータを元に独自に作成されたものです。
-            <Link href="/toukei#question-policy">問題作成方針を見る →</Link>
+            <PolicyLink from={source} section="creation">問題作成方針を見る →</PolicyLink>
           </p>
         )}
         <LibraryLink className={styles.back} href={`/toukei/${section}`}>

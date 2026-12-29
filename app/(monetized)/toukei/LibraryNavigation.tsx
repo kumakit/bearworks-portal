@@ -16,9 +16,12 @@ function subscribe(notify: () => void) {
   };
 }
 
+function useSearch() {
+  return useSyncExternalStore(subscribe, () => window.location.search, () => "");
+}
+
 export function useLibraryQuery() {
-  const search = useSyncExternalStore(subscribe, () => window.location.search, () => "");
-  return readLibraryQuery(search);
+  return readLibraryQuery(useSearch());
 }
 
 export function chooseTopic(topic?: TopicId, count?: number) {
@@ -41,4 +44,28 @@ type LibraryLinkProps = ComponentProps<typeof Link> & { href: string };
 export function LibraryLink({ href, ...props }: LibraryLinkProps) {
   const { topic, count } = useLibraryQuery();
   return <Link {...props} href={href + libraryQuery(topic?.id, count)} />;
+}
+
+type PolicyProps = {
+  from: string;
+  section?: "verification" | "ai-policy" | "creation";
+  children: React.ReactNode;
+};
+
+export function PolicyLink({ from, section, children }: PolicyProps) {
+  const { topic, count } = useLibraryQuery();
+  const params = new URLSearchParams(libraryQuery(topic?.id, count));
+  params.set("from", from);
+  const hash = section ? `#${section}` : "";
+  return <Link href={`/toukei/methodology?${params}${hash}`}>{children}</Link>;
+}
+
+// 戻り先は公開済み教材と一覧に限定。外部URLや未知の教材は総合学習に戻す。
+export function ReturnToStudy({ sources }: { sources: string[] }) {
+  const from = new URLSearchParams(useSearch()).get("from");
+  const source = from && sources.includes(from) ? from : "";
+  const label = source === "guides" ? "ガイド一覧" : source === "problems" ? "例題一覧"
+    : source.startsWith("guides/") ? "元のガイド" : source.startsWith("problems/") ? "元の例題"
+    : "総合学習";
+  return <LibraryLink href={source ? `/toukei/${source}` : "/toukei"}>← {label}に戻る</LibraryLink>;
 }

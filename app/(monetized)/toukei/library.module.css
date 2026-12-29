@@ -2,6 +2,7 @@
   --radius: clamp(1.4rem, 3vw, 2rem);
   --gap: clamp(.8rem, 1.8vw, 1.25rem);
 }
+.methodology { --accent: #96caff; }
 .guides { --accent: #c5b1ff; }
 .problems { --accent: #70dab0; }
 .library button:focus-visible { outline: 2px solid #8ab9ff; outline-offset: 3px; }
