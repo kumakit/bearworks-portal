@@ -10,6 +10,7 @@ const bundle = await build({
   stdin: {
     contents: `export { problems } from "./app/(monetized)/toukei/problems/problem-data";
       export { guides } from "./app/(monetized)/toukei/guides/guide-data";
+      export { topics as fields, libraryQuery, readLibraryQuery } from "./app/(monetized)/toukei/topics";
       export { siteContent } from "./app/site-content";`,
     resolveDir: process.cwd(),
     loader: "ts",
@@ -19,7 +20,7 @@ const bundle = await build({
   platform: "node",
   format: "esm",
 });
-const { problems, guides, siteContent } = await import(
+const { problems, guides, siteContent, fields, libraryQuery, readLibraryQuery } = await import(
   `data:text/javascript;base64,${Buffer.from(bundle.outputFiles[0].text).toString("base64")}`
 );
 const initialSlugs = [
@@ -199,6 +200,35 @@ for (const problem of problems) {
   console.log(`PASS ${path}: static, full text, canonical, ads, references`);
 }
 const guideIndex = await page("/toukei/guides");
+// 分野にまたがる例題は各分野に表示し、「すべて」では一度だけ数える。
+assert.deepEqual(fields.map(field => field.name), names);
+assert.equal(new Set(fields.map(field => field.id)).size, 10);
+assert.deepEqual(fields.map(field => field.problems.length), [4, 3, 4, 2, 3, 6, 3, 2, 3, 2]);
+assert.deepEqual(new Set(fields.flatMap(field => field.problems)), new Set(expectedProblemSlugs));
+for (const field of fields) {
+  const query = libraryQuery(field.id);
+  assert.equal(readLibraryQuery(query).topic, field);
+  assert.equal(new Set(field.problems).size, field.problems.length);
+  assert(topics.includes(`href="/toukei/problems${query}"`), field.name);
+  assert(index.includes(`>${field.name}</button>`), field.name);
+  if (field.guides.length) assert(guideIndex.includes(`href="/toukei/problems${query}"`), field.name);
+}
+for (const count of [6, 12, 18, 24, 30]) {
+  assert.equal(readLibraryQuery(libraryQuery(undefined, count)).count, count);
+}
+assert.deepEqual(readLibraryQuery("?topic=unknown&count=-1"), { topic: undefined, count: 6 });
+assert.equal(readLibraryQuery("?count=7").count, 6);
+for (const [path, html] of [["/toukei/problems", index], ["/toukei/guides", guideIndex]]) {
+  assert(manifest.routes[path], `${path} static index`);
+  assert(html.includes(`rel="canonical" href="https://bearworks.uk${path}"`));
+  assert(html.includes('href="/toukei/methodology"') && html.includes("非公式教材"));
+  assert(adPattern.test(html), `${path} ads`);
+}
+const listRows = [...index.matchAll(/<li([^>]*)><a[^>]+href="\/toukei\/problems\/([^"]+)"/g)];
+assert.deepEqual(listRows.map(row => row[2]), expectedProblemSlugs);
+assert.deepEqual(listRows.filter(row => !row[1].includes("hidden")).map(row => row[2]), expectedProblemSlugs.slice(0, 6));
+console.log("PASS: library selection, pagination, 10 topic links, static indexes and 6 initial examples");
+
 for (const guide of guides) {
   const path = `/toukei/guides/${guide.slug}`;
   assert(manifest.routes[path], `${path} must be statically generated`);

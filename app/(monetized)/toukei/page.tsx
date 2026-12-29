@@ -7,6 +7,7 @@ import PublicSiteFooter from "@/components/PublicSiteFooter";
 import PortalRidge from "../PortalRidge";
 import { guides } from "./guides/guide-data";
 import { problems } from "./problems/problem-data";
+import { LibraryLink } from "./LibraryNavigation";
 import StudyTopics from "./StudyTopics";
 import portal from "../home.module.css";
 import styles from "./study.module.css";
@@ -107,7 +108,7 @@ export default function ToukeiPage() {
           <div className={portal.label}><BookOpen size={19} aria-hidden /> GUIDE</div>
           <h2>考え方を学ぶ</h2>
           <div className={portal.links}>
-            <Link href="/toukei/guides">学習ガイド一覧 {guides.length}本</Link>
+            <LibraryLink href="/toukei/guides">学習ガイド一覧 {guides.length}本</LibraryLink>
             <Link href="/toukei/guides/distribution-selection">確率分布の選び方</Link>
             <Link href="/toukei/guides/choosing-statistical-tests">検定の使い分け</Link>
           </div>
@@ -116,7 +117,7 @@ export default function ToukeiPage() {
           <div className={portal.label}><PencilLine size={19} aria-hidden /> PRACTICE</div>
           <h2>問題を解く</h2>
           <div className={portal.links}>
-            <Link href="/toukei/problems">解説付き例題 {problems.length}問</Link>
+            <LibraryLink href="/toukei/problems">解説付き例題 {problems.length}問</LibraryLink>
             <a href="https://toukei.bearworks.uk/toukei/drill">分野別ドリル 100問</a>
             <Link href="/labs/hachioji-snow">八王子の雪で学ぶ統計</Link>
           </div>
