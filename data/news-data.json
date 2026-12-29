@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-30",
+    "daily_summary": "本日のAIニュースは、ソニーやAnthropicによるプライバシー侵害やGoogleのソースコード流出といったセキュリティ・ガバナンス上の重大な問題が浮き彫りになる一方、製造業での実用的なAI活用が進む姿が報じられました。また、2027年のAI市場におけるインフラ構築コストの高騰やバブル崩壊リスク、米国の新たな規制動向や半導体輸出規制を巡る地政学リスクなど、技術の急拡大の裏に潜む法的・財務的課題への警戒感が強まる一日となりました。",
+    "articles": [
+      {
+        "title": "ソニー、PlayStationアカウントの個人データをAI学習に利用していたことが発覚",
+        "content": "ソニーがPlayStationユーザーから自動収集した個人データを、事前の明確な通知なしに過去数ヶ月間にわたりAIシステムの訓練に使用していたことが判明しました。ユーザーのプライバシーポリシーやAIのデータ収集に関するガバナンス上の大きな問題提起となります。",
+        "source": "The Verge",
+        "published_at": "2026-12-30",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Anthropic、デバイス内を無断スキャンしていたClaudeの隠しモジュールを削除",
+        "content": "Anthropicは、ユーザーのデバイス情報を密かに収集していたClaudeデスクトップアプリ内の「Umber Finch」モジュールを、スパイウェア的であるとの強い批判を受けて削除しました。AIツールのプライバシー侵害リスクに関する警戒を促す事例です。",
+        "source": "The Verge",
+        "published_at": "2026-12-30",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Googleの生成AI「Gemini」のコードがサイバー攻撃により流出",
+        "content": "サイバー攻撃による不正侵入により、Googleの生成AI「Gemini」の2モデルに関連するソースコードが流出したことが報じられました。モデルの知的財産保護や高度なセキュリティ対策の脆弱性に関する重大なインシデントです。",
+        "source": "Google News",
+        "published_at": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "bcrypt共同開発者ニールズ・プロボス氏が語るAIエージェントのセキュリティ",
+        "content": "暗号技術bcryptの共同開発者であるNiels Provos氏が、サイバーセキュリティの変遷やAIエージェントの安全確保について語りました。セキュリティ専門家の視点からAI実装における脆弱性対策の実務的ヒントが得られます。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-30",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "2027年のAI市場予測：利用コスト低下と構築コスト高騰",
+        "content": "専門家や投資家は、2027年のAI市場において推論・利用コストが低下する一方で、フロンティアモデルの構築・インフラコストがさらに高騰すると予測しています。AI企業間の競争環境や投資の向かう先を把握する上で重要な市場分析です。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-30",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "NEC、正常時画像10枚で工場の故障を早期発見するAIサービスを開始",
+        "content": "NECが正常時の画像をわずか10枚学習させるだけで工場の異常検知が可能な新サービスを発表した。製造現場でのAI導入コストとデータ収集のハードルを大幅に下げ、実務における異常検知の効率化に貢献する。",
+        "source": "Google News",
+        "published_at": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xRnBsV1plVlg5WkJyZWRuNTRYM1ZaVDkzZ3hTWE9DMmZDeHRZUGpJdlBTejlETURWZ3d3akZpU19GVTI3RkZMd1cxV2NzUlNLanhSRFhQMEFYbzBqVTJmV0FPc3U?oc=5",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "米議会が狙うビッグテックとAI規制の全貌：2027年1月始動へ",
+        "content": "米民主党が中間選挙で掲げたアカウンタビリティやデータセンターのエネルギー問題に関するBig TechおよびAI規制法案が、1月3日の召集とともに本格的な審議に入ります。今後のAI企業に対する法的枠組みの大きな転換点となります。",
+        "source": "The Verge",
+        "published_at": "2026-12-30",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "category": "政策・安全"
+      },
+      {
+        "title": "トランプ氏、半導体輸出規制法案が台湾への危機を招くと警告",
+        "content": "ドナルド・トランプ大統領側近からのメッセージにより、米議会で審議中の新しい半導体輸出規制法案が台湾への軍事衝突リスクを高める可能性があると警告された。米国の対中半導体規制と地政学リスクを巡る動向に大きな影響を与える展開となっている。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-30",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "慶応大・小幡氏が指摘するAIバブル崩壊リスクと日経平均への影響",
+        "content": "慶応大学の小幡氏がAIバブルの崩壊に伴い日経平均株価が5万円を割り込む可能性があるとの見解を示した。過熱するAI投資の持続性と市場への潜在的なテールリスクについて警告を発している。",
+        "source": "Google News",
+        "published_at": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSm9BU1JfSEpUWEltT1VRc1hfbEp4NjBFdDk4Sm1CNzBnVXdRX21CcTRWODBZUGNzZ3F1a2ZrbzJmNFlFcTZFSWJOd0FzYlBXUWRKZk8yeXNJQnp1TVVjYldVNWhxekt3clVKUA?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "AI投資とテールリスクが左右する2027年の日経平均株価",
+        "content": "2027年の日経平均株価の上昇基調を支える鍵としてAI投資の持続性が挙げられる一方、米AI大手の巨額な簿外債務がテールリスクとして警戒されている。AI市場の急拡大の裏にある財務的リスクが指摘されている。",
+        "source": "Google News",
+        "published_at": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wMUV4RzgtQjdabWRBWWRQb2I0MnBDYVVnQnR5V2c2VlZNSUx1a2V3QzZrRjhPMkJVNWQtQUhlNllNQS1jekxBNmI4YUY?oc=5",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "daily_summary": "本日のAIニュースは、数学的証明を容易にする「PDD Kit」の公開や三菱電機のリスキリング支援など技術・人材面での前進が報じられる一方で、米国の対中輸出規制やAI生成コンテンツの氾濫に伴うクリエイティブ業界の混乱、投資加熱と安全性のジレンマといった深刻な課題も浮き彫りになりました。また、メール管理を自動化するAIエージェントの普及や、大手が急拡大するエコシステムの中でスタートアップが生存するための戦略が議論されるなど、AIが実用フェーズへ深く浸透する過渡期において、ガバナンスや倫理、ビジネスモデルの再構築が喫緊の課題となっていることが示されています。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-12-01",
         "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
         "category": "モデル・研究"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "daily_summary": "本日のAIニュースは、AIコーディングツール市場における競争激化と資金調達の難航を伝える一方で、エンジニアの生産性格差の拡大やセキュリティリスクの増大、さらには欧州での技術的自立への危機感が浮き彫りになるなど、急速に進むAIの普及と実用化の裏にある課題が多角的に示されています。同時に、サムスンによる実用的な新機能のテストや土木分野での産学官連携といった具体的な活用が進む中、効率化が重視されるAI時代だからこそ、ゲーム開発や企業法務、複雑な合意形成プロセスなどにおいて「人間中心の創造性や手仕事、判断力」の価値が改めて見直される一日となりました。",
-    "articles": [
-      {
-        "title": "Lovableの競合であるインドの「Rocket」が閉鎖へ",
-        "content": "AccelやSalesforce Ventures支援のAI開発ツール「Rocket」が、予定されていた資金調達のキャンセルにより数ヶ月分の資金を残して閉鎖することが判明した。AIコーディングツール市場の競争激化と資金調達環境の厳しさを物語る事例である。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-30",
-        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "サムスン、撮影後の写真の角度を再調整する「Recompose」をテスト中",
-        "content": "SamsungのOne UI 9.5ベータ版のコードから、撮影済みの写真の角度を変更できる「Recompose」機能が発見された。既存のMoveツールを拡張し、ユーザーが構図を後から柔軟に変更できるようにする実用的な機能改善である。",
-        "source": "The Verge",
-        "published_at": "2026-11-30",
-        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-        "category": "その他"
-      },
-      {
-        "title": "エンジニアの生産性に最大50倍の格差、AI時代の働き方の変化",
-        "content": "サブスク経済の提唱者へのインタビューから、AIの活用度によってエンジニアの生産性に1年で4倍、トップ層では50倍もの格差が開いていることが指摘された。開発組織がAIツールを全社的に導入・最適化する際の重要な示唆となる。",
-        "source": "Google News",
-        "published_at": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YUG5sOHRoQTNiVXNnektrMzM3RFF0aHBJdzlveklVZG5mNmwwVkM2OFlUZTQ2ME1YZmpmY2FDaUxXUmdpcDFzQVNZckRIRGIyalNsM0JxWER0aEdtV1VfUGdfRFB6Y0t4cUJzZG9oWGtRZw?oc=5",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "国交省、土木分野での自律AI推進に向けた産学官連携組織を設置",
-        "content": "国土交通省が土木・建設分野における自律型AIの活用を加速するため、産学官による新しい連携組織を立ち上げたことが報じられた。インフラ業界における人手不足解消や施工の自動化に向けた重要な政策的動きである。",
-        "source": "Google News",
-        "published_at": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jOHl2aXVSWDJUby1aaUhGV0lWdXpJeEtFS0NyMkZJQkU1RUc2RnFNMVdVc2R6bnRrUnNLMXN3UVhKZnpGLXlEckNkWUpocmUzaDk5UzJFckg?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "ウォルター・アイザックソンが語るAI時代の好奇心と創造性",
-        "content": "歴史上の偉大なイノベーターから学ぶ、AI時代における人間の創造性と判断力の重要性についてGoogleの対談で議論された。技術進化が加速する中で、人間ならではの洞察力やアプローチがどのように価値を持つかの示唆を与えている。",
-        "source": "Google AI",
-        "published_at": "2026-11-30",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "『GTA VI』の成功が証明する効率性だけではないゲーム開発の価値",
-        "content": "Anthropicが上場を果たす一方で、人間の手で丹念に作られた超大作ゲーム『Grand Theft Auto VI』が史上最大のエンタメローンチの一つとなった。効率化や自動化が進むAI時代においても、徹底した人間中心のクリエイティブが圧倒的な価値を持つことを示している。",
-        "source": "TechCrunch",
-        "published_at": "2026-11-30",
-        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "category": "事業・投資"
-      },
-      {
-        "title": "ゼロデイ攻撃がAI悪用により拡大する恐れ",
-        "content": "AI技術の発展に伴い、ゼロデイ脆弱性の発見や攻撃コードの生成が自動化・高度化することで、サイバー攻撃の脅威が拡大する懸念が報じられた。セキュリティ実務者にとって、AIを活用した防御力の強化が急務であることを示している。",
-        "source": "Google News",
-        "published_at": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhWXNwVW1PSmg1bUViYmdIcG1NUTYxNnVVOXd2UHpGbVFMMkVTTzZSRHhZa0NyUGFGVVhTbnMyWlN1YUk4alpYOTN4alJPLTdN?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "欧州で高まる「先端AIの属国化」への危機感と自律的技術の必要性",
-        "content": "欧州の政策関係者やメディアから、米国や中国の先端AIへの依存（属国化）を脱却し、独自の技術基盤を展開すべきという強い主張がなされた。グローバルなAI覇権争いと規制・投資動向に大きな影響を与える動きである。",
-        "source": "Google News",
-        "published_at": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlZDRIS0xjdU1XaDlPN2xaamczSW92bjU0dDZaYWh3V1RYQlZiSk5JTERsRF9PTHhmVDVmZGM4RHE0bF9BcXZNb0UxbnM5OFR3WFA0MmV6TFEyVFVRaW9uUmtR?oc=5",
-        "category": "政策・安全"
-      },
-      {
-        "title": "リーガルテックを活用した「攻めの企業法務」の要諦",
-        "content": "学習院大学の教授による寄稿で、AIやリーガルテックを単なるコスト削減ではなく攻めの経営・法務に活用するアプローチが解説された。法務部門におけるAI導入の具体的な方向性と実務上の要諦が示されている。",
-        "source": "Google News",
-        "published_at": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aclhyQ0hNWjlvSEhPd0JzN2dNZVQ3cW51QkNEWU9DRGY5enMzc1VFQ0pGYVVZN1VqWEowZTFGTi04TktkZWFRTDN4NERPTzVhbTA1bnJR?oc=5",
-        "category": "事業・投資"
-      },
-      {
-        "title": "米国で広がる「バックドアエコノミー」、AI時代の人間的価値の再評価",
-        "content": "AIの普及が進む米国において、自動化しきれない複雑な合意形成や例外処理など「生身の人間」に依存するプロセスに高い価値が見出される動向が報じられた。効率化の限界と、人間が担うべき役割のシフトについての洞察を提供する。",
-        "source": "Google News",
-        "published_at": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yRnM0VUE4NzdOa2JISzYyNHF4eExJelk5Q25IeFYxM1Mxb3VKVS1GdDhIY1NqVFVYVkZ5OXBweGgtakJfSVA1TmJpZUFWZTlKaFJmRTlvblU5TWFjYWZxT0M2dHRZZjN0TFBZaQ?oc=5",
-        "category": "事業・投資"
       }
     ]
   }
