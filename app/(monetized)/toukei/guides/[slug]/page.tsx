@@ -1,18 +1,10 @@
-import { LibraryLink } from "../../LibraryNavigation";
 import { notFound } from "next/navigation";
+import DetailPage, { RelatedGuides } from "../../DetailPage";
+import styles from "../../detail.module.css";
 import Link from "@/components/InternalLink";
-import {
-  ArrowLeft,
-  Clock,
-  User,
-  ExternalLink,
-  Lightbulb,
-  AlertTriangle,
-  Target,
-} from "lucide-react";
-import ContentProvenance from "@/components/ContentProvenance";
-import PublicSiteHeader from "@/components/PublicSiteHeader";
-import PublicSiteFooter from "@/components/PublicSiteFooter";
+import { LibraryLink } from "../../LibraryNavigation";
+import { topics, libraryQuery } from "../../topics";
+import { labels } from "../../problems/labels";
 import { guides } from "../guide-data";
 import { problems } from "../../problems/problem-data";
 
@@ -59,183 +51,50 @@ export default async function GuideDetailPage({ params }: PageProps) {
     prob.relatedGuideSlugs.includes(guide.slug)
   );
 
+  const fields = topics.filter(topic => topic.guides.some(id => id === guide.slug));
   return (
-    <main className="max-w-4xl w-full mx-auto px-4 py-8 md:py-16">
-      <PublicSiteHeader />
-      <div className="mb-6">
-        <LibraryLink
-          href="/toukei/guides"
-          className="inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-primary transition-colors"
-        >
-          <ArrowLeft size={16} />
-          ガイド一覧に戻る
-        </LibraryLink>
-      </div>
-
-      <article className="bg-white rounded-[2.5rem] p-6 md:p-12 shadow-soft border border-gray-100 mb-6">
-        {/* Article Header */}
-        <header className="mb-8 pb-6 border-b border-gray-100">
-          <p className="text-xs font-bold text-accent-blue bg-blue-50 border border-blue-100 rounded-md px-2 py-1 inline-block mb-4">
-            {guide.slug === "learning-roadmap" || guide.slug === "cbt-time-management"
-              ? "学習戦略"
-              : "統計学基礎"}
-          </p>
-          <h1 className="text-2xl md:text-4xl font-bold text-primary mb-4 leading-tight">
-            {guide.title}
-          </h1>
-          <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted/80">
-            <span className="flex items-center gap-1">
-              <User size={14} />
-              作成者: {guide.author}
-            </span>
-            <span className="flex items-center gap-1">
-              <Clock size={14} />
-              公開日: {guide.publishedAt}
-            </span>
-            <span className="flex items-center gap-1">
-              <Clock size={14} />
-              内容更新日: {guide.reviewedAt}
-            </span>
+    <DetailPage section="guides" item={guide} context={fields.length ? "統計学基礎" : "学習戦略"}>
+      <section className={styles.question}>
+        <h2>このガイドでわかること</h2>
+        <p>{guide.question}</p>
+      </section>
+      <details className={styles.links}>
+        <summary>このページの内容（{guide.sections.length}項目）</summary>
+        {guide.sections.map((section, i) => (
+          <a key={i} href={`#section-${i + 1}`}>{i + 1}　{section.heading}</a>
+        ))}
+      </details>
+      {guide.sections.map((section, i) => (
+        <section key={i} id={`section-${i + 1}`} className={styles.chapter}>
+          <h2><span>{String(i + 1).padStart(2, "0")}</span>{section.heading}</h2>
+          {section.text.split("\n\n").map((paragraph, n) => <p key={n}>{paragraph}</p>)}
+        </section>
+      ))}
+      <section className={styles.caution}>
+        <h2>よくある誤りとその理由</h2>
+        {guide.commonMistakes.map((mistake, i) => (
+          <div key={i}>
+            <h3>誤り：{mistake.mistake}</h3>
+            <p>理由：{mistake.reason}</p>
           </div>
-        </header>
-
-        {/* Reader's Question Box */}
-        <div className="bg-blue-50/50 rounded-3xl p-6 border border-blue-100/50 mb-8">
-          <div className="flex gap-2 items-center text-primary font-bold mb-2">
-            <Lightbulb className="text-accent-yellow" size={20} />
-            <h2 className="text-lg">読者の問い</h2>
-          </div>
-          <p className="text-muted leading-relaxed">
-            {guide.question}
-          </p>
-        </div>
-
-        {/* Sections */}
-        <div className="space-y-8 mb-8 text-muted leading-relaxed">
-          {guide.sections.map((section, idx) => (
-            <section key={idx}>
-              <h2 className="text-xl md:text-2xl font-bold text-primary mb-4">
-                {section.heading}
-              </h2>
-              {section.text.split("\n\n").map((para, pIdx) => (
-                <p key={pIdx} className="mb-4 last:mb-0 whitespace-pre-line">
-                  {para}
-                </p>
-              ))}
-            </section>
+        ))}
+      </section>
+      {(relatedProblems.length > 0 || fields.length > 0) && (
+        <section className={`${styles.links} ${styles.practice}`}>
+          <h2>例題で理解を確認する</h2>
+          {relatedProblems.map(problem => (
+            <LibraryLink key={problem.slug} href={`/toukei/problems/${problem.slug}`}>
+              {labels[problem.slug] ?? problem.title} →
+            </LibraryLink>
           ))}
-        </div>
-
-        {/* Common Mistakes Alert */}
-        <section className="border-l-4 border-accent-pink bg-pink-50/40 rounded-r-3xl p-6 border-y border-r border-pink-100/40 mb-8">
-          <div className="flex gap-2 items-center text-accent-pink font-bold mb-3">
-            <AlertTriangle size={20} />
-            <h2 className="text-lg">よくある誤りとその理由</h2>
-          </div>
-          {guide.commonMistakes.map((mistake, idx) => (
-            <div key={idx} className="space-y-2 text-sm">
-              <p className="font-bold text-primary">誤り：{mistake.mistake}</p>
-              <p className="text-muted leading-relaxed">理由：{mistake.reason}</p>
-            </div>
+          {fields.map(field => (
+            <Link key={field.id} href={`/toukei/problems${libraryQuery(field.id)}`}>
+              {field.name}の例題をすべて見る（{field.problems.length}問） →
+            </Link>
           ))}
         </section>
-
-        {/* References */}
-        <section className="mb-8 pt-6 border-t border-gray-100">
-          <h2 className="text-lg font-bold text-primary mb-3">参照資料</h2>
-          <ul className="space-y-2">
-            {guide.references.map((ref, idx) => (
-              <li key={idx} className="text-sm">
-                <a
-                  href={ref.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-accent-blue hover:underline font-medium"
-                >
-                  {ref.title}
-                  <ExternalLink size={14} />
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* App Links (Internal / App Navigation) */}
-        <section className="mb-8 bg-gray-50 rounded-3xl p-6 border border-gray-100">
-          <h2 className="text-lg font-bold text-primary mb-4">関連する学習機能</h2>
-          <p className="text-sm text-muted mb-4 leading-relaxed">
-            本ガイドに関連する統計検定2級の演習・復習アプリ機能です。実際に手を動かして理解を深めましょう。
-          </p>
-          <div className="flex flex-wrap gap-3">
-            {guide.appLinks.map((link, idx) => (
-              <a
-                key={idx}
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-xs font-bold text-white hover:bg-primary/90 transition-colors"
-              >
-                {link.title}
-                <ExternalLink size={12} />
-              </a>
-            ))}
-          </div>
-        </section>
-
-        {/* Related Original Problems */}
-        {relatedProblems.length > 0 && (
-          <section className="mb-8 pt-6 border-t border-gray-100">
-            <h2 className="text-lg font-bold text-primary mb-4 flex items-center gap-2">
-              <Target className="text-accent-purple" size={20} />
-              関連するオリジナル例題
-            </h2>
-            <p className="text-sm text-muted mb-4 leading-relaxed">
-              本ガイドの理解を深めるための、解説・途中計算付きの練習問題です。
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {relatedProblems.map((prob) => (
-                <Link
-                  key={prob.slug}
-                  href={`/toukei/problems/${prob.slug}`}
-                  className="group block rounded-2xl border border-gray-100 bg-gray-50 p-4 hover:border-purple-100 transition-colors"
-                >
-                  <div className="flex items-center gap-1.5 text-xs text-accent-purple font-bold mb-1">
-                    <Target size={12} />
-                    <span>オリジナル例題</span>
-                  </div>
-                  <p className="text-sm font-bold text-primary group-hover:text-accent-purple transition-colors">
-                    {prob.title}
-                  </p>
-                </Link>
-              ))}
-            </div>
-          </section>
-        )}
-
-        <ContentProvenance provenance={guide.provenance} />
-
-        {/* Related Guides */}
-        {relatedGuideObjects.length > 0 && (
-          <footer className="pt-6 border-t border-gray-100">
-            <h2 className="text-sm font-bold text-primary mb-3">関連する学習ガイド</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {relatedGuideObjects.map((rel, idx) => (
-                <Link
-                  key={idx}
-                  href={`/toukei/guides/${rel.slug}`}
-                  className="group block rounded-2xl border border-gray-100 bg-gray-50 p-4 hover:border-blue-100 transition-colors"
-                >
-                  <p className="text-xs text-accent-blue font-bold mb-1">学習ガイド</p>
-                  <p className="text-sm font-bold text-primary group-hover:text-accent-blue transition-colors">
-                    {rel.title}
-                  </p>
-                </Link>
-              ))}
-            </div>
-          </footer>
-        )}
-      </article>
-      <PublicSiteFooter />
-    </main>
+      )}
+      <RelatedGuides items={relatedGuideObjects} />
+    </DetailPage>
   );
 }

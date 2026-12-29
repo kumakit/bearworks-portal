@@ -129,6 +129,17 @@ for (const problem of problems) {
   assert(html.includes(`<link rel="canonical" href="https://bearworks.uk${path}"`), `${path} canonical`);
   assert(adPattern.test(html), `${path} ads`);
   assert(html.includes("ca-pub-0000000000000000"), `${path} use the dummy ad ID for QA`);
+  const answer = html.match(/<details([^>]*)><summary>[^]*?解答・解説を見る[^]*?<\/summary>([\s\S]*?)<\/details>/);
+  assert(answer && !answer[1].includes("open"), `${path} initially closed`);
+  assert(html.slice(0, answer.index).includes(escape(problem.question)) && html.includes("非公式教材"));
+  for (const value of [problem.finalAnswer, ...problem.solutionSteps.map(step => step.expression),
+    ...problem.distractors.map(item => item.reason)]) {
+    assert(answer[2].includes(escape(value)), `${path} answer content`);
+  }
+  const position = problems.indexOf(problem);
+  for (const adjacent of [problems[position - 1], problems[position + 1]].filter(Boolean)) {
+    assert(html.includes(`href="/toukei/problems/${adjacent.slug}"`), `${path} adjacent problem`);
+  }
   for (const text of [problem.title, problem.question, problem.finalAnswer]) {
     assert(html.includes(escape(text)), `${path} rendered text: ${text.slice(0, 30)}`);
   }
@@ -239,7 +250,12 @@ for (const guide of guides) {
   for (const value of [guide.title, guide.question, guide.author, guide.publishedAt, guide.reviewedAt, guide.provenance.finalReviewedBy]) {
     assert(html.includes(escape(value)), `${path} displayed content: ${value.slice(0, 30)}`);
   }
-  for (const section of guide.sections) {
+  assert(html.includes("非公式教材") && html.includes("参照資料・制作情報"));
+  for (const related of problems.filter(item => item.relatedGuideSlugs.includes(guide.slug))) {
+    assert(html.includes(`href="/toukei/problems/${related.slug}"`), `${path} related problem`);
+  }
+  for (const [i, section] of guide.sections.entries()) {
+    assert(html.includes(`href="#section-${i + 1}"`) && html.includes(`id="section-${i + 1}"`));
     assert(html.includes(escape(section.heading)), `${path} section heading`);
     assert(html.includes(escape(section.text.split("\n\n")[0].slice(0, 30))), `${path} section body`);
   }
