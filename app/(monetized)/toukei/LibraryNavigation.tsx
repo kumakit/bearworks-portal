@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore, type ComponentProps } from "react";
 import Link from "@/components/InternalLink";
-import { libraryQuery, readLibraryQuery, type TopicId } from "./topics";
+import { drillUrl, topics, libraryQuery, readLibraryQuery, type TopicId } from "./topics";
 
 // URLを状態の保存先にし、他のタブや別の学習経路に選択を持ち越さない。
 const change = "toukei:selection";
@@ -68,4 +68,14 @@ export function ReturnToStudy({ sources }: { sources: string[] }) {
     : source.startsWith("guides/") ? "元のガイド" : source.startsWith("problems/") ? "元の例題"
     : "総合学習";
   return <LibraryLink href={source ? `/toukei/${source}` : "/toukei"}>← {label}に戻る</LibraryLink>;
+}
+
+export function PracticeLinks({ section, slug }: { section?: "guides" | "problems"; slug?: string }) {
+  const { topic } = useLibraryQuery();
+  const related = section && slug ? topics.filter(field => field[section].some(id => id === slug)) : [];
+  const fields = topic && (!related.length || related.includes(topic)) ? [topic] : related;
+  if (!fields.length) return <a href={drillUrl()}>分野別ドリルを開く ↗</a>;
+  return fields.map(field => (
+    <a key={field.id} href={drillUrl(field.id)}>{field.name}のドリルへ ↗</a>
+  ));
 }

@@ -5,7 +5,7 @@ import { guides } from "./guides/guide-data";
 import { problems } from "./problems/problem-data";
 import portal from "../home.module.css";
 import styles from "./study.module.css";
-import { topics, libraryQuery } from "./topics";
+import { drillUrl, topics, libraryQuery } from "./topics";
 import { LibraryLink, TopicRadio } from "./LibraryNavigation";
 
 function material(kind: "guides" | "problems", slug: string) {
@@ -38,8 +38,8 @@ export default function StudyTopics() {
               </Link>
               {topic.guides.map(slug => material("guides", slug))}
               {topic.problems.map(slug => material("problems", slug))}
-              <a href="https://toukei.bearworks.uk/toukei/drill">
-                <span>演習</span>ドリルで「{topic.name}」を選んで練習
+              <a href={drillUrl(topic.id)}>
+                <span>演習</span>{topic.name}のドリルへ ↗
               </a>
             </div>
           </Fragment>

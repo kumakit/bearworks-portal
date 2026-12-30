@@ -112,10 +112,14 @@ for (const path of ["/toukei/guides", "/toukei/problems", drill, "https://toukei
 const topics = study.match(/<section[^>]*id="topics"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? "";
 const names = [...topics.matchAll(/<input[^>]*type="radio"[^>]*value="([^"]+)"/g)].map(match => match[1]);
 assert.deepEqual(names, ["記述統計", "確率", "確率分布", "標本分布", "推定", "仮説検定", "カイ二乗検定", "分散分析", "回帰分析", "データ収集"]);
+assert(study.includes('href="https://toukei.bearworks.uk/toukei"'));
+function checkDrill(html, field) {
+  assert(html.includes(`href="${drill}?topic=${field.id}&amp;count=5"`), field.name);
+}
 for (const name of names) {
   const group = topics.split(`aria-label="${name}の教材"`)[1]?.split("</div>")[0] ?? "";
   assert(group.includes('href="/toukei/problems/'), `${name} example`);
-  assert(group.includes(`href="${drill}"`), `${name} drill`);
+  checkDrill(group, fields.find(field => field.name === name));
 }
 for (const slug of expectedProblemSlugs) assert(topics.includes(`href="/toukei/problems/${slug}"`), slug);
 for (const slug of expectedGuideSlugs) assert(study.includes(`href="/toukei/guides/${slug}"`), slug);
@@ -132,6 +136,15 @@ for (const value of ["非公式教材", "第三者監修・査読は受けてい
   assert(policy.includes(value), value);
 }
 function verifyPolicyLinks(html, path) {
+  const [, , section, slug] = path.split("/");
+  const item = (section === "guides" ? guides : problems).find(entry => entry.slug === slug);
+  const related = fields.filter(field => field[section].includes(slug));
+  if (!related.length) assert(html.includes(`href="${drill}"`));
+  for (const field of related) checkDrill(html, field);
+  for (const ref of item.appLinks) {
+    const url = ref.url.replace(/^https:\/\/toukei\.bearworks\.uk\/(?!toukei\/)/, "https://toukei.bearworks.uk/toukei/");
+    if (url !== drill) assert(html.includes(`href="${escape(url)}"`), url);
+  }
   const from = encodeURIComponent(path.slice("/toukei/".length));
   const sections = ["", "#verification", "#ai-policy"];
   if (path.startsWith("/toukei/problems/")) sections.push("#creation");
@@ -177,7 +190,7 @@ for (const problem of problems) {
     assert(guides.some(guide => guide.slug === slug), `${path} valid guide slug`);
     assert(html.includes(`href="/toukei/guides/${slug}"`), `${path} rendered guide link`);
   }
-  for (const ref of [...problem.references, ...problem.appLinks, ...problem.provenance.evidenceLinks]) {
+  for (const ref of [...problem.references, ...problem.provenance.evidenceLinks]) {
     assert(html.includes(`href="${escape(ref.url)}"`), `${path} reference link`);
   }
   if (expectedNewSlugs.includes(problem.slug)) {
