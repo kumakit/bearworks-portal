@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-31",
+    "daily_summary": "本日のAIニュースは、Googleのコード流出に対するFBIの捜査やSpaceXによる競合AIの秘密裏の利用といったセキュリティ・ガバナンス上の重大なトピックをはじめ、Nvidiaによる積極的なエコシステム投資やXPengによるロボット事業の収益化予測など産業構造の変化を映し出す動きが目立ちました。さらに、MetaのAI戦略やリーダーの発言、AIツールによる「文書の氾濫（AIスロップ）」への懸念、そして機能の相次ぐ削除など、急速な技術普及の裏で浮き彫りになる倫理的・実務的な課題やリスク管理の重要性が浮き彫りになった一日と言えます。",
+    "articles": [
+      {
+        "title": "Google、Geminiコード流出事件でFBIが捜査開始",
+        "content": "Googleの最新Geminiモデルのソースコードがサイバー攻撃によって盗聴・流出したいきさつをめぐり、FBIが正式に捜査に乗り出したことが報じられました。主要AIラボのセキュリティリスクとガバナンスにおける重要なインシデントです。",
+        "source": "The Verge",
+        "published_at": "2026-12-31",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Nvidia支援のネオクラウドが2027年に直面する課題",
+        "content": "Nvidiaの巨額支援を受けて急成長したGPUクラウド（ネオクラウド）企業群が、2027年に厳しい運営環境と動揺に直面する可能性が指摘されました。AIインフラのサプライチェーンと計算資源コストの動向に大きな影響を与えます。",
+        "source": "The Verge",
+        "published_at": "2026-12-31",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "小鵬汽車CEO：人型ロボット事業は自動車より高収益に",
+        "content": "XPeng（小鵬汽車）の創業者兼CEOが、今後3〜4年以内に人型ロボット事業の利益が自動車事業を上回るとの見通しを示しました。自動運転技術のロボティクスへの垂直統合がビジネスモデルに与える影響を示唆しています。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-31",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "スペースX、xAIの「Grok」学習にアンソロピックのAIを秘密裏に利用していたとの報道",
+        "content": "SpaceXが競合であるAnthropicのAIモデルを秘密裏に利用し、自社の「Grok」モデルの学習や開発に役立てていたことが報じられた。主要AI企業間の技術利用やデータ収集の複雑な関係性を示すスクープとして業界で注目を集めている。",
+        "source": "Google News",
+        "published_at": "2026-12-31",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRHlSQnZ2U0pWWUw1SE42TUViMjF0a0N3amVGc1BjTGFDRHloZTJTNVRWeDRxWUlBME1xbmdwLW45R2I5LThacXVuVXhVek1LUzQwLU5OVmNsRXdGMzZLVFEyUHdIcFE4dUJUNG5VbUNnQW5IUUI3NFRMUllZdDFCcE5n0gGHAUFVX3lxTE9qa1JGNlNHMEZhckZrdUt3MXRMOGJRNXduV0drRlJHRU0wcktQOVpTTTYxZDRkekFnZ1ZOQXNmaDhjMDhyd1lmRXRHNU0zR2NZQ21ZYjRXV1FLWUw3QkJZMTVtOHJ6VGk5Nm96Z0JLc2RnSVlSOXprM1FkMHF5Q2g5NEVTTEs1dw?oc=5",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Nvidiaが2023年以降に投資した主要AIスタートアップとロボティクス企業まとめ",
+        "content": "Nvidiaが潤沢な資金を背景に、2023年以降に100社以上のAI関連スタートアップへ投資してきた動向が明らかになった。半導体巨人が描くAI・ロボティクスエコシステムの戦略的布陣を読み解く上で重要な情報となる。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-31",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "2027年のAIがもたらすのはコードの進化か、新たなセキュリティ脆弱性の増加か",
+        "content": "AIの普及によりジュニアプログラマの役割が変化する一方、サイバー脅威への防衛やセキュリティパッチ適用の需要が急増している。開発現場においてAI活用がもたらす新たなセキュリティリスクへの備えが急務となっている。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-31",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "メタ内部で浮上したAI戦略の裏側と懸念",
+        "content": "メタ社が公表している明るいAI戦略の裏で、幹部らがプライベートで抱いていた懸念や実態が報じられました。巨額投資の裏側にあるリスク管理の実態を理解する上で重要な内部情報です。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-31",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "category": "事業・投資"
+      },
+      {
+        "title": "Claudeのオフィススイート機能追加は、職場における「AIスロップ」を加速させるか",
+        "content": "ClaudeにGoogle Docs類似のドキュメント作成機能が統合されたことで、チャットボットと並行した文書共有が容易になった。一方で、手軽なコンテンツ生成がもたらす文書の氾濫や品質低下の懸念についても議論がなされている。",
+        "source": "The Verge",
+        "published_at": "2026-12-31",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "MetaのAI部門トップが「人間は愚か」と発言、ポストAI社会の到来を予測",
+        "content": "MetaのAIチーフがプライベートなイベントで、将来的にAIが人間の能力を圧倒し人間が労働しなくなるポストAI社会が来ると示唆した。最先端AIを牽引するリーダーの過激な発言は、今後の技術発展と労働環境への大きな示唆を含んでいる。",
+        "source": "The Verge",
+        "published_at": "2026-12-31",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Google、Pixel 10/11から「Camera Coach」機能を削除へ",
+        "content": "Googleが昨年Pixel 10で導入した写真撮影補助機能「Camera Coach」を、自動アップデートで削除することをユーザーに通知しました。デバイス発売時に大々的に宣伝されたAI機能が相次いで廃止される事例として注目されます。",
+        "source": "The Verge",
+        "published_at": "2026-12-31",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "category": "モデル・研究"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "daily_summary": "本日のAIニュースは、ソニーやAnthropicによるプライバシー侵害やGoogleのソースコード流出といったセキュリティ・ガバナンス上の重大な問題が浮き彫りになる一方、製造業での実用的なAI活用が進む姿が報じられました。また、2027年のAI市場におけるインフラ構築コストの高騰やバブル崩壊リスク、米国の新たな規制動向や半導体輸出規制を巡る地政学リスクなど、技術の急拡大の裏に潜む法的・財務的課題への警戒感が強まる一日となりました。",
     "articles": [
@@ -2489,92 +2575,6 @@
         "source": "TechCrunch",
         "published_at": "2026-12-02",
         "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-        "category": "モデル・研究"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "daily_summary": "本日のAIニュースは、AIのプライバシーやセキュリティにおける脆弱性・暗号解読リスクといった課題が浮き彫りになる一方で、創薬や歴史的謎の解明における驚異的なブレイクスルー、さらにHugging Faceによる新モデル公開や、Copilotを活用した企業での大規模なエージェント導入・開発効率化の事例など、技術の実用化とガバナンスの両面で重要な動きが相次ぐ一日となりました。",
-    "articles": [
-      {
-        "title": "マイクロソフト研究チーム、AIモデルの「忘れさせ機能」の限界と脆弱性を指摘",
-        "content": "AIが機密情報を忘却したとする従来のテスト結果に対し、Microsoft Researchの管理された研究によって、プロンプトの工夫や質問の変更で情報が復元可能であることが判明しました。安全なモデル構築やプライバシー保護における重大な課題を浮き彫りにしています。",
-        "source": "Microsoft Research",
-        "published_at": "2026-12-01",
-        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、オープンな小規模高効率ハイブリッドモデル「Olmicro」を公開",
-        "content": "Hugging Faceがオープンに構築された小型で効率的なハイブリッドモデル「Olmicro」をリリースしました。リソースが限られた環境でも高いパフォーマンスを発揮し、オープンソース開発の選択肢を広げます。",
-        "source": "Hugging Face",
-        "published_at": "2026-12-01",
-        "url": "https://huggingface.co/blog/allenai/olmicro",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、ターゲットを絞ったAI改善手法「AutoFA」を発表",
-        "content": "Hugging Faceがモデルの性能向上を目的としたターゲット指向のAI改善手法「AutoFA」を公開しました。効率的なモデル調整と最適化に関心を持つ研究者やエンジニアにとって注目の技術情報です。",
-        "source": "Hugging Face",
-        "published_at": "2026-12-01",
-        "url": "https://huggingface.co/blog/nvidia/autofa",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "ネットを支えるRSA暗号、AIによる解読の可能性が浮上と英科学誌指摘",
-        "content": "現代のインターネットセキュリティを支えるRSA暗号が、AI技術によって解読される可能性が英科学誌ネイチャーで指摘されました。暗号インフラの将来に大きな影響を与える可能性があり、今後の研究動向に注目が集まります。",
-        "source": "Google News",
-        "published_at": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZzBTalFuVXpQSUl3aldCak1oRDdBb2tmTVYtbk4wUlZUUXpaa1ZKR2hDZGxPQTFPQzd5alBaMEtVS3NLa3JjcWUxQWpIZmQtdUVTalVrYkJWY0hiT0NBSmhrZmU0UDhrdkE0aA?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "グーグルとMolecule.one、AIを活用した商業的価値を持つ化学反応の発見を発表",
-        "content": "GoogleとMolecule.oneがAIを用いて商業的に有用な化学反応の発見に成功し、自動化された実験室が創薬や材料科学を根本から覆す可能性を示しました。AI科学の新たなブレイクスルーとして注目されます。",
-        "source": "TechCrunch",
-        "published_at": "2026-12-01",
-        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "GitHub Copilotのコードレビュー機能、複数エージェント協調の仕組みを解説",
-        "content": "GitHub Copilotのコードレビュー機能が複数の独立したAIレビュアーを組み合わせることで、ノイズを抑えつつ多くのバグを検出する仕組みが明かされました。開発現場におけるコード品質向上のための先進的なエージェント活用手法を示しています。",
-        "source": "GitHub AI",
-        "published_at": "2026-12-01",
-        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "マイクロソフト、合成エンタープライズデータを用いたCopilot評価手法を解説",
-        "content": "Microsoft Researchが、機密情報を保護しつつ実組織の複雑さを捉えた合成データを用いてMicrosoft Copilotを大規模評価する手法を公開しました。エンタープライズ領域における信頼性検証のベストプラクティスを示しています。",
-        "source": "Microsoft Research",
-        "published_at": "2026-12-01",
-        "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "参天製薬がCopilot導入1年で4,000のAIエージェントを創出した現場主導の仕組み",
-        "content": "参天製薬がMicrosoft Copilotを活用し、わずか1年間で4,000件もの現場主導型AIエージェントを生み出した事例が報じられました。現場の自発的な開発と業務効率化を両立させる実践的なアプローチとして、他企業のエージェント展開に大きな示唆を与えます。",
-        "source": "Google News",
-        "published_at": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSW8xUDFLa2FIN1lxSmREdGJLcUtxMU9tUERKV3ZkcU9fb2FieGJjaVNzcmhYVUFQN2tXRDktcDBLQlNlVm55by1UZ2RRYXR2WWI3M3JXMl9WVkV3TFd1X2ZYeDNJZUoteFBZb2hZUQ?oc=5",
-        "category": "エージェント・開発ツール"
-      },
-      {
-        "title": "Google、物議を醸したAI学習ポリシーを撤回",
-        "content": "消費者擁護団体からの批判や法律事務所による調査を受け、Googleが物議を醸していたAI学習ポリシーを撤回しました。AI開発におけるデータ収集ポリシーや法的リスク管理の動向を示す重要なニュースです。",
-        "source": "TechCrunch",
-        "published_at": "2026-12-01",
-        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-        "category": "政策・安全"
-      },
-      {
-        "title": "OpenAIの最新モデルが1808年の歴史的ミステリーを解明、将来への警告も",
-        "content": "OpenAIの最新モデルが、1808年の匿名スケッチブックの作者である無名のフランス人貴族を特定しました。AIの驚異的な推論能力を示す一方で、AIの高度化がもたらす影響について改めて警告を発しています。",
-        "source": "TechCrunch",
-        "published_at": "2026-12-01",
-        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
         "category": "モデル・研究"
       }
     ]

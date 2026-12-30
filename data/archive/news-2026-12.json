@@ -1,0 +1,88 @@
+[
+  {
+    "date": "2026-12-01",
+    "daily_summary": "本日のAIニュースは、AIのプライバシーやセキュリティにおける脆弱性・暗号解読リスクといった課題が浮き彫りになる一方で、創薬や歴史的謎の解明における驚異的なブレイクスルー、さらにHugging Faceによる新モデル公開や、Copilotを活用した企業での大規模なエージェント導入・開発効率化の事例など、技術の実用化とガバナンスの両面で重要な動きが相次ぐ一日となりました。",
+    "articles": [
+      {
+        "title": "マイクロソフト研究チーム、AIモデルの「忘れさせ機能」の限界と脆弱性を指摘",
+        "content": "AIが機密情報を忘却したとする従来のテスト結果に対し、Microsoft Researchの管理された研究によって、プロンプトの工夫や質問の変更で情報が復元可能であることが判明しました。安全なモデル構築やプライバシー保護における重大な課題を浮き彫りにしています。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-01",
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、オープンな小規模高効率ハイブリッドモデル「Olmicro」を公開",
+        "content": "Hugging Faceがオープンに構築された小型で効率的なハイブリッドモデル「Olmicro」をリリースしました。リソースが限られた環境でも高いパフォーマンスを発揮し、オープンソース開発の選択肢を広げます。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-01",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、ターゲットを絞ったAI改善手法「AutoFA」を発表",
+        "content": "Hugging Faceがモデルの性能向上を目的としたターゲット指向のAI改善手法「AutoFA」を公開しました。効率的なモデル調整と最適化に関心を持つ研究者やエンジニアにとって注目の技術情報です。",
+        "source": "Hugging Face",
+        "published_at": "2026-12-01",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "ネットを支えるRSA暗号、AIによる解読の可能性が浮上と英科学誌指摘",
+        "content": "現代のインターネットセキュリティを支えるRSA暗号が、AI技術によって解読される可能性が英科学誌ネイチャーで指摘されました。暗号インフラの将来に大きな影響を与える可能性があり、今後の研究動向に注目が集まります。",
+        "source": "Google News",
+        "published_at": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZzBTalFuVXpQSUl3aldCak1oRDdBb2tmTVYtbk4wUlZUUXpaa1ZKR2hDZGxPQTFPQzd5alBaMEtVS3NLa3JjcWUxQWpIZmQtdUVTalVrYkJWY0hiT0NBSmhrZmU0UDhrdkE0aA?oc=5",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "グーグルとMolecule.one、AIを活用した商業的価値を持つ化学反応の発見を発表",
+        "content": "GoogleとMolecule.oneがAIを用いて商業的に有用な化学反応の発見に成功し、自動化された実験室が創薬や材料科学を根本から覆す可能性を示しました。AI科学の新たなブレイクスルーとして注目されます。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-01",
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "GitHub Copilotのコードレビュー機能、複数エージェント協調の仕組みを解説",
+        "content": "GitHub Copilotのコードレビュー機能が複数の独立したAIレビュアーを組み合わせることで、ノイズを抑えつつ多くのバグを検出する仕組みが明かされました。開発現場におけるコード品質向上のための先進的なエージェント活用手法を示しています。",
+        "source": "GitHub AI",
+        "published_at": "2026-12-01",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "マイクロソフト、合成エンタープライズデータを用いたCopilot評価手法を解説",
+        "content": "Microsoft Researchが、機密情報を保護しつつ実組織の複雑さを捉えた合成データを用いてMicrosoft Copilotを大規模評価する手法を公開しました。エンタープライズ領域における信頼性検証のベストプラクティスを示しています。",
+        "source": "Microsoft Research",
+        "published_at": "2026-12-01",
+        "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "参天製薬がCopilot導入1年で4,000のAIエージェントを創出した現場主導の仕組み",
+        "content": "参天製薬がMicrosoft Copilotを活用し、わずか1年間で4,000件もの現場主導型AIエージェントを生み出した事例が報じられました。現場の自発的な開発と業務効率化を両立させる実践的なアプローチとして、他企業のエージェント展開に大きな示唆を与えます。",
+        "source": "Google News",
+        "published_at": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSW8xUDFLa2FIN1lxSmREdGJLcUtxMU9tUERKV3ZkcU9fb2FieGJjaVNzcmhYVUFQN2tXRDktcDBLQlNlVm55by1UZ2RRYXR2WWI3M3JXMl9WVkV3TFd1X2ZYeDNJZUoteFBZb2hZUQ?oc=5",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "Google、物議を醸したAI学習ポリシーを撤回",
+        "content": "消費者擁護団体からの批判や法律事務所による調査を受け、Googleが物議を醸していたAI学習ポリシーを撤回しました。AI開発におけるデータ収集ポリシーや法的リスク管理の動向を示す重要なニュースです。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-01",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "category": "政策・安全"
+      },
+      {
+        "title": "OpenAIの最新モデルが1808年の歴史的ミステリーを解明、将来への警告も",
+        "content": "OpenAIの最新モデルが、1808年の匿名スケッチブックの作者である無名のフランス人貴族を特定しました。AIの驚異的な推論能力を示す一方で、AIの高度化がもたらす影響について改めて警告を発しています。",
+        "source": "TechCrunch",
+        "published_at": "2026-12-01",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "category": "モデル・研究"
+      }
+    ]
+  }
+]
