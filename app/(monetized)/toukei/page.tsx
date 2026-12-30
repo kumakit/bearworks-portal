@@ -7,7 +7,8 @@ import PublicSiteFooter from "@/components/PublicSiteFooter";
 import PortalRidge from "../PortalRidge";
 import { guides } from "./guides/guide-data";
 import { problems } from "./problems/problem-data";
-import { LibraryLink } from "./LibraryNavigation";
+import { appHome } from "./topics";
+import { PracticeLinks, LibraryLink } from "./LibraryNavigation";
 import StudyTopics from "./StudyTopics";
 import portal from "../home.module.css";
 import styles from "./study.module.css";
@@ -91,7 +92,7 @@ export default function ToukeiPage() {
           <p>何から始めるか迷ったら、まずは学ぶ順番を確認。</p>
           <div className={styles.actions}>
             <Link href="/toukei/guides/learning-roadmap">学習ロードマップを見る →</Link>
-            <a href="https://toukei.bearworks.uk/toukei/drill">ドリルで練習 ↗</a>
+            <a href={appHome}>学習アプリを開く ↗</a>
           </div>
           <a href="#topics" className={styles.jump}>分野から探す ↓</a>
         </section>
@@ -118,7 +119,7 @@ export default function ToukeiPage() {
           <h2>問題を解く</h2>
           <div className={portal.links}>
             <LibraryLink href="/toukei/problems">解説付き例題 {problems.length}問</LibraryLink>
-            <a href="https://toukei.bearworks.uk/toukei/drill">分野別ドリル 100問</a>
+            <PracticeLinks />
             <Link href="/labs/hachioji-snow">八王子の雪で学ぶ統計</Link>
           </div>
         </section>

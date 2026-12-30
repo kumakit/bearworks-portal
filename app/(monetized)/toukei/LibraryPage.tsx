@@ -4,7 +4,7 @@ import PortalHeader from "@/components/PortalHeader";
 import PublicSiteFooter from "@/components/PublicSiteFooter";
 import PortalRidge from "../PortalRidge";
 import portal from "../home.module.css";
-import { LibraryLink, PolicyLink } from "./LibraryNavigation";
+import { PracticeLinks, LibraryLink, PolicyLink } from "./LibraryNavigation";
 import styles from "./library.module.css";
 
 type Props = {
@@ -58,6 +58,7 @@ export default function LibraryPage({ section, count, children }: Props) {
         </section>
       </div>
       {children}
+      <div className={styles.note}><PracticeLinks /></div>
     </LibraryShell>
   );
 }

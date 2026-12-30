@@ -5,7 +5,8 @@ import type { ContentProvenance as Provenance } from "@/lib/content-provenance";
 import PortalRidge from "../PortalRidge";
 import portal from "../home.module.css";
 import { LibraryShell } from "./LibraryPage";
-import { LibraryLink, PolicyLink } from "./LibraryNavigation";
+import { appUrl, drillUrl } from "./topics";
+import { PracticeLinks, LibraryLink, PolicyLink } from "./LibraryNavigation";
 import styles from "./detail.module.css";
 
 type Resource = { title: string; url: string };
@@ -54,8 +55,9 @@ export default function DetailPage({ section, item, context, children }: Props) 
         {children}
         <section className={styles.links}>
           <h2>アプリで練習する</h2>
-          {item.appLinks.map(link => (
-            <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.title} ↗</a>
+          <PracticeLinks section={section} slug={item.slug} />
+          {item.appLinks.filter(link => appUrl(link.url) !== drillUrl()).map(link => (
+            <a key={link.url} href={appUrl(link.url)} target="_blank" rel="noopener noreferrer">{link.title} ↗</a>
           ))}
         </section>
         <details className={styles.links}>

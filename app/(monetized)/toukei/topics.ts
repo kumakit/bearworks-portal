@@ -90,3 +90,13 @@ export function readLibraryQuery(search: string) {
       ? count : batchSize,
   };
 }
+
+export const appHome = "https://toukei.bearworks.uk/toukei";
+
+export function drillUrl(topic?: TopicId) {
+  return appHome + "/drill" + (topic ? `?topic=${topic}&count=5` : "");
+}
+
+export function appUrl(url: string) {
+  return url.replace(/^https:\/\/toukei\.bearworks\.uk\/(?!toukei\/)/, appHome + "/");
+}
