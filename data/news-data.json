@@ -1,5 +1,91 @@
 [
   {
+    "date": "2027-01-01",
+    "daily_summary": "本日のAIニュースは、AIによる数学の画期的な新発見やHugging Faceの新基盤、Googleの多数の新モデル発表といった技術的・プロダクト的な進展がある一方で、Googleの「Gemini」コード流出をはじめとするセキュリティ上の深刻な脅威や、Metaのデータセンター計画に伴う電力需要の急増といったインフラ・安全性の課題が浮き彫りになっています。さらに、AIトップらによる米議会公聴会の開催や、過熱する開発競争の中で消滅したプロジェクトの振り返りなど、AI技術の急拡大がもたらすガバナンスや社会的・政治的圧力の強まりを多角的に示す一日となりました。",
+    "articles": [
+      {
+        "title": "AIが専門家をも驚かせる「奇妙な新しい数学」を発見",
+        "content": "AIが人間では思いつかないような独自の発想から、既存の専門家をも驚かせる新しいタイプの数学的アプローチを発見した。科学的発見におけるAIの創造性と非自明な推論能力を示す好例である。",
+        "source": "TechCrunch",
+        "published_at": "2027-01-01",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Microsoft Research：AIモデルの「忘れさせ機能」における限界をストレステストで検証",
+        "content": "Microsoft Researchの調査により、AIモデルが不要な情報を「忘れた」ように見えても、戦略的なプロンプトにより内部に残存していることが判明した。安全なモデル構築やデータ削除における新たな課題を提示する重要な研究である。",
+        "source": "Microsoft Research",
+        "published_at": "2027-01-01",
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "Hugging Face、エージェント向けオープンデータ接続基盤「Agentic Resource Discovery 1.0」発表",
+        "content": "Hugging Faceがエージェントと世界中のオープンデータを接続するためのリソースディスカバリーツールを発表した。AIエージェントが自律的に外部の構造化・非構造化データを活用する開発において実用的な基盤を提供する。",
+        "source": "Hugging Face",
+        "published_at": "2027-01-01",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "category": "エージェント・開発ツール"
+      },
+      {
+        "title": "グーグル最新AI「Gemini」のコードが不正侵入により流出",
+        "content": "グーグルの生成AI「Gemini」のソースコードが不正侵入によって外部に流出したことがロイターにより報じられた。大手AI企業のセキュリティ体制や機密保持における重大なリスクを浮き彫りにしている。",
+        "source": "Google News",
+        "published_at": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eHVTa0x1ZGxFdXQ3OVk4VjUxZEc0TVFiT015TlJaYkg1ZV9hbGVfZXFlUkJERUhVLTRIMUNUMWhLR0ZjTGUyYTJiYlN0Q0RMNTl2akdhNk8wM05DV0FjR1hNU2lYTDU5dVpaY2gtNTZrWWhBNF82UzBTekdwOGM?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "グーグル最新AIコード流出と、マスクらトップ5人による2月米議会公聴会の開催",
+        "content": "グーグルの最新AIコード流出報道に加え、イーロン・マスク氏ら主要AI企業のトップ5人が2月に米議会の公聴会へ出席することが報じられた。AIの安全規制やガバナンスを巡る政治的圧力が一段と強まる契機となる。",
+        "source": "Google News",
+        "published_at": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wWEphMVpPaG9Ub0EtMW5BRm1oZVJ2bThSN3B5ZTVQYzZ4dlVwa3BkeTRudWFHVDZZVGlZOUNqX1ItNTFZSGVubFltQXFNanJhNGNtSUl1UnBTQQ?oc=5",
+        "category": "政策・安全"
+      },
+      {
+        "title": "グーグルのGemini、サイバー攻撃でコード流出の懸念",
+        "content": "グーグルの生成AI「Gemini」に関するコードがサイバー攻撃によって外部へ流出したことがNHKニュースにより報じられた。AIモデルのセキュリティやサプライチェーンにおける脆弱性対策の重要性を示す重大なインシデントである。",
+        "source": "Google News",
+        "published_at": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QVXNnZnlhdVp6dDVZUkItUVpWOWM5NUFPSnZ4WmNoWVY2WGdGc3c1VzAyUjlRZnBhV0wwdmdfdVRzMmZmSHRKYWppclAyLVZQQzAwYzVJaXNmMGZRLW5V?oc=5",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "Google AI、12月の最新AIモデルとプロダクトを発表",
+        "content": "Google AIが12月に、フロンティアモデルからクリエイティブモデル、Gemini TitaniumやNano Banana 3などの新展開を一斉に発表した。年末商戦や次世代展開に向けた同社の最新ポートフォリオが明らかになった。",
+        "source": "Google AI",
+        "published_at": "2027-01-01",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "category": "モデル・研究"
+      },
+      {
+        "title": "2026年総括：AIセキュリティの脅威と闘った1年",
+        "content": "2026年は数々のサイバーセキュリティ上の脆弱性やAIハッキングの脅威が表面化した年であった。セキュリティ災害の続発と、それに対抗しようとするエンジニアや専門家の取り組みが多角的に振り返られている。",
+        "source": "The Verge",
+        "published_at": "2027-01-01",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+        "category": "政策・安全"
+      },
+      {
+        "title": "Metaの巨大AIデータセンター計画、電力需要急増でエネルギー政策に波紋",
+        "content": "Metaのルイジアナ州における巨大AIデータセンターが莫大な電力を消費する計画が進む中、地域電力網の確保に向けた新ガスプラント建設などの対応が迫られている。AIインフラの拡大が地域社会のエネルギー環境に与える負荷を浮き彫りにしている。",
+        "source": "The Verge",
+        "published_at": "2027-01-01",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "category": "インフラ・半導体"
+      },
+      {
+        "title": "AppleのSiri遅延からOpenAIのアプリまで：2026年消滅したAIプロジェクト一覧",
+        "content": "AppleのSiriの相次ぐ遅延やOpenAIの「スーパーアプリ」構想の混乱など、2026年に閉鎖されたり期待外れに終わったAIプロジェクトを振り返る。過熱するAIブームの陰にあるリスクと教訓を示している。",
+        "source": "TechCrunch",
+        "published_at": "2027-01-01",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "category": "事業・投資"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "daily_summary": "本日のAIニュースは、Googleのコード流出に対するFBIの捜査やSpaceXによる競合AIの秘密裏の利用といったセキュリティ・ガバナンス上の重大なトピックをはじめ、Nvidiaによる積極的なエコシステム投資やXPengによるロボット事業の収益化予測など産業構造の変化を映し出す動きが目立ちました。さらに、MetaのAI戦略やリーダーの発言、AIツールによる「文書の氾濫（AIスロップ）」への懸念、そして機能の相次ぐ削除など、急速な技術普及の裏で浮き彫りになる倫理的・実務的な課題やリスク管理の重要性が浮き彫りになった一日と言えます。",
     "articles": [
@@ -2490,92 +2576,6 @@
         "published_at": "2026-12-03",
         "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
         "category": "政策・安全"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "daily_summary": "本日のAIニュースは、Googleによる検索エンジンの「パーソナル知識エージェント」への刷新計画や、Amazonによる1.1兆パラメータの超大型モデル「Ergo」の公開など、AIの機能拡張とコスト削減に向けた重要な動きが目立ちました。また、Hugging Faceによるディープリサーチや文書変換向けモデル、ロボティクスデータの急増が示すオープンソースの加速に加え、OpenAIとAWSの提携拡大や安全基準の提案といった実務・ガバナンス面の強化、さらにSpaceXのインフラ確保や暗号解読懸念の払拭など、技術進化と社会実装が多方面で大きく前進した一日となりました。",
-    "articles": [
-      {
-        "title": "Google、検索をユーザーの利益を代行する「パーソナル知識エージェント」へ根本的刷新を計画",
-        "content": "Googleが2027年以降を見据えた内部ロードマップにおいて、検索エンジンを個人の興味を把握し代行アクションを行う「パーソナル知識エージェント」へと根本的にシフトする計画を進めていることが報じられた。検索エンジンの未来を覆す重大な戦略転換である。",
-        "source": "The Verge",
-        "published_at": "2026-12-02",
-        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-        "category": "事業・投資"
-      },
-      {
-        "title": "Amazon、1.1兆パラメータのAI「Ergo」の重みを公開",
-        "content": "Amazonが1.1兆パラメータを持つ大規模AIモデル「Ergo」の重みを公開し、100万トークンあたり1ドルという低コストでの推論を可能にしました。実務における超大型モデルの活用コストを劇的に下げる画期的な発表です。",
-        "source": "Google News",
-        "published_at": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzcTZmTGRlTXpEUGI3bTlDVlZ1b20wQkxGcUVidkdOZFI3Zi1OTHhORDFlUnBxOG1RTG9DN3M5OWJtQU9xbkNURVI1c284aEE0S3BsaHgzNkpXZm9xaEV2M0lQX3luSFJSdHZhR3hXNDNjT1h2Ri1oTzhTMjlwZDQ?oc=5",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Hugging Face、オープンなディープリサーチエージェント「DR Tulu 2」を発表",
-        "content": "Hugging Faceが多様なシミュレーション環境で訓練されたオープンなディープリサーチエージェント「DR Tulu 2」を公開した。高度な推論と調査を行うエージェントモデルのオープンソース開発を加速させる重要なリリースである。",
-        "source": "Hugging Face",
-        "published_at": "2026-12-02",
-        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "Google、検索・マップ等の履歴を保持しつつAIトレーニングをオプトアウトする新設定を提供",
-        "content": "Googleが検索、マップ、ショッピングの利用履歴を維持したまま、AIモデルのトレーニングへのデータ利用を拒否できる新しいモデルトレーニング制御機能を導入した。ユーザーのプライバシー選択肢を広げる重要なアップデートである。",
-        "source": "Google AI",
-        "published_at": "2026-12-02",
-        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Hugging Face、文書変換向け小型VLM「Granite Docling V2」を発表",
-        "content": "Hugging Faceが、エンドツーエンドの文書変換に特化したコンパクトな視覚言語モデル（VLM）「Granite Docling V2」を公開しました。ドキュメント処理パイプラインの効率化やエッジ環境での実務活用が期待されます。",
-        "source": "Hugging Face",
-        "published_at": "2026-12-02",
-        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "OpenAIとAWSがAWS re:Inventにてパートナーシップを拡大",
-        "content": "OpenAIとAWSが提携を拡大し、企業のサイバーセキュリティ防御の強化とAIの本番環境への導入を支援すると発表した。主要なクラウド・AIプロバイダー間の連携強化により、企業のセキュアなAI活用が加速することが期待される。",
-        "source": "OpenAI",
-        "published_at": "2026-12-02",
-        "url": "https://openai.com/index/openai-aws-reinvent-2026",
-        "category": "事業・投資"
-      },
-      {
-        "title": "OpenAI、AIの高度化に伴う人間主導の維持に向けた安全基準の初期案を提案",
-        "content": "OpenAIが、AIの能力がさらに向上する将来においても人間が主導権を維持できるようにするための共通安全基準の出発点を提案した。産業界全体で遵守すべきガバナンスと安全性の枠組み作りをリードする試みである。",
-        "source": "OpenAI",
-        "published_at": "2026-12-02",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "category": "政策・安全"
-      },
-      {
-        "title": "Anthropicの最新研究がインターネット暗号解読の懸念を払拭",
-        "content": "インターネット上で噂されていたAnthropicのAIによるRSA暗号解読の懸念について、同社の最新研究によって誤解であることが示された。AIのセキュリティ影響に関する過剰な憶測を冷静に鎮める重要なお知らせとなっている。",
-        "source": "The Verge",
-        "published_at": "2026-12-02",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-        "category": "モデル・研究"
-      },
-      {
-        "title": "SpaceX、大気汚染規制を回避しながらStarmindデータセンター用燃料電池を調達へ",
-        "content": "SpaceXが宇宙・AIデータセンター構想「Starmind」の電力確保のため1万3000基以上のBloom製燃料電池の調達を計画していることが判明した。厳格な大気汚染規制との調整という、巨大AIインフラ特有の課題を浮き彫りにしている。",
-        "source": "TechCrunch",
-        "published_at": "2026-12-02",
-        "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-        "category": "インフラ・半導体"
-      },
-      {
-        "title": "急増するオープンソースロボティクスデータ、Hugging Face最新レポートから",
-        "content": "Hugging Faceの半期ごとのオープンソースレポートより、ロボット関連データの共有数が劇的に急増していることが明らかになった。フィジカルAIおよびロボティクス分野におけるオープンデータの潮流を示す重要な指標となる。",
-        "source": "TechCrunch",
-        "published_at": "2026-12-02",
-        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-        "category": "モデル・研究"
       }
     ]
   }
