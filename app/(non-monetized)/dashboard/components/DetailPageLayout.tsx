@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "@/components/InternalLink";
+import { DashboardTabs } from "./DashboardTabs";
 import PortalHeader from "@/components/PortalHeader";
 import { RefreshCw, Clock, ArrowRight } from "lucide-react";
 import { getRelativeTime } from "../lib/dashboardUtils";
@@ -26,6 +27,7 @@ export function DetailPageLayout({
   return (
     <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
       <PortalHeader activePath="/dashboard" />
+      <DashboardTabs />
       {/* Breadcrumbs & Actions */}
       <header className="flex items-center justify-between flex-wrap gap-3">
         <div className="flex items-center gap-2 text-xs font-bold text-muted tracking-wide">
@@ -63,7 +65,7 @@ export function DetailPageLayout({
         </div>
         <div className="flex items-center justify-center md:justify-end gap-1.5 mt-4 md:mt-0 text-[11px] font-semibold text-muted bg-gray-50 border border-gray-100 px-3 py-1.5 rounded-full w-fit mx-auto md:mx-0">
           <Clock size={12} className="text-purple-500" />
-          <span>最終収集: {getRelativeTime(updatedAt)}</span>
+          <span>最終収集: {updatedAt ? getRelativeTime(updatedAt) : "—"}</span>
         </div>
       </div>
 

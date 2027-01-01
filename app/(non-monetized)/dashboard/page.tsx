@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "@/components/InternalLink";
+import { billingView } from "./lib/dashboardUtils";
 import PortalHeader from "@/components/PortalHeader";
 import {
   ShieldAlert,
@@ -184,6 +185,7 @@ export default function DashboardPage() {
     projects: [],
     modelCosts: { "Gemini Pro": 0.0, "Gemini Flash": 0.0 }
   };
+  const view = billingView(googleBilling);
   const bigqueryUsage = data.summary.bigqueryUsage || {
     limitQueryGB: 1024.0,
     currentMonthQueryGB: 0.0,
@@ -322,24 +324,25 @@ export default function DashboardPage() {
         {/* AI Studio 課金ステータス */}
         <MetricCard
           title="AI Studio 課金"
-          value={formatJPY(googleBilling.limitJPY - googleBilling.currentMonthTotalJPY)}
+          value={view.available ? formatJPY(googleBilling.limitJPY - googleBilling.currentMonthTotalJPY) : "集計待ち"}
           unit="残り"
-          description={`今月: ${formatJPY(googleBilling.currentMonthTotalJPY)} / ${formatJPY(googleBilling.limitJPY)}`}
+          description={view.available ? "当月暫定 " + formatJPY(googleBilling.currentMonthTotalJPY) + " / " + formatJPY(googleBilling.limitJPY) : "課金反映待ち"}
           icon={<ArrowUpRight size={20} />}
           theme="google"
         >
-          {/* 進捗ゲージバー (Stitch デザイン適用) */}
+          <p className="text-xs">{view.stamp} · 請求反映に遅れあり</p>
+          <p className="text-xs">月末参考 {view.forecast == null ? "予測不可" : formatJPY(view.forecast)} · {view.basis}</p>
           <div className="w-full mt-2">
             <div className="flex justify-between items-center mb-1 text-[10px] font-bold text-muted">
               <span>消化率</span>
               <span className={googleBilling.usagePercent > 80 ? "text-red-500 animate-pulse" : googleBilling.usagePercent > 50 ? "text-amber-500" : "text-purple-500"}>
-                {googleBilling.usagePercent}%
+                {view.available ? googleBilling.usagePercent + "%" : "—"}
               </span>
             </div>
             <div className="w-full bg-purple-50 rounded-full h-2 overflow-hidden border border-purple-100/30">
               <div
                 className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 h-full rounded-full transition-all duration-500"
-                style={{ width: `${Math.min(googleBilling.usagePercent, 100)}%` }}
+                style={{ width: `${view.available ? Math.min(googleBilling.usagePercent, 100) : 0}%` }}
               />
             </div>
           </div>
@@ -410,6 +413,8 @@ export default function DashboardPage() {
       <div className="w-full">
         <DashboardCharts hourlyData={data.hourly} dailyCosts30d={dailyCosts30d} bigqueryDailyUsage30d={bigqueryDailyUsage30d} />
       </div>
+
+      <Link href="/dashboard/oci" className="flex justify-between rounded-2xl border border-slate-500/25 p-5 font-bold">OCI 稼働統計 · 24時間 / 7日間 <ArrowUpRight aria-hidden="true" /></Link>
 
       {/* Footer */}
       <footer className="text-center text-xs text-muted/60 py-8 border-t border-gray-100 flex flex-col gap-2 mt-4 font-semibold">

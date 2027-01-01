@@ -32,7 +32,31 @@ export interface GoogleBillingCredit {
   lastCalculatedAt: string | null;
 }
 
+export interface BillingEstimate {
+  month: string;
+  asOf: string;
+  observed: boolean;
+  basis: "month" | "rolling28";
+  sampleDays: number;
+  monthDays: number;
+  forecastJPY: number | null;
+}
+
+export function billingView(billing: GoogleBilling, now = Date.now()) {
+  const e = billing.estimate;
+  const month = new Date(now + 9 * 3600000).toISOString().slice(0, 7);
+  const current = e?.month === month && e.asOf.startsWith(month);
+  const available = current && e.observed;
+  const forecast = current ? e.forecastJPY : null;
+  const stamp = e ? e.asOf.slice(0, 16).replace("T", " ") + " JST 取得" : "課金データ更新待ち";
+  const basis = forecast == null || !e ? "履歴不足または更新待ち" :
+    (e.basis === "month" ? "当月" : "直近28日") + "のうち" + e.sampleDays +
+    "日平均 × " + e.monthDays + "日（当日・前日を除外、累積額を下限）";
+  return { available, forecast, stamp, basis };
+}
+
 export interface GoogleBilling {
+  estimate?: BillingEstimate | null;
   limitJPY: number;
   currentMonthTotalJPY: number;
   usagePercent: number;
@@ -53,7 +77,7 @@ export interface GoogleBilling {
 export interface DailyCost30d {
   date: string; // "05-20", etc.
   costs: { [projectId: string]: number }; // Mapping of projectId -> cost_jpy
-  total: number;
+  total: number | null;
 }
 
 export interface BigQueryUsage {
@@ -142,6 +166,7 @@ export interface DashboardSummary {
 }
 
 export interface DashboardData {
+  ociCapacity?: import("../components/OciCapacity").Capacity | null;
   updatedAt: string; // ISO String
   summary: DashboardSummary;
   hourly: HourlyMetric[];

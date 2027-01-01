@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { billingView } from "../lib/dashboardUtils";
 import {
   PieChart,
   Pie,
@@ -169,7 +170,7 @@ export function GCPCharts({
   return (
     <div className="flex flex-col gap-6">
       {/* 2カラム: コスト内訳 (ドーナツ) & プロジェクト別比較 (横棒) */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {billingView(googleBilling).available && <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {/* サービス・モデル別コスト内訳 */}
         <div className="rounded-[2.5rem] p-6 border bg-white shadow-soft border-gray-100 flex flex-col items-center justify-between">
           <div className="w-full mb-2">
@@ -258,13 +259,13 @@ export function GCPCharts({
             </ResponsiveContainer>
           </div>
         </div>
-      </div>
+      </div>}
 
       {/* 30日日次積層コストグラフ */}
       <div className="rounded-[2.5rem] p-6 border bg-white shadow-soft border-gray-100 flex flex-col gap-4">
         <div>
           <h3 className="text-sm font-bold tracking-wider text-muted mb-1">📈 日次コスト推移 (30日間)</h3>
-          <p className="text-[10px] text-muted font-medium">過去30日間の日次積層コスト（プロジェクト別）</p>
+          <p className="text-[10px] text-muted font-medium">過去30日間の日次積層コスト（プロジェクト別） · 当日・前日は暫定、空欄は未集計の場合あり</p>
         </div>
 
         <div className="h-[250px] w-full">
