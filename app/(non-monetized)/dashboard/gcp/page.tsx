@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import { DashboardTabs } from "../components/DashboardTabs";
+import { billingView } from "../lib/dashboardUtils";
 import PortalHeader from "@/components/PortalHeader";
 import { AlertTriangle, TrendingUp, Sparkles, CreditCard } from "lucide-react";
 import { DashboardData, GoogleBillingCredit, formatJPY, normalizeDashboardData } from "../lib/dashboardUtils";
@@ -160,6 +162,7 @@ export default function GCPCostsPage() {
     return (
       <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
         <PortalHeader activePath="/dashboard" />
+        <DashboardTabs />
         <div className="flex flex-col items-center justify-center min-h-[50vh] gap-4">
           <div className="animate-spin text-4xl text-purple-500">🌀</div>
           <p className="text-muted font-bold tracking-wide">GCPコストデータを読み込み中...</p>
@@ -188,14 +191,7 @@ export default function GCPCostsPage() {
     cloud_run: { service: "Cloud Run", limit: 2000000.0, unit: "requests", current: 0.0, usage_percent: 0.0 }
   };
 
-  // 月末予測（Forecast）の算出
-  const now = new Date();
-  const today = now.getDate();
-  const year = now.getFullYear();
-  const month = now.getMonth();
-  const daysInMonth = new Date(year, month + 1, 0).getDate();
-  const currentMonthTotal = googleBilling.currentMonthTotalJPY;
-  const forecast = (currentMonthTotal / Math.max(1, today)) * daysInMonth;
+  const { available, forecast, stamp, basis } = billingView(googleBilling);
 
   // クレジットの残高・内訳はデータ生成側の照合結果のみを表示する。
   const displayCredits = (googleBilling.credits || [])
@@ -234,21 +230,21 @@ export default function GCPCostsPage() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
         <MetricCard
           title="💴 今月累積コスト"
-          value={formatJPY(currentMonthTotal)}
-          description="当月1日からのGCP総消費額"
+          value={available ? formatJPY(googleBilling.currentMonthTotalJPY) : "集計待ち"}
+          description={stamp + " · 暫定額（請求反映に遅れあり）"}
           icon={<Sparkles size={20} />}
           theme="google"
         />
 
         <MetricCard
-          title="📈 月末予測コスト"
-          value={formatJPY(forecast)}
-          description={`現在の日次平均より算出 (月末: ${daysInMonth}日基準)`}
+          title="📈 月末予測（参考）"
+          value={forecast == null ? "予測不可" : formatJPY(forecast)}
+          description={basis}
           icon={<TrendingUp size={20} />}
           theme="google"
-          trend={{
+          trend={forecast == null ? undefined : {
             value: forecast > googleBilling.limitJPY ? "上限超過予測" : "予算内",
-            isPositive: forecast < googleBilling.limitJPY,
+            isPositive: forecast <= googleBilling.limitJPY,
           }}
         />
 

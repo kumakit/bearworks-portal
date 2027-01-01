@@ -47,7 +47,6 @@ function History({ rows, hourly = false }: { rows?: Sample[]; hourly?: boolean }
 
 export function OciCapacity({ value: v }: { value?: Capacity | null }) {
   return <section className="min-w-0 rounded-2xl border border-slate-500/25 p-4 sm:p-6 space-y-5">
-    <h2 className="font-bold text-xl">OCI 稼働統計</h2>
     {!v ? <p>統計データ未取得</p> : <>
       <p className="text-xs">取得 {v.at.slice(0,16).replace("T"," ")} JST ・ 毎時更新 ・ {number(v.cpus)} CPU</p>
       <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm">
