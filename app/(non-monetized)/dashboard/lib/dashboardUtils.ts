@@ -142,6 +142,7 @@ export interface DashboardSummary {
 }
 
 export interface DashboardData {
+  ociCapacity?: import("../components/OciCapacity").Capacity | null;
   updatedAt: string; // ISO String
   summary: DashboardSummary;
   hourly: HourlyMetric[];

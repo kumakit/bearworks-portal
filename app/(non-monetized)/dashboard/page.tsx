@@ -1,5 +1,6 @@
 "use client";
 
+import { OciCapacity } from "./components/OciCapacity";
 import React, { useState, useEffect } from "react";
 import Link from "@/components/InternalLink";
 import PortalHeader from "@/components/PortalHeader";
@@ -410,6 +411,8 @@ export default function DashboardPage() {
       <div className="w-full">
         <DashboardCharts hourlyData={data.hourly} dailyCosts30d={dailyCosts30d} bigqueryDailyUsage30d={bigqueryDailyUsage30d} />
       </div>
+
+      <OciCapacity value={data.ociCapacity} />
 
       {/* Footer */}
       <footer className="text-center text-xs text-muted/60 py-8 border-t border-gray-100 flex flex-col gap-2 mt-4 font-semibold">
