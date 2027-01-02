@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "@/components/InternalLink";
 import { billingView } from "./lib/dashboardUtils";
+import { DashboardTabs } from "./components/DashboardTabs";
 import PortalHeader from "@/components/PortalHeader";
 import {
   ShieldAlert,
@@ -167,6 +168,7 @@ export default function DashboardPage() {
     return (
       <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
         <PortalHeader activePath="/dashboard" />
+      <DashboardTabs />
         <div className="flex flex-col items-center justify-center min-h-[50vh] gap-4">
           <div className="animate-spin text-4xl text-purple-500">🌀</div>
           <p className="text-muted font-bold tracking-wide">ダッシュボードデータを読み込み中...</p>
@@ -201,6 +203,7 @@ export default function DashboardPage() {
   return (
     <main className="portal-dark-shell max-w-5xl w-full mx-auto px-4 py-6 flex flex-col gap-6">
       <PortalHeader activePath="/dashboard" />
+      <DashboardTabs />
       {/* Top Status & Refresh Bar */}
       <div className="flex items-center justify-end flex-wrap gap-3">
         <span className="text-[10px] bg-purple-50 border border-purple-100 text-purple-600 px-2 py-0.5 rounded-full font-bold tracking-wider">
