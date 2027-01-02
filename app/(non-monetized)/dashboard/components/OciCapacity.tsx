@@ -1,8 +1,55 @@
+import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+
 type Pair = [number, number];
 type Sample = { date: string; count: number; cpu?: Pair; memory?: Pair; load?: Pair; swap?: Pair };
+type Point = { date: string; count: number; cpu?: number[]; memory?: number[] };
+
+function Trend({ rows, weekly = false }: { rows?: Point[]; weekly?: boolean }) {
+  const title = weekly ? "直近7日間" : "直近24時間";
+  const data = rows?.map(r => ({
+    time: r.date.slice(5, 16).replace("-", "/").replace("T", " "),
+    cpu: r.cpu?.[0] ?? null, memory: r.memory?.[0] ?? null,
+    cpuMax: r.cpu?.[1] ?? null, memoryMax: r.memory?.[1] ?? null,
+    count: r.count,
+  }));
+  return <div>
+    <h3 className="font-bold">{title} <span className="text-xs font-normal">
+      {weekly ? "1時間ごとの平均と観測最大" : "約10分ごとの観測値"} ・ JST
+    </span></h3>
+    {!data?.some(r => r.count) ? <p>履歴なし</p> : <>
+      <p className="my-2 text-xs">完了した時間枠のみ。空白は欠測。{weekly && "実線は平均、橙の破線は観測最大。"}
+        欠測 {data.filter(r => !r.count).length} 枠</p>
+      <div className="grid gap-4 lg:grid-cols-2">
+        {(["cpu", "memory"] as const).map(key => {
+          const label = key === "cpu" ? "CPU" : "メモリ";
+          return <figure key={key} className="min-w-0">
+            <figcaption className="text-sm font-semibold">{label} 使用率 (%)</figcaption>
+            <ResponsiveContainer width="100%" height={190}>
+              <LineChart data={data} margin={{ top: 10, right: 16, bottom: 2, left: 0 }}>
+                <CartesianGrid vertical={false} stroke="currentColor" opacity={0.15}/>
+                <XAxis dataKey="time" tickFormatter={t => weekly ? t.slice(0, 5) : t.slice(6)}
+                  interval="preserveStartEnd" minTickGap={weekly ? 32 : 22} fontSize={11}
+                  ticks={data.filter((_, i) => i % 24 === 0).map(r => r.time)}/>
+                <YAxis width={34} fontSize={11} domain={[0, "auto"]}/>
+                <Tooltip contentStyle={{ background: "#0f172a", color: "white", border: "none", borderRadius: 8 }}
+                  filterNull={false} labelFormatter={(t, items) => t + " JST ・ " + (items[0]?.payload?.count ?? 0) + "件"}/>
+                {weekly && <Line dataKey={key + "Max"} name="観測最大" unit="%" stroke="#f59e0b"
+                  strokeDasharray="4 3" strokeWidth={2} dot={{r: 1}} isAnimationActive={false}/>}
+                <Line dataKey={key} name={weekly ? "平均" : label} unit="%" stroke="#06b6d4"
+                  strokeWidth={2} dot={{r: 1}} isAnimationActive={false} connectNulls={false}/>
+              </LineChart>
+            </ResponsiveContainer>
+          </figure>;
+        })}
+      </div>
+    </>}
+  </div>;
+}
+
 export type Capacity = {
   at: string; cpus?: number; MemAvailable?: number; MemTotal?: number;
   diskFree?: number; SwapFree?: number; SwapTotal?: number; load?: number;
+  samples24h?: Point[]; hours7d?: Point[];
   days?: Sample[]; hours?: Sample[];
 };
 
@@ -48,7 +95,7 @@ function History({ rows, hourly = false }: { rows?: Sample[]; hourly?: boolean }
 export function OciCapacity({ value: v }: { value?: Capacity | null }) {
   return <section className="min-w-0 rounded-2xl border border-slate-500/25 p-4 sm:p-6 space-y-5">
     {!v ? <p>統計データ未取得</p> : <>
-      <p className="text-xs">取得 {v.at.slice(0,16).replace("T"," ")} JST ・ 毎時更新 ・ {number(v.cpus)} CPU</p>
+      <p className="text-xs">集計 {v.at.slice(0,16).replace("T"," ")} JST ・ 毎時更新 ・ {number(v.cpus)} CPU</p>
       <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm">
         {[
           ["利用可能メモリ", number(v.MemAvailable) + " / " + number(v.MemTotal) + " GiB"],
@@ -59,7 +106,9 @@ export function OciCapacity({ value: v }: { value?: Capacity | null }) {
           <dt className="text-xs">{label}</dt><dd className="mt-1 font-bold tabular-nums">{text}</dd>
         </div>)}
       </dl>
-      <p className="text-xs leading-relaxed">約10分ごとの観測値を集計。左が平均（青）、右が観測最大（橙）。棒の範囲は0〜100%。「—」は欠測。短い負荷は記録されない場合があります。</p>
+      <Trend rows={v.samples24h}/>
+      <Trend rows={v.hours7d} weekly/>
+      <p className="text-xs leading-relaxed">以下の表は約10分ごとの観測値を集計。左が平均（青）、右が観測最大（橙）。棒の範囲は0〜100%。「—」は欠測。短い負荷は記録されない場合があります。</p>
       <History rows={v.days}/>
       <History rows={v.hours} hourly/>
     </>}
